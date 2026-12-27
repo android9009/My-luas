@@ -12,10 +12,10 @@ gh.lua грузит пак из папки:
   * печатает строки для списка NadeHelper.PACKS в gh.lua (если нужно подключить).
 
 Примеры (Windows, из папки репозитория):
-  python tools\\install_gh_packs.py "gh location\\cloud\\73-Macallan-kitty.json" --name kitty2 ^
+  python tools\\install_gh_packs.py "gh location\\73-Macallan-kitty.json" --name kitty2 ^
       --dest "%USERPROFILE%\\AppData\\Roaming\\neverlose\\scripts\\grenade helper\\packs"
 
-  python tools\\install_gh_packs.py "gh location\\cloud\\*.json" --dry-run
+  python tools\\install_gh_packs.py "gh location\\*.json" --dry-run
 
 Без --dest скрипт ничего не копирует, только проверяет.
 Для большого количества файлов НЕ ставьте всё сразу: весь набор ~620 МБ

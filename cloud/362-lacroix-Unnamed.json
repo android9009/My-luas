@@ -1,0 +1,22 @@
+{
+  "de_mirage": [
+    {
+      "name": "close ",
+      "viewangles": [
+        -21.302692413330078,
+        -92.42546844482422
+      ],
+      "position": [
+        -1917.1973876953125,
+        327.32403564453125,
+        -159.96875
+      ],
+      "grenade": {
+        "delay": 16,
+        "strength": 0.5,
+        "jump": true
+      },
+      "weapon": "weapon_molotov"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "de_vertigo": [
+    {
+      "show_icon": true,
+      "bestname": "133131",
+      "icon_offset": 0,
+      "render_vector": null,
+      "text_offset": 0,
+      "on_fov_color": 0,
+      "viewangles": [
+        -8.745002746582031,
+        152.24415588378906
+      ],
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "133131"
+      ],
+      "on_fov": true,
+      "offscreen_offset": 0,
+      "position": [
+        -1537.1097412109375,
+        -181.06898498535156,
+        11776.03125
+      ],
+      "original_distance": 58.579002380371094,
+      "distance": 58.579002380371094,
+      "in_fov_select_mp": 1,
+      "in_range_text": true,
+      "is_visible": true,
+      "in_range": true,
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "vector": null,
+      "grenade": {
+        "run": 38,
+        "jump": true,
+        "delay": 19
+      }
+    }
+  ]
+}

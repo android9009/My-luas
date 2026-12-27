@@ -1,0 +1,2112 @@
+{
+  "de_safehouse": [
+    {
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 1,
+      "movement": {
+        "steps": [
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125,
+            "buttons": {
+              "in_jump": true
+            }
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 225,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "buttons": {
+              "in_forward": true
+            },
+            "forwardmove": 450,
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          },
+          {
+            "viewangles": [
+              5.334865570068359,
+              179.72705078125
+            ],
+            "move_yaw": 179.72705078125
+          }
+        ]
+      },
+      "text_offset": 0,
+      "strafer": {
+        "quick_stop": true,
+        "wasd_strafer": true,
+        "air_strafe": true,
+        "strafer_smoothing": 70
+      },
+      "name": [
+        "Roof",
+        "Self Boost"
+      ],
+      "original_distance": 362.2582092285156,
+      "distance": 362.2582092285156,
+      "viewangles": [
+        5.334865570068359,
+        179.72705078125
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 1,
+      "distance_alpha": 0.9965981841087341,
+      "in_range": true,
+      "bestname": "Self Boost",
+      "icon_offset": 0,
+      "show_icon": true,
+      "visible_alpha": 1,
+      "weapon": "weapon_knife",
+      "position": [
+        2682.334716796875,
+        398.8352355957031,
+        393.9740295410156
+      ],
+      "is_visible": true,
+      "on_fov": true,
+      "in_range_text": true
+    }
+  ],
+  "de_dust2_old": [
+    {
+      "position": [
+        290.59661865234375,
+        327.826416015625,
+        10.717048645019531
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Outside Long",
+        "CT Long Door"
+      ],
+      "original_distance": 319.71966552734375,
+      "distance": 319.71966552734375,
+      "viewangles": [
+        -80.36495208740234,
+        55.46026611328125
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 1,
+      "distance_alpha": 0.9979359873074735,
+      "visible_alpha": 0,
+      "bestname": "CT Long Door",
+      "icon_offset": 0,
+      "vector": null,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "in_range_text": true,
+      "in_range": true,
+      "grenade": {
+        "run": 25,
+        "jump": true
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        198.66111755371094,
+        448.73748779296875,
+        54.92823028564453
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Outside Long",
+        "Long Alley"
+      ],
+      "original_distance": 350.6767578125,
+      "distance": 350.6767578125,
+      "viewangles": [
+        -60,
+        7
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 1,
+      "distance_alpha": 0.9970128096731206,
+      "visible_alpha": 0,
+      "bestname": "Long Alley",
+      "icon_offset": 0,
+      "is_visible": false,
+      "vector": null,
+      "in_range_text": true,
+      "weapon": "weapon_molotov",
+      "description": "Have a teammate push when this lands",
+      "in_range": true,
+      "grenade": {
+        "jump": true,
+        "delay": 1,
+        "run": 23
+      },
+      "show_icon": true
+    },
+    {
+      "offscreen_offset": 0,
+      "position": [
+        528.0140991210938,
+        512.6616821289062,
+        3.09033203125
+      ],
+      "on_fov_color": 1,
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Inside Long Door",
+        "Long Corner"
+      ],
+      "original_distance": 41.6733512878418,
+      "distance": 41.6733512878418,
+      "viewangles": [
+        -17.940027236938477,
+        43.245975494384766
+      ],
+      "on_fov": true,
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 1,
+      "distance_alpha": 1,
+      "visible_alpha": 1,
+      "bestname": "Long Corner",
+      "icon_offset": 0,
+      "in_fov_select_mp": 1,
+      "vector": null,
+      "is_visible": true,
+      "weapon": "weapon_molotov",
+      "in_range_text": true,
+      "in_range": true,
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": 0,
+        "strength": 0.5,
+        "jump": true,
+        "delay": 7,
+        "run": 5
+      },
+      "show_icon": true
+    },
+    {
+      "offscreen_offset": 0,
+      "position": [
+        1126.856689453125,
+        736.8665771484375,
+        2.8537673950195312
+      ],
+      "on_fov_color": 0,
+      "render_vector": null,
+      "text_offset": 2,
+      "name": [
+        "Long Alley",
+        "T Long Door"
+      ],
+      "original_distance": 624.5181274414062,
+      "distance": 629.5724487304688,
+      "viewangles": [
+        -69,
+        -133.5755615234375
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 1,
+      "distance_alpha": 0.9689674244989552,
+      "visible_alpha": 0,
+      "bestname": "T Long Door",
+      "icon_offset": 2,
+      "on_fov": true,
+      "vector": null,
+      "in_fov_select_mp": 1,
+      "weapon": "weapon_molotov",
+      "in_range_text": true,
+      "is_visible": false,
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "recovery_yaw": 90,
+        "run": 25
+      },
+      "in_range": true
+    },
+    {
+      "position": [
+        -307.4917297363281,
+        1988.3380126953125,
+        -125.2979507446289
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Inside Long Doors",
+        "B Fakeduck"
+      ],
+      "original_distance": 1699.8565673828125,
+      "distance": 1699.8565673828125,
+      "viewangles": [
+        -26,
+        163.02464294433594
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "bestname": "B Fakeduck",
+      "icon_offset": 0,
+      "vector": null,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "in_range_text": false,
+      "in_range": false,
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": 65,
+        "strength": 0.5,
+        "jump": true,
+        "delay": 5,
+        "run": 38
+      },
+      "show_icon": true
+    },
+    {
+      "offscreen_offset": 0,
+      "position": [
+        1585.594970703125,
+        1688.723388671875,
+        27.906326293945312
+      ],
+      "on_fov_color": 0.021778402850031853,
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Long A",
+        "Long Doors"
+      ],
+      "original_distance": 1564.280029296875,
+      "distance": 1564.280029296875,
+      "viewangles": [
+        -5.539995193481445,
+        -135
+      ],
+      "on_fov": true,
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "bestname": "Long Doors",
+      "icon_offset": 0,
+      "in_fov_select_mp": 1,
+      "vector": null,
+      "in_range_text": false,
+      "weapon": "weapon_molotov",
+      "is_visible": true,
+      "in_range": false,
+      "grenade": {
+        "recovery_yaw": 0,
+        "strength": 0.5,
+        "delay": 2,
+        "jump": true,
+        "run": 15
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        -1074.44775390625,
+        -179.6939239501953,
+        154.0469207763672
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "T Start",
+        "T Ramp"
+      ],
+      "original_distance": 1765.7052001953125,
+      "distance": 1765.7052001953125,
+      "viewangles": [
+        -43.17497634887695,
+        -168.69088745117188
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "bestname": "T Ramp",
+      "icon_offset": 0,
+      "is_visible": false,
+      "vector": null,
+      "in_range_text": false,
+      "weapon": "weapon_molotov",
+      "description": "Wait  for  Molly  to  Land",
+      "in_range": false,
+      "grenade": {
+        "run": 5,
+        "jump": true
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        51.106388092041016,
+        367.96826171875,
+        2.9697036743164062
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Top Mid",
+        "Bricks"
+      ],
+      "original_distance": 515.486572265625,
+      "distance": 517.2196655273438,
+      "viewangles": [
+        2.80487322807312,
+        -61.38579177856445
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 1,
+      "distance_alpha": 0.9858637219061201,
+      "visible_alpha": 0,
+      "bestname": "T Alley",
+      "icon_offset": 1,
+      "vector": null,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "in_range_text": true,
+      "in_range": true,
+      "grenade": {
+        "delay": 1,
+        "jump": true,
+        "recovery_yaw": -90,
+        "run": 5
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        42.55895233154297,
+        383.6536865234375,
+        3.432373046875
+      ],
+      "render_vector": null,
+      "text_offset": 1,
+      "name": [
+        "Top Mid",
+        "T Alley"
+      ],
+      "original_distance": 519.1007690429688,
+      "distance": 517.2196655273438,
+      "viewangles": [
+        -6.105133533477783,
+        -61.440792083740234
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 1,
+      "distance_alpha": 0.9858637219061201,
+      "visible_alpha": 0,
+      "bestname": "T Alley",
+      "icon_offset": 1,
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "is_visible": false,
+      "in_range_text": true,
+      "grenade": {
+        "run": 22,
+        "recovery_yaw": -90
+      },
+      "in_range": true
+    },
+    {
+      "position": [
+        409.1577453613281,
+        1796.0882568359375,
+        96.03125
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Short Stairs",
+        "Catwalk"
+      ],
+      "original_distance": 1279.419189453125,
+      "distance": 1279.419189453125,
+      "viewangles": [
+        -54.73505783081055,
+        -139.159912109375
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0.470718877394006,
+      "visible_alpha": 0,
+      "bestname": "Catwalk",
+      "icon_offset": 0,
+      "vector": null,
+      "in_range_text": false,
+      "weapon": "weapon_molotov",
+      "is_visible": false,
+      "in_range": true,
+      "grenade": {
+        "delay": 2,
+        "jump": true,
+        "recovery_yaw": 30,
+        "run": 11
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        -631.4550170898438,
+        1519.940185546875,
+        -111.96875
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Lower Tunnel",
+        "Mid Barrels"
+      ],
+      "original_distance": 1545.3211669921875,
+      "distance": 1545.3211669921875,
+      "viewangles": [
+        -23.484745025634766,
+        -51.77573013305664
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "bestname": "Mid Barrels",
+      "icon_offset": 0,
+      "is_visible": false,
+      "vector": null,
+      "in_range_text": false,
+      "weapon": "weapon_molotov",
+      "description": "semi-safe",
+      "in_range": false,
+      "grenade": {
+        "recovery_jump": true,
+        "delay": 12,
+        "recovery_yaw": -51,
+        "run": 13
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        -594.4305419921875,
+        1423.8739013671875,
+        -111.96875
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Lower Tunnel",
+        "Mid Barrels "
+      ],
+      "original_distance": 1456.2242431640625,
+      "distance": 1456.2242431640625,
+      "viewangles": [
+        -14.18976879119873,
+        -91.32089233398438
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0.1117238708895757,
+      "visible_alpha": 0,
+      "bestname": "Mid Barrels ",
+      "icon_offset": 0,
+      "is_visible": false,
+      "vector": null,
+      "in_range_text": false,
+      "weapon": "weapon_molotov",
+      "description": "UNSAFE",
+      "in_range": true,
+      "grenade": {
+        "run_yaw": 57,
+        "recovery_yaw": -139,
+        "jump": true,
+        "run": 28
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        -470.74664306640625,
+        1934.9952392578125,
+        -127.3278579711914
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Mid Doors",
+        "B Doors"
+      ],
+      "original_distance": 1743.6998291015625,
+      "distance": 1743.6998291015625,
+      "viewangles": [
+        -4.18008279800415,
+        132.8433837890625
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "bestname": "B Doors",
+      "icon_offset": 0,
+      "vector": null,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "in_range_text": false,
+      "in_range": false,
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "recovery_yaw": 93,
+        "run": 26
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        -470.7393493652344,
+        1935.0076904296875,
+        -127.32785034179688
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Mid Doors",
+        "B Doors"
+      ],
+      "original_distance": 1722.0770263671875,
+      "distance": 1722.0770263671875,
+      "viewangles": [
+        -2.6400816440582275,
+        132.89837646484375
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "bestname": "B Doors",
+      "icon_offset": 0,
+      "vector": null,
+      "in_range_text": false,
+      "weapon": "weapon_hegrenade",
+      "is_visible": false,
+      "in_range": false,
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "recovery_yaw": 93,
+        "run": 27
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        -694.7962646484375,
+        443.3543701171875,
+        8.007179260253906
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Top of Mid",
+        "Cat"
+      ],
+      "original_distance": 1238.641845703125,
+      "distance": 1238.641845703125,
+      "viewangles": [
+        -7.534957408905029,
+        55.92181396484375
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0.5350374702912073,
+      "visible_alpha": 0,
+      "bestname": "Cat",
+      "icon_offset": 0,
+      "is_visible": false,
+      "vector": null,
+      "in_range_text": false,
+      "weapon": "weapon_molotov",
+      "description": "enemy has to smoke or push",
+      "in_range": true,
+      "grenade": {
+        "run": 2
+      },
+      "show_icon": true
+    },
+    {
+      "position": [
+        -677.9392700195312,
+        460.96844482421875,
+        7.668609619140625
+      ],
+      "render_vector": null,
+      "text_offset": 0,
+      "name": [
+        "Top of Mid",
+        "Lower Tunnel"
+      ],
+      "original_distance": 1220.79150390625,
+      "distance": 1220.79150390625,
+      "viewangles": [
+        12.485063552856445,
+        45.196781158447266
+      ],
+      "in_range_draw_mp": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0.5612663387133197,
+      "visible_alpha": 0,
+      "bestname": "Lower Tunnel",
+      "icon_offset": 0,
+      "vector": null,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "in_range_text": false,
+      "in_range": true,
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "recovery_yaw": 90,
+        "run": 26
+      },
+      "show_icon": true
+    }
+  ],
+  "de_mirage": [
+    {
+      "name": [
+        "Bombsite A",
+        "Palace Hold"
+      ],
+      "viewangles": [
+        -10.614998817443848,
+        127.49542236328125
+      ],
+      "position": [
+        -242.27435302734375,
+        -1839.764892578125,
+        -167.96875
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": []
+    },
+    {
+      "position": [
+        -719.7412109375,
+        -1215.1160888671875,
+        -167.96875
+      ],
+      "viewangles": [
+        6.599959850311279,
+        -52.310035705566406
+      ],
+      "weapon": "weapon_molotov",
+      "description": "Specific throw so they cant hold",
+      "grenade": {
+        "recovery_yaw": 55,
+        "jump": true,
+        "run": 36
+      },
+      "name": [
+        "Connector",
+        "Palace [Hold]"
+      ]
+    },
+    {
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": -170,
+        "run_yaw": 180,
+        "jump": true,
+        "delay": 8,
+        "run": 17
+      },
+      "name": [
+        "Palace Alley",
+        "T Ramp"
+      ],
+      "viewangles": [
+        1.6499370336532593,
+        -130.23439025878906
+      ],
+      "position": [
+        870.9094848632812,
+        -1170.35400390625,
+        -261.9792785644531
+      ],
+      "weapon": "weapon_hegrenade",
+      "description": "they might rush"
+    }
+  ]
+}

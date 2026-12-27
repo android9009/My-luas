@@ -1,0 +1,5396 @@
+{
+  "workshop/2185699891/csgohub_prac": [
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        936.0399780273438,
+        -1032.010009765625,
+        -257.94744873046875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Alley",
+        "CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -12.779999732971191,
+        -143.9199981689453
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Roof",
+        "Middle of Boxes in A"
+      ],
+      "position": [
+        875.968994140625,
+        -1209.68994140625,
+        -108.90619659423828
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -21.65130043029785,
+        -149.33599853515625
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Roof",
+        "Stairs"
+      ],
+      "position": [
+        1148.4000244140625,
+        -1183.9599609375,
+        -205.57000732421875
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -43.183799743652344,
+        -165.2550048828125
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Roof",
+        "Jungle"
+      ],
+      "position": [
+        815.968994140625,
+        -1457.4000244140625,
+        -108.90619659423828
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -26.919099807739258,
+        -174.36700439453125
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Window",
+        "Window (Oneway)"
+      ],
+      "position": [
+        -1209.0799560546875,
+        -873.27099609375,
+        -167.906005859375
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -48.2140007019043,
+        66.40499877929688
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "B Bombsite"
+      ],
+      "position": [
+        -292.9570007324219,
+        651.0549926757812,
+        -79.90619659423828
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -38.38330078125,
+        -168.9149932861328
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Back of Top Mid",
+        "Short"
+      ],
+      "position": [
+        399.968994140625,
+        -17.062000274658203,
+        -199.76400756835938
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -47.08539962768555,
+        -174.25399780273438
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        1135.969970703125,
+        647.9760131835938,
+        -261.3290100097656
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Connector"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -28.565799713134766,
+        -140.28199768066406
+      ]
+    },
+    {
+      "position": [
+        -160.031005859375,
+        887.9760131835938,
+        -135.2657012939453
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "vector": null,
+      "name": [
+        "Alley",
+        "B Short"
+      ],
+      "weapon": "weapon_smokegrenade",
+      "position_visibility": [
+        0,
+        -15,
+        0
+      ],
+      "viewangles": [
+        -44.55820083618164,
+        -134.51699829101562
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Kitchen Window"
+      ],
+      "position": [
+        -784.013916015625,
+        623.9688110351562,
+        -75.96869659423828
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -60.94459915161133,
+        -151.41700744628906
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Bench"
+      ],
+      "position": [
+        -539.6489868164062,
+        520.031005859375,
+        -81.25669860839844
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -41.707000732421875,
+        -178.88900756835938
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -903.968994140625,
+        -376.031005859375,
+        -158.42599487304688
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Short",
+        "Palace"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -17.02630043029785,
+        -60.06589889526367
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Back of Top Mid",
+        "Connector"
+      ],
+      "position": [
+        398.968994140625,
+        174.5260009765625,
+        -248.86700439453125
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -47.1338996887207,
+        -136.7899932861328
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Palace",
+        "Balcony"
+      ],
+      "position": [
+        367.968994140625,
+        -2207.199951171875,
+        -39.90620040893555
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -9.949469566345215,
+        -131.94700622558594
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -261.3890075683594,
+        -1546.3599853515625,
+        -167.906005859375
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Sandwich",
+        "Jungle-Connector"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -41.182098388671875,
+        -7.274809837341309
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -1952.030029296875,
+        691.4149780273438,
+        -47.90620040893555
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Balcony",
+        "Kitchen Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        14.49590015411377,
+        -87.39969635009766
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -1952.03125,
+        651.1085815429688,
+        -43.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Balcony",
+        "Kitchen Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        19.150299072265625,
+        -87.13200378417969
+      ]
+    },
+    {
+      "grenade": {
+        "run": 4
+      },
+      "position": [
+        150.96896362304688,
+        -2071.96875,
+        -167.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Under Balcony",
+        "Palace"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -32.786399841308594,
+        101.52200317382812
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Roof",
+        "Sandwich"
+      ],
+      "position": [
+        831.9558715820312,
+        -1255.1904296875,
+        -108.96875
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -19.85740089416504,
+        -165.01600646972656
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Window",
+        "Underpass"
+      ],
+      "position": [
+        -1183.969970703125,
+        -456.031005859375,
+        -167.906005859375
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        6.760690212249756,
+        -69.76329803466797
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Window"
+      ],
+      "position": [
+        360.0799865722656,
+        -691.969970703125,
+        -162.5
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -32.529998779296875,
+        177.89999389648438
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "Middle"
+      ],
+      "position": [
+        -1711.999755859375,
+        -1128.03125,
+        -187.9687042236328
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -35.025001525878906,
+        34.837799072265625
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -148.02999877929688,
+        353.0299987792969,
+        -34.43000030517578
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "B Default"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -47.47999954223633,
+        178.9499969482422
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -160.02999877929688,
+        887.969970703125,
+        -135.3300018310547
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Market Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -50.380001068115234,
+        -146.49000549316406
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -160.02999877929688,
+        887.969970703125,
+        -135.3300018310547
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Market Door"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -45.0099983215332,
+        -152.8800048828125
+      ]
+    },
+    {
+      "grenade": {
+        "run": 4
+      },
+      "position": [
+        -807.969970703125,
+        -1235.969970703125,
+        -167.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Connector",
+        "Underpass"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        6.940000057220459,
+        48.20000076293945
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Palace",
+        "Under Balcony"
+      ],
+      "position": [
+        16.030000686645508,
+        -2359.989990234375,
+        -39.970001220703125
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        9.710000038146973,
+        73.4000015258789
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Under Balcony",
+        "A Ramp"
+      ],
+      "position": [
+        150.968994140625,
+        -1914.03125,
+        -167.9687042236328
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -5.509900093078613,
+        -165.24560546875
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Under Balcony",
+        "A Ramp"
+      ],
+      "position": [
+        -44.650001525878906,
+        -1922.030029296875,
+        -167.97000122070312
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -13.100000381469727,
+        104.0999984741211
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -752.030029296875,
+        -52.43000030517578,
+        -161.8800048828125
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Short",
+        "Middle"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -52.9900016784668,
+        -84.4000015258789
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Car",
+        "B Apartments"
+      ],
+      "position": [
+        -2114.030029296875,
+        706.4600219726562,
+        -134.9600067138672
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -1.5499999523162842,
+        173
+      ]
+    },
+    {
+      "grenade": {
+        "run": 20
+      },
+      "position": [
+        -1165.969970703125,
+        568.97998046875,
+        -79.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Apartments",
+        "Car"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -3.569999933242798,
+        -80.9000015258789
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -552.3699951171875,
+        -1309.030029296875,
+        -163.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Stairs",
+        "A Ramp"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -77.31999969482422,
+        -17.639999389648438
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Short"
+      ],
+      "position": [
+        360.05999755859375,
+        -691.97998046875,
+        -162.49000549316406
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -23.5,
+        162.36000061035156
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        1148.4000244140625,
+        -1183.9599609375,
+        -205.57000732421875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Roof",
+        "Short"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -32.25,
+        153.7899932861328
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Balcony"
+      ],
+      "position": [
+        -595.4199829101562,
+        520.0700073242188,
+        -83.02999877929688
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -50.20000076293945,
+        171.47999572753906
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Bombsite",
+        "Kitchen (Oneway)"
+      ],
+      "position": [
+        -1872.5400390625,
+        -247.97000122070312,
+        -163.90744018554688
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        15.699999809265137,
+        -141.9199981689453
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Triple Boxes",
+        "Stairs"
+      ],
+      "position": [
+        -253.97000122070312,
+        -2134.080078125,
+        -172.88743591308594
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -77.16999816894531,
+        113.31999969482422
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Jungle",
+        "A Ramp"
+      ],
+      "position": [
+        -1119.969970703125,
+        -1527.0400390625,
+        -156.01744079589844
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -12.789999961853027,
+        -0.6600000262260437
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Alley",
+        "A Bombsite (Popflash)"
+      ],
+      "position": [
+        743.969970703125,
+        -1719.280029296875,
+        -249.5800018310547
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -5.380000114440918,
+        176.13999938964844
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -1710.969970703125,
+        -1489.3299560546875,
+        -257.9100036621094
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT",
+        "A Ramp"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -56.86000061035156,
+        -1.2000000476837158
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -2026.3599853515625,
+        -2029.969970703125,
+        -299.06744384765625
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "B Bombsite"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -29.43000030517578,
+        86.93000030517578
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -2031.969970703125,
+        -1957.02001953125,
+        -300.42999267578125
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT",
+        "B Default"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -37.83000183105469,
+        88.80999755859375
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -1071.969970703125,
+        -380.0299987792969,
+        -263.9700012207031
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Tetris"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -28.040000915527344,
+        -50.060001373291016
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -91.08999633789062,
+        -1418.030029296875,
+        -115.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Tetris",
+        "Stairs"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -31.760000228881836,
+        -62.540000915527344
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Stairs",
+        "A Bombsite"
+      ],
+      "position": [
+        -496.0299987792969,
+        -1309.030029296875,
+        -159.97000122070312
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -60.06999969482422,
+        -77.05999755859375
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        1135.989990234375,
+        647.969970703125,
+        -261.3900146484375
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Short"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -43.86000061035156,
+        -156.64999389648438
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 71
+      },
+      "position": [
+        1422.989990234375,
+        34.83000183105469,
+        -167.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "weapon": "weapon_smokegrenade",
+      "visible_alpha": 0,
+      "render_vector": null,
+      "vector": null,
+      "distance_alpha": 0,
+      "name": [
+        "T Spawn",
+        "Window"
+      ],
+      "duck": true,
+      "position_visibility": [
+        -44,
+        0,
+        0
+      ],
+      "viewangles": [
+        -26.15999984741211,
+        -166.36000061035156
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        496.0299987792969,
+        679.969970703125,
+        -135.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "B Arch"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -45.70000076293945,
+        -165.3300018310547
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "fov": 0.10000000149011612
+      },
+      "position": [
+        -1710.969970703125,
+        -1208.030029296875,
+        -255.0800018310547
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "Alley"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -48.810001373291016,
+        67.43000030517578
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        1239.969970703125,
+        -1159.969970703125,
+        -246.27000427246094
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Alley",
+        "Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -48.65999984741211,
+        -173.19000244140625
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        1127.97998046875,
+        -1208,
+        -108.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Alley",
+        "Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -26.3700008392334,
+        166.50999450683594
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 15
+      },
+      "position": [
+        1398.969970703125,
+        -1255.969970703125,
+        -167.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "B Bombsite"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -32.290000915527344,
+        159.60000610351562
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 24
+      },
+      "position": [
+        1398.969970703125,
+        -1255.969970703125,
+        -167.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "B Default"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -41.43000030517578,
+        155.1999969482422
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -1711.969970703125,
+        -761.030029296875,
+        -167.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "Palace"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -32.65999984741211,
+        -38.86000061035156
+      ]
+    },
+    {
+      "grenade": {
+        "fov": 0.20000000298023224,
+        "jump": true,
+        "run": 40
+      },
+      "position": [
+        1422.989990234375,
+        -248.00999450683594,
+        -167.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Balcony"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -46.5,
+        162.47999572753906
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        494.6600036621094,
+        583.5999755859375,
+        -124
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "B Arch"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -53.79999923706055,
+        -176.5500030517578
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Window",
+        "Window (Oneway)"
+      ],
+      "position": [
+        -1120.030029296875,
+        -456,
+        -167.97000122070312
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        54.41999816894531,
+        -81.43000030517578
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Window",
+        "Window (Oneway)"
+      ],
+      "position": [
+        -1120.010009765625,
+        -796,
+        -167.97000122070312
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        8.229999542236328,
+        85.80000305175781
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Bombsite",
+        "A Ramp"
+      ],
+      "position": [
+        -554.9686889648438,
+        -2103.693359375,
+        -179.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -10.479100227355957,
+        48.569000244140625
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Trash Bin",
+        "B Apartments"
+      ],
+      "position": [
+        -2416,
+        -115.76000213623047,
+        -157.97000122070312
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -28.170000076293945,
+        44.119998931884766
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Trash Bin",
+        "B Apartments"
+      ],
+      "position": [
+        -2416,
+        -115.76000213623047,
+        -157.97000122070312
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -28.170000076293945,
+        44.119998931884766
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Triple Boxes",
+        "Tetris"
+      ],
+      "position": [
+        -365,
+        -2173.030029296875,
+        -176.19000244140625
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -26,
+        44.65999984741211
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Tetris",
+        "Triple Boxes"
+      ],
+      "position": [
+        -31.920000076293945,
+        -1418.02001953125,
+        -167.97000122070312
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -19.770000457763672,
+        -138.1199951171875
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Cart",
+        "Connector"
+      ],
+      "position": [
+        343.29998779296875,
+        -621.6199951171875,
+        -163.42999267578125
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -14.390000343322754,
+        -171.27999877929688
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Apartments",
+        "Short"
+      ],
+      "position": [
+        -1367.969970703125,
+        815.989990234375,
+        -79.97000122070312
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -3.809999942779541,
+        -160.3800048828125
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Short",
+        "B Bombsite"
+      ],
+      "position": [
+        -944.5599975585938,
+        -119.97000122070312,
+        -167.97000122070312
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -30.25,
+        26.389999389648438
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Window",
+        "Middle"
+      ],
+      "position": [
+        -1120,
+        -854.3800048828125,
+        -167.97000122070312
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -42.45000076293945,
+        135.64999389648438
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Stairs",
+        "Connector"
+      ],
+      "position": [
+        -496.0299987792969,
+        -1309.030029296875,
+        -159.97000122070312
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -65.18000030517578,
+        -10.260000228881836
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Stairs",
+        "A Bombsite"
+      ],
+      "position": [
+        -496,
+        -1392.27001953125,
+        -114.94000244140625
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -47.81999969482422,
+        93.06999969482422
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        1257.794921875,
+        -871.9686889648438,
+        -143.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -21.81999969482422,
+        -144.33999633789062
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Roof",
+        "Under Balcony"
+      ],
+      "position": [
+        814.9688110351562,
+        -1549.0091552734375,
+        -108.96869659423828
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -27.969999313354492,
+        163.5500030517578
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Ramp",
+        "T Ramp (Oneway)"
+      ],
+      "position": [
+        457.9700012207031,
+        -1712,
+        -240.9499969482422
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -10.479999542236328,
+        133.13999938964844
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Tetris",
+        "CT"
+      ],
+      "position": [
+        -91.08999633789062,
+        -1418.010009765625,
+        -115.97000122070312
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -28.219999313354492,
+        -114.37999725341797
+      ]
+    },
+    {
+      "position": [
+        1422.97998046875,
+        70.97000122070312,
+        -112.9000015258789
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "vector": null,
+      "name": [
+        "T Spawn",
+        "Cat"
+      ],
+      "weapon": "weapon_smokegrenade",
+      "position_visibility": [
+        -47,
+        0,
+        0
+      ],
+      "viewangles": [
+        -32.650001525878906,
+        -163.52999877929688
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Bombsite",
+        "Alley"
+      ],
+      "position": [
+        -1862.969970703125,
+        176.02000427246094,
+        -159.97000122070312
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -42.81999969482422,
+        21.950000762939453
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 15
+      },
+      "position": [
+        -1863.969970703125,
+        335.9700012207031,
+        -159.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Bombsite",
+        "Palace"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -31.190000534057617,
+        -51.150001525878906
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Bombsite",
+        "Kitchen (Oneway)"
+      ],
+      "position": [
+        -1435.969970703125,
+        283.9700012207031,
+        -167.97000122070312
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -6.46999979019165,
+        -131.30999755859375
+      ]
+    },
+    {
+      "position": [
+        32.0099983215332,
+        -2375.9599609375,
+        -39.970001220703125
+      ],
+      "distance_width_mp": 0,
+      "weapon": "weapon_smokegrenade",
+      "visible_alpha": 0,
+      "render_vector": null,
+      "vector": null,
+      "name": [
+        "Palace",
+        "Balcony"
+      ],
+      "approach_accurate": false,
+      "distance_alpha": 0,
+      "viewangles": [
+        4.909999847412109,
+        59.560001373291016
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -879.969970703125,
+        -1306.030029296875,
+        -167.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Jungle",
+        "A Ramp"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -72.4800033569336,
+        -11.119999885559082
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Window"
+      ],
+      "position": [
+        160.0312957763672,
+        39.9807014465332,
+        -206.57850646972656
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -31.152999877929688,
+        -31.537399291992188
+      ]
+    },
+    {
+      "grenade": {
+        "run": 4
+      },
+      "position": [
+        223.9687957763672,
+        -2375.96875,
+        -39.96870040893555
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Palace",
+        "Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -2.256200075149536,
+        137.98719787597656
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 38
+      },
+      "position": [
+        141.235107421875,
+        -2375.96875,
+        -39.96870040893555
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Palace",
+        "CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        9.359800338745117,
+        120.6531982421875
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -160.0312042236328,
+        887.9688110351562,
+        -135.32809448242188
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Short"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -69.60160064697266,
+        -120.6052017211914
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -160.0312042236328,
+        887.9688110351562,
+        -135.32809448242188
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Middle Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -54.8577995300293,
+        -120.48660278320312
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -160.0312042236328,
+        887.9688110351562,
+        -135.32809448242188
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "B Site"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -58.861698150634766,
+        -159.50900268554688
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Back of B"
+      ],
+      "position": [
+        -784.013916015625,
+        623.9688110351562,
+        -75.96869659423828
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -56.80459976196289,
+        -158.06170654296875
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -148.0312042236328,
+        353.03131103515625,
+        -34.42770004272461
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Balcony"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -56.72460174560547,
+        167.4539031982422
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "fov": 0.10000000149011612
+      },
+      "position": [
+        -148.0312042236328,
+        353.03131103515625,
+        -34.42770004272461
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Ninja Box"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -60.37260055541992,
+        -179.84129333496094
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -148.0312042236328,
+        353.03131103515625,
+        -34.42770004272461
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Bench"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -45.78730010986328,
+        -177.84129333496094
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 20
+      },
+      "position": [
+        -351.96868896484375,
+        887.9688110351562,
+        -124.97450256347656
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "A CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -39.90890121459961,
+        -98.972900390625
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -459.96868896484375,
+        887.9871826171875,
+        -71.96869659423828
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "A Stairs"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -37.56560134887695,
+        -91.07559967041016
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -160.0312042236328,
+        887.9688110351562,
+        -135.32809448242188
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "A Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -36.50149917602539,
+        -101.47489929199219
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 3
+      },
+      "position": [
+        -161.0312042236328,
+        728.35302734375,
+        -71.96869659423828
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "A Spot"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -38.045101165771484,
+        -96.33709716796875
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -161.0312042236328,
+        728.35302734375,
+        -71.96869659423828
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Car"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -39.56809997558594,
+        -179.46380615234375
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0.5
+      },
+      "position": [
+        87.96880340576172,
+        -2165.96875,
+        -110.23259735107422
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "vector": null,
+      "name": [
+        "Under Balcony",
+        "A Ramp (Oneway)"
+      ],
+      "duck": true,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        45.802799224853516,
+        -158.05230712890625
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Apartments",
+        "Short"
+      ],
+      "position": [
+        -1793.28515625,
+        839.9990234375,
+        -47.96870040893555
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        6.235899925231934,
+        -50.609901428222656
+      ]
+    },
+    {
+      "grenade": {
+        "run": 12
+      },
+      "position": [
+        -1520.03125,
+        680.0313110351562,
+        -47.96870040893555
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Apartments",
+        "Kitchen Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -6.106100082397461,
+        105.3843002319336
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 21
+      },
+      "position": [
+        -1863.96875,
+        335.96881103515625,
+        -159.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Bombsite",
+        "A CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -45.502601623535156,
+        -68.2842025756836
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -1438.0303955078125,
+        -848.0311889648438,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT",
+        "CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -52.76319885253906,
+        -71.04409790039062
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0.5
+      },
+      "position": [
+        -2364.137939453125,
+        808.3123779296875,
+        -80.25890350341797
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Car",
+        "Car (Oneway)"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -10.098999977111816,
+        -160.88670349121094
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0.5
+      },
+      "position": [
+        -1120.0263671875,
+        -796.0170288085938,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Window",
+        "Boost"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -11.55109977722168,
+        84.04779815673828
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ninja",
+        "Stairs"
+      ],
+      "position": [
+        -129.518798828125,
+        -2413.96875,
+        -163.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -16.511999130249023,
+        110.25830078125
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ninja",
+        "Stairs"
+      ],
+      "position": [
+        -284.4812927246094,
+        -2413.995361328125,
+        -163.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -16.632999420166016,
+        100.91130065917969
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Palace",
+        "Stairs"
+      ],
+      "position": [
+        223.9687957763672,
+        -2375.96875,
+        -39.96870040893555
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -12.760700225830078,
+        149.00369262695312
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 12
+      },
+      "position": [
+        1398.969970703125,
+        -1255.969970703125,
+        -167.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Kitchen Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -46,
+        159.89999389648438
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT",
+        "Kitchen Window"
+      ],
+      "position": [
+        -1434.03125,
+        -1173.96875,
+        -167.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -62.73419952392578,
+        117.42040252685547
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT",
+        "Kitchen Door"
+      ],
+      "position": [
+        -1434.03125,
+        -1173.96875,
+        -167.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -58.462501525878906,
+        125.67870330810547
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        560.8319702148438,
+        -1128.03125,
+        -127.96869659423828
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Stairs"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -71.40809631347656,
+        -155.88169860839844
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        592.0313110351562,
+        -1200.03125,
+        -223.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -68.43000030517578,
+        -159.9759979248047
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        700.0546264648438,
+        -1127.962890625,
+        -251.0386962890625
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -53.78919982910156,
+        -141.09979248046875
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Tetris",
+        "Boxes"
+      ],
+      "position": [
+        -91.09380340576172,
+        -1418.03125,
+        -115.96869659423828
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -1.0328999757766724,
+        -106.79969787597656
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Underpass",
+        "Connector"
+      ],
+      "position": [
+        -1071.96875,
+        -380.03118896484375,
+        -263.96868896484375
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -5.565400123596191,
+        -46.355201721191406
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Underpass",
+        "Jungle"
+      ],
+      "position": [
+        -1071.96875,
+        -380.03118896484375,
+        -263.96868896484375
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -61.862300872802734,
+        -71.78929901123047
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Underpass",
+        "Jungle"
+      ],
+      "position": [
+        -968.0311889648438,
+        -379.9884033203125,
+        -345.97088623046875
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -59.77299880981445,
+        -76.17720031738281
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Underpass",
+        "Short"
+      ],
+      "position": [
+        -968.0311889648438,
+        -380.0129089355469,
+        -345.9585876464844
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -44.94710159301758,
+        -76.86599731445312
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0.5
+      },
+      "position": [
+        -968.019287109375,
+        -313.97509765625,
+        -367.96868896484375
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Underpass",
+        "Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -50.291175842285156,
+        -109.9136962890625
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -1216.03125,
+        -1526.96875,
+        -155.27769470214844
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Jungle",
+        "Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -64.25360107421875,
+        117.78379821777344
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -1216.03125,
+        -1526.96875,
+        -155.27769470214844
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Jungle",
+        "Arch"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -55.040000915527344,
+        97.02339935302734
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 19
+      },
+      "position": [
+        -2655.96875,
+        447.96881103515625,
+        -167.86570739746094
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Bench",
+        "Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -65.63390350341797,
+        -42.08689880371094
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Short",
+        "Short"
+      ],
+      "position": [
+        -909.9686889648438,
+        78.03130340576172,
+        -165.9687042236328
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -28.15169906616211,
+        -16.312400817871094
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        1257.794921875,
+        -871.9686889648438,
+        -143.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -42.51210021972656,
+        -160.44839477539062
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        814.9688110351562,
+        -1549.0091552734375,
+        -108.96869659423828
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Roof",
+        "Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -66.25060272216797,
+        -178.4272003173828
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        814.9688110351562,
+        -1549.0091552734375,
+        -108.96869659423828
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Roof",
+        "Stairs"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -68.45059967041016,
+        -178.4272003173828
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 13
+      },
+      "position": [
+        1422.9893798828125,
+        34.83060073852539,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -34.74380111694336,
+        -128.13099670410156
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 10
+      },
+      "position": [
+        1422.96875,
+        70.96880340576172,
+        -112.90270233154297
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -64.76370239257812,
+        -141.52110290527344
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 40
+      },
+      "position": [
+        1359.3033447265625,
+        519.9722900390625,
+        -258.40380859375
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Stairs"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -75.98719787597656,
+        -130.96170043945312
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ticket Booth",
+        "Connector"
+      ],
+      "position": [
+        -911.7371826171875,
+        -2534.902587890625,
+        -167.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -16.30069923400879,
+        68.12310028076172
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -911.7371215820312,
+        -2534.902587890625,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ticket Booth",
+        "A Ramp"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -66.03170013427734,
+        43.07619857788086
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Under Balcony",
+        "Balcony"
+      ],
+      "position": [
+        150.968994140625,
+        -2071.96875,
+        -167.9687042236328
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -74.51969909667969,
+        -91.2853012084961
+      ]
+    },
+    {
+      "grenade": {
+        "run": 4
+      },
+      "position": [
+        -807.9686889648438,
+        -1235.96875,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Connector",
+        "Cat"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        2.467900037765503,
+        70.07489776611328
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        399.5474853515625,
+        280.4082946777344,
+        -254.61070251464844
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Top Mid",
+        "Cat"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -73.77269744873047,
+        -133.28860473632812
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        399.5474853515625,
+        280.4082946777344,
+        -254.61070251464844
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Top Mid",
+        "Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -48.543701171875,
+        -119.69239807128906
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 12
+      },
+      "position": [
+        447.96881103515625,
+        679.9688110351562,
+        -165.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -50.92789840698242,
+        -113.19120025634766
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 3
+      },
+      "position": [
+        496.03131103515625,
+        679.9688110351562,
+        -135.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Stairs"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -35.76169967651367,
+        -115.82050323486328
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ninja",
+        "CT"
+      ],
+      "position": [
+        -129.518798828125,
+        -2413.96875,
+        -163.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -3.1459999084472656,
+        166.32069396972656
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ninja",
+        "Connector"
+      ],
+      "position": [
+        -129.518798828125,
+        -2413.96875,
+        -163.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -14.9399995803833,
+        117.22010040283203
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ninja",
+        "Connector"
+      ],
+      "position": [
+        -284.4812927246094,
+        -2413.96875,
+        -163.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -6.106900215148926,
+        108.12860107421875
+      ]
+    },
+    {
+      "grenade": {
+        "fov": 0.25999999046325684,
+        "jump": true,
+        "run": 15
+      },
+      "position": [
+        -2026.396484375,
+        -2029.96875,
+        -299.1199951171875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "Middle (Deep)"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -46.2328987121582,
+        35.09640121459961
+      ]
+    },
+    {
+      "grenade": {
+        "run": 20
+      },
+      "position": [
+        -91.09380340576172,
+        -1418.03125,
+        -115.96869659423828
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Tetris",
+        "Connector"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -30.185100555419922,
+        -115.60690307617188
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        1422.96875,
+        -248.0312042236328,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -25.719999313354492,
+        -170.5
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0
+      },
+      "position": [
+        370.0851135253906,
+        -720.522705078125,
+        -162.4873046875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Middle (Oneway)"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        35.37630081176758,
+        124.13580322265625
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "Window"
+      ],
+      "position": [
+        -624.2435302734375,
+        615.9921264648438,
+        -78.96929931640625
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -51.59560012817383,
+        -109.42109680175781
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Car",
+        "Kitchen Door"
+      ],
+      "position": [
+        -2325.228271484375,
+        811.7769775390625,
+        -119.84130096435547
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -14.883999824523926,
+        -94.34320068359375
+      ]
+    },
+    {
+      "grenade": {
+        "run": 28
+      },
+      "position": [
+        1391.96875,
+        -1011.236083984375,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -49.60309982299805,
+        172.18890380859375
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        1391.96875,
+        -930.0762939453125,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Firebox"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -21.03730010986328,
+        -151.20489501953125
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0
+      },
+      "position": [
+        -964.056884765625,
+        -2489.520263671875,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT",
+        "CT (Oneway)"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -41.92660140991211,
+        -10.765600204467773
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Bench",
+        "Kitchen (Oneway)"
+      ],
+      "position": [
+        -2600.019287109375,
+        535.9730224609375,
+        -159.9687042236328
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -16.582399368286133,
+        -50.81809997558594
+      ]
+    },
+    {
+      "grenade": {
+        "fov": 0.10000000149011612,
+        "jump": true,
+        "run": 9
+      },
+      "position": [
+        -2026.40087890625,
+        -2029.96875,
+        -299.1210021972656
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "B Apartments"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -39.59410095214844,
+        81.17749786376953
+      ]
+    },
+    {
+      "grenade": {
+        "fov": 0.10000000149011612,
+        "jump": true,
+        "run": 17
+      },
+      "position": [
+        -2026.40087890625,
+        -2029.96875,
+        -299.1210021972656
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "B Alley"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -40.59410095214844,
+        67.97750091552734
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Arch",
+        "B Apartments"
+      ],
+      "position": [
+        -1292.7435302734375,
+        220.956298828125,
+        -167.9687042236328
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -14.575900077819824,
+        131.3970947265625
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "Middle"
+      ],
+      "position": [
+        -1710.997314453125,
+        -1208.03125,
+        -255.07699584960938
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -37.68669891357422,
+        45.553001403808594
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Window",
+        "Middle"
+      ],
+      "position": [
+        -1120.00048828125,
+        -854.4077758789062,
+        -167.9687042236328
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -14.277999877929688,
+        88.37010192871094
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -148.0637969970703,
+        353.03131103515625,
+        -34.42770004272461
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Alley",
+        "Car Crate"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -51.41400146484375,
+        174.2613983154297
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Bombsite",
+        "A Ramp"
+      ],
+      "position": [
+        -879.9727783203125,
+        -2264.021240234375,
+        -171.08120727539062
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -9.07610034942627,
+        33.30759811401367
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0.5
+      },
+      "position": [
+        -807.9686889648438,
+        -1152.03125,
+        -120.17539978027344
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Connector",
+        "Connector (Oneway)"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        29.447500228881836,
+        12.46500015258789
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -31.916000366210938,
+        -1418.0208740234375,
+        -167.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Tetris",
+        "Ticket"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        1.677899956703186,
+        -127.55400085449219
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Tetris",
+        "Firebox"
+      ],
+      "position": [
+        -91.09539794921875,
+        -1418.0015869140625,
+        -115.96869659423828
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -11.455900192260742,
+        -102.9719009399414
+      ]
+    },
+    {
+      "grenade": {
+        "run": 25,
+        "fov": 0.10000000149011612
+      },
+      "position": [
+        479.2699890136719,
+        -1556.03125,
+        -251.60009765625
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Ramp",
+        "Danger Box"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -9.28950023651123,
+        -174.5778045654297
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Under Balcony",
+        "Tetris"
+      ],
+      "position": [
+        150.99679565429688,
+        -2071.96875,
+        -167.9687042236328
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -8.27750015258789,
+        117.29090118408203
+      ]
+    },
+    {
+      "grenade": {
+        "run": 40,
+        "fov": 0.10000000149011612
+      },
+      "position": [
+        399.96881103515625,
+        -120.58170318603516,
+        -165.9687042236328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Top Mid",
+        "Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -17.011499404907227,
+        -153.07809448242188
+      ]
+    },
+    {
+      "grenade": {
+        "run": 44,
+        "jump": true,
+        "run_yaw": 90
+      },
+      "position": [
+        1422.989990234375,
+        34.83000183105469,
+        -167.97000122070312
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -22.80413055419922,
+        162.6090087890625
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0.5
+      },
+      "position": [
+        224.03125,
+        121.69119262695312,
+        -234.54705810546875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Top Middle"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -45.584205627441406,
+        -95.47637939453125
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0.5
+      },
+      "position": [
+        -2391.9072265625,
+        597.2669067382812,
+        -127.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Car",
+        "B Apartments"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -42.61332321166992,
+        16.187744140625
+      ]
+    },
+    {
+      "grenade": {
+        "strength": 0.5
+      },
+      "position": [
+        150.99913024902344,
+        -1914.03125,
+        -39.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Balcony",
+        "Tetris"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -80.62916564941406,
+        -166.746337890625
+      ]
+    },
+    {
+      "position": [
+        -1120.000732421875,
+        -967.6571655273438,
+        -167.96875
+      ],
+      "distance_width_mp": 0,
+      "weapon": "weapon_flashbang",
+      "visible_alpha": 0,
+      "render_vector": null,
+      "vector": null,
+      "duck": true,
+      "name": [
+        "Window",
+        "Middle"
+      ],
+      "distance_alpha": 0,
+      "viewangles": [
+        -15.614429473876953,
+        90.01261901855469
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "B Arch (Left)"
+      ],
+      "position": [
+        -148.03125,
+        379.96875,
+        -34.427696228027344
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -59.36805725097656,
+        -172.4236602783203
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Alley",
+        "B Arch (Right)"
+      ],
+      "position": [
+        -623.920654296875,
+        615.96875,
+        -78.97152709960938
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -72.72647094726562,
+        -167.9090118408203
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Jungle-Window",
+        "B Arch (for Short)"
+      ],
+      "position": [
+        -1434.03125,
+        -1173.9876708984375,
+        -167.96875
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -59.9488410949707,
+        99.87582397460938
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "A Ramp"
+      ],
+      "position": [
+        -1710.9639892578125,
+        -1559.873779296875,
+        -259.6732482910156
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -52.08163833618164,
+        -3.0673487186431885
+      ]
+    },
+    {
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        446.3028564453125,
+        -611.8809204101562,
+        -159.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -15.33260440826416,
+        -179.23001098632812
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 2
+      },
+      "position": [
+        459.9910583496094,
+        679.9999389648438,
+        -123.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Apts",
+        "B Balcony"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -43.579734802246094,
+        179.51657104492188
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Appartments",
+        "Tunnel Stairs"
+      ],
+      "position": [
+        -1068.405029296875,
+        478.5110168457031,
+        -79.96875
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -8.841057777404785,
+        36.5116081237793
+      ]
+    },
+    {
+      "grenade": {
+        "run": 22
+      },
+      "position": [
+        276.64031982421875,
+        -161.4708251953125,
+        -167.2037811279297
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Underpass"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -8.481977462768555,
+        -145.58026123046875
+      ]
+    },
+    {
+      "grenade": {
+        "run": 11
+      },
+      "position": [
+        -1120.0157470703125,
+        -967.6544189453125,
+        -167.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Window",
+        "Underpass"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -3.8399486541748047,
+        114.5465316772461
+      ]
+    },
+    {
+      "grenade": {
+        "run": 2
+      },
+      "position": [
+        965.487060546875,
+        -1224.6025390625,
+        -108.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Roof",
+        "Stairs"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -17.919979095458984,
+        -164.94496154785156
+      ]
+    },
+    {
+      "grenade": {
+        "run": 21
+      },
+      "position": [
+        -1309.7186279296875,
+        -2314.0322265625,
+        -208.17628479003906
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "A Default"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -11.408018112182617,
+        -4.482185363769531
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 8
+      },
+      "position": [
+        -91.09539794921875,
+        -1418.0015869140625,
+        -115.96869659423828
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Tetris",
+        "Stairs"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -8.041910171508789,
+        -63.37906265258789
+      ]
+    },
+    {
+      "grenade": {
+        "run": 2
+      },
+      "position": [
+        150.96896362304688,
+        -2071.9697265625,
+        -37.96879959106445
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Balcony",
+        "Palace"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -1.7049994468688965,
+        103.69345092773438
+      ]
+    },
+    {
+      "grenade": {
+        "run": 1
+      },
+      "position": [
+        150.96896362304688,
+        -1914.03125,
+        -167.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Under Balcony",
+        "A Ramp"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -44.99006271362305,
+        -104.781494140625
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Sandwich",
+        "Stairs"
+      ],
+      "position": [
+        -260.1392517089844,
+        -1528.03125,
+        -167.96875
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -58.35496520996094,
+        168.86293029785156
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Connector",
+        "Middle"
+      ],
+      "position": [
+        -727.8073120117188,
+        -1306.8956298828125,
+        -167.968994140625
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        24.870004653930664,
+        76.52592468261719
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Window",
+        "Middle"
+      ],
+      "position": [
+        -1196.7117919921875,
+        -856.03125,
+        -167.968994140625
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -62.75491714477539,
+        62.11351013183594
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Short",
+        "Middle"
+      ],
+      "position": [
+        -856.774169921875,
+        79.28770446777344,
+        -165.96875
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -46.24503707885742,
+        -63.194976806640625
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Car",
+        "B Apartments"
+      ],
+      "position": [
+        -2114.01416015625,
+        830.5836791992188,
+        -121.57854461669922
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -63.69008255004883,
+        32.031307220458984
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Site",
+        "B Site"
+      ],
+      "position": [
+        -2199.554931640625,
+        23.96875,
+        -167.96875
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -14.134895324707031,
+        -76.63288116455078
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Apartments",
+        "Car"
+      ],
+      "position": [
+        -1038.03125,
+        390.03125,
+        -79.96880340576172
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -14.960005760192871,
+        -111.0780029296875
+      ]
+    },
+    {
+      "grenade": {
+        "run": 20
+      },
+      "position": [
+        -1008.03125,
+        520.03125,
+        -79.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Apartments",
+        "B Bombsite"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -5.719861030578613,
+        142.89027404785156
+      ]
+    },
+    {
+      "position": [
+        399.5567932128906,
+        280.3990478515625,
+        -254.6095428466797
+      ],
+      "distance_width_mp": 0,
+      "weapon": "weapon_flashbang",
+      "visible_alpha": 0,
+      "render_vector": null,
+      "vector": null,
+      "name": [
+        "Top of Mid",
+        "Middle"
+      ],
+      "approach_accurate": false,
+      "distance_alpha": 0,
+      "viewangles": [
+        -25.400053024291992,
+        -125.45390319824219
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "A Ramp"
+      ],
+      "position": [
+        815.9988403320312,
+        -1457.7581787109375,
+        -108.96875
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -24.29999351501465,
+        166.73753356933594
+      ]
+    },
+    {
+      "grenade": {
+        "run": 2
+      },
+      "position": [
+        367.99481201171875,
+        -2207.673828125,
+        -39.96879959106445
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Palace",
+        "Under Balcony"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -12.255010604858398,
+        -132.3993377685547
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Palace",
+        "A Bombsite"
+      ],
+      "position": [
+        32.026546478271484,
+        -2375.99072265625,
+        -39.96879959106445
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -57.30001449584961,
+        96.7702865600586
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Apartments",
+        "B Site"
+      ],
+      "position": [
+        -1520.03125,
+        680.1046142578125,
+        -47.96875
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -3.5648748874664307,
+        102.88560485839844
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Apartments",
+        "B Site"
+      ],
+      "position": [
+        -1471.96875,
+        664.03125,
+        -47.96875
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -7.073794364929199,
+        113.41221618652344
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "B Apartments",
+        "B Site"
+      ],
+      "position": [
+        -1359.96875,
+        664.03125,
+        -79.96875
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -4.8957672119140625,
+        139.82070922851562
+      ]
+    },
+    {
+      "grenade": {
+        "run_yaw": 180,
+        "run": 1
+      },
+      "position": [
+        -284.4809875488281,
+        -2413.9951171875,
+        -163.968994140625
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ninja",
+        "CT"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -7.195005416870117,
+        165.12905883789062
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -1071.969970703125,
+        -380.0299987792969,
+        -263.9700012207031
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Underpass",
+        "Palace"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -38.114967346191406,
+        -56.26067352294922
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        743.9968872070312,
+        -1290.01904296875,
+        -255.40243530273438
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Stairs"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -68.54208374023438,
+        -165.90538024902344
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        743.9968872070312,
+        -1290.01904296875,
+        -255.40243530273438
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "Jungle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -60.08123779296875,
+        -168.61810302734375
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "T Spawn",
+        "A Bombsite (Popflash)"
+      ],
+      "position": [
+        580.2000732421875,
+        -1719.065185546875,
+        -258.49688720703125
+      ],
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -7.322795867919922,
+        174.12680053710938
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Sandwich",
+        "Stairs"
+      ],
+      "position": [
+        -261.3890075683594,
+        -1546.3599853515625,
+        -167.906005859375
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -68.41017150878906,
+        -7.9532790184021
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 12
+      },
+      "position": [
+        -1360.8408203125,
+        -1173.9996337890625,
+        -117.1117172241211
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "B Site"
+      ],
+      "vector": null,
+      "weapon": "weapon_flashbang",
+      "viewangles": [
+        -12.464729309082031,
+        136.13885498046875
+      ]
+    },
+    {
+      "grenade": {
+        "run": 6
+      },
+      "position": [
+        16.031322479248047,
+        -2237.45849609375,
+        -39.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Palace",
+        "A Boxes"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -3.235187530517578,
+        15.77991008758545
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -161.03125,
+        576.0402221679688,
+        -69.89714813232422
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Back Alley",
+        "Window"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -8.163026809692383,
+        -154.475830078125
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -871.57177734375,
+        613.9024658203125,
+        -79.76821899414062
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Back Alley",
+        "Window (Oneway)"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -66.3857421875,
+        -139.4884796142578
+      ]
+    },
+    {
+      "grenade": {
+        "run": 21
+      },
+      "position": [
+        -659.5415649414062,
+        -965.5787353515625,
+        -215.96875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Connector",
+        "Chair"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -28.45967674255371,
+        74.83274841308594
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Banana",
+        "CT"
+      ],
+      "position": [
+        416.4800109863281,
+        1768.699951171875,
+        128.64999389648438
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -48.06999969482422,
+        65.3499984741211
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Banana",
+        "B Plant (1)"
+      ],
+      "position": [
+        -79.44999694824219,
+        1330.010009765625,
+        106.7699966430664
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -36.52000045776367,
+        66.62000274658203
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Second Mid",
+        "Minipit"
+      ],
+      "position": [
+        941.9099731445312,
+        415.6300048828125,
+        88.52999877929688
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -51.029998779296875,
+        13.229999542236328
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Second Mid",
+        "Short"
+      ],
+      "position": [
+        721.260009765625,
+        49.04999923706055,
+        94.27999877929688
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -36.349998474121094,
+        55.470001220703125
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Second Mid",
+        "Deep Long"
+      ],
+      "position": [
+        941.97998046875,
+        415.8699951171875,
+        88.52999877929688
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -47.68000030517578,
+        39.040000915527344
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Fountain",
+        "Construction (Retake)"
+      ],
+      "position": [
+        1899.3438720703125,
+        2616.976318359375,
+        251.51138305664062
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -37.61000061035156,
+        158.6300048828125
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        2076.960205078125,
+        1225.885986328125,
+        174.03125
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Arch",
+        "A Bombsite"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -36.09312057495117,
+        -89.07929229736328
+      ]
+    },
+    {
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        1440.3758544921875,
+        126.49769592285156,
+        127.29149627685547
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Short",
+        "Graveyard"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -7.493188381195068,
+        0.5074732303619385
+      ]
+    },
+    {
+      "grenade": {
+        "run": 6
+      },
+      "position": [
+        741.0213012695312,
+        2146.535400390625,
+        136.02940368652344
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Banana",
+        "Logs"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -7.436037540435791,
+        -130.0224609375
+      ]
+    },
+    {
+      "grenade": {
+        "run": 2
+      },
+      "position": [
+        787.0476684570312,
+        2238.16015625,
+        136.15072631835938
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Banana",
+        "Logs"
+      ],
+      "vector": null,
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -12.870037078857422,
+        -128.8787078857422
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 24
+      },
+      "position": [
+        1136.4251708984375,
+        434.03125,
+        109.15835571289062
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Arch"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -35.43562698364258,
+        51.53593444824219
+      ]
+    },
+    {
+      "grenade": {
+        "run": 15
+      },
+      "position": [
+        1199.7427978515625,
+        434.03125,
+        116.29248046875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Middle Gap"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -10.704011917114258,
+        54.02842712402344
+      ]
+    },
+    {
+      "grenade": {
+        "run": 8
+      },
+      "position": [
+        2076.960205078125,
+        1225.885986328125,
+        174.03125
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Arch",
+        "Pit"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -13.849995613098145,
+        -63.588802337646484
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 5
+      },
+      "position": [
+        1934.12890625,
+        507.7483825683594,
+        160.03125
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Bombsite",
+        "Library"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -37.32343673706055,
+        49.95118713378906
+      ]
+    },
+    {
+      "grenade": {
+        "run": 20
+      },
+      "position": [
+        1190.9923095703125,
+        2837.243896484375,
+        127.79705810546875
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ruins",
+        "B Bombsite"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -22.27994728088379,
+        -146.20399475097656
+      ]
+    },
+    {
+      "grenade": {
+        "run": 20
+      },
+      "position": [
+        1232.719482421875,
+        2890.76220703125,
+        127.96113586425781
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Ruins Entrance",
+        "Grill"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -23.423959732055664,
+        -138.1959686279297
+      ]
+    },
+    {
+      "grenade": {
+        "run": 5
+      },
+      "position": [
+        1818.4185791015625,
+        2502.151611328125,
+        128.02635192871094
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "CT Spawn",
+        "Tree"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -12.184148788452148,
+        130.02679443359375
+      ]
+    },
+    {
+      "grenade": {
+        "run": 15
+      },
+      "position": [
+        1373.2940673828125,
+        609.35986328125,
+        129.7147979736328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Underpass"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -23.481260299682617,
+        -154.94810485839844
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 12
+      },
+      "position": [
+        2112.471923828125,
+        1225.81201171875,
+        169.82119750976562
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Arch",
+        "Box"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -30.95401382446289,
+        -89.7048568725586
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 4
+      },
+      "position": [
+        2017.014892578125,
+        1162.544189453125,
+        159.88491821289062
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Arch",
+        "Centered Box"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -37.80704879760742,
+        -91.62993621826172
+      ]
+    },
+    {
+      "grenade": {
+        "run": 9
+      },
+      "position": [
+        1417.612548828125,
+        955.0191650390625,
+        147.97740173339844
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Top of Mid",
+        "Arch"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -13.555436134338379,
+        30.9631290435791
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Arch",
+        "Graveyard"
+      ],
+      "position": [
+        1804.406005859375,
+        1350.9573974609375,
+        160.03125
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -19.634971618652344,
+        -57.90423583984375
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 11
+      },
+      "position": [
+        2354.00244140625,
+        489.368896484375,
+        144.24835205078125
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "A Site",
+        "Middle"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -35.88201904296875,
+        177.10037231445312
+      ]
+    },
+    {
+      "grenade": {
+        "run": 32
+      },
+      "position": [
+        1328.75146484375,
+        259.44952392578125,
+        132.61827087402344
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Top of Mid",
+        "Graveyard"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -18.09493064880371,
+        -32.673213958740234
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 20
+      },
+      "position": [
+        1145.0330810546875,
+        497.8003234863281,
+        108.00796508789062
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "A Site (Right)"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -35.93562698364258,
+        18.009437561035156
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true,
+        "run": 2
+      },
+      "position": [
+        1298.1202392578125,
+        545.9475708007812,
+        122.74962615966797
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Middle",
+        "Onspot"
+      ],
+      "vector": null,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -36.61212921142578,
+        0.8064974546432495
+      ]
+    },
+    {
+      "vector": null,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "banana",
+        "T Site"
+      ],
+      "position": [
+        479.347900390625,
+        2017.9876708984375,
+        128.40931701660156
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -8.97602367401123,
+        -111.51611328125
+      ]
+    },
+    {
+      "grenade": {
+        "run_speed": true,
+        "run": 15
+      },
+      "position": [
+        -857.994384765625,
+        437.790283203125,
+        -30.80129051208496
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Barrel",
+        "Banana"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -53.29595947265625,
+        50.73468017578125
+      ]
+    },
+    {
+      "grenade": {
+        "jump": true
+      },
+      "position": [
+        -857.9940185546875,
+        437.7900085449219,
+        -30.801000595092773
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "visible_alpha": 0,
+      "render_vector": null,
+      "name": [
+        "Lower Mid",
+        "Middle"
+      ],
+      "vector": null,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -7.316235542297363,
+        2.4413061141967773
+      ]
+    }
+  ]
+}

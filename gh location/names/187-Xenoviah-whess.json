@@ -1,0 +1,42 @@
+{
+ "workshop/477648593/bot_aimtrain_v5d": [],
+ "workshop/1220681096/de_crete": [
+  "Middle",
+  "Double Box / Gateway",
+  "Street",
+  "Stairs",
+  "Pillar",
+  "Window",
+  "Door",
+  "Double Box",
+  "Lower Street",
+  "Garage",
+  "CT Planks",
+  "Plant",
+  "Lower Middle",
+  "Fakeduck",
+  "Lower Stairs",
+  "Plant / Pillar"
+ ],
+ "de_cbble": [
+  "Fountain"
+ ],
+ "de_vertigo": [
+  "Double Box",
+  "Vents",
+  "Plastic",
+  "Wall",
+  "Barrels",
+  "Middle",
+  "Walkway",
+  "Generator",
+  "Cement",
+  "Concrete",
+  "Triple Box",
+  "CT Spot",
+  "Pit",
+  "Stairs",
+  "Corner",
+  "Boxes"
+ ]
+}

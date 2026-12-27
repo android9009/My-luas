@@ -1,0 +1,52 @@
+{
+ "de_shortdust": [
+  "Box",
+  "Ramp"
+ ],
+ "de_inferno": [
+  "111111",
+  "1"
+ ],
+ "de_safehouse": [
+  "roof"
+ ],
+ "de_bank": [
+  "Plant(inside)",
+  "Plant(outside)",
+  "Shelves",
+  "111111",
+  "ICE"
+ ],
+ "de_train": [
+  "Plant"
+ ],
+ "de_cbble": [
+  "flowerbed"
+ ],
+ "de_overpass": [
+  "fake duck",
+  "Short"
+ ],
+ "de_vertigo": [
+  "Box(Safe)",
+  "Box(UnSafe)",
+  "Vents",
+  "Box",
+  "Cement",
+  "fake duck(UnSafe)",
+  "Vents Rush"
+ ],
+ "de_mirage": [
+  "Car",
+  "Stairs",
+  "Site",
+  "Ladder",
+  "L",
+  "Palace",
+  "Pit",
+  "Tetris",
+  "Connector(UnSafe)",
+  "Pit Holder(LOW DMG)",
+  "Peek"
+ ]
+}

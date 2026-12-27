@@ -1,0 +1,61 @@
+{
+ "de_lake": [
+  "Unnamed / Maxmud Ali",
+  "Unnamed / Unnamed"
+ ],
+ "de_mirage": [],
+ "de_cbble": [
+  "Unnamed / ALL",
+  "Unnamed / Pillar",
+  "Unnamed / Crack",
+  "Unnamed / Fn",
+  "Unnamed / Long [Holder]",
+  "Unnamed / Pillar [Unsafe]",
+  "Unnamed / Fn [All]",
+  "Unnamed / Long / Corner",
+  "Unnamed / Fn / FD",
+  "Unnamed / Long",
+  "Unnamed / Droproom",
+  "Unnamed / Stairs",
+  "Unnamed / Rock",
+  "Unnamed / Long [Start]",
+  "Unnamed / Crack [Lethal]",
+  "Unnamed / Up",
+  "Unnamed / Fn [Push]",
+  "Unnamed / Rock / Corner",
+  "Unnamed / Fn [Far]",
+  "Unnamed / Pit",
+  "Fn [MOVEMENT]",
+  "Unnamed / Corner | Pillar",
+  "Unnamed / Pillar | Short",
+  "Unnamed / Chicken",
+  "Unnamed / R8 Crouching",
+  "Unnamed / Fn | FD",
+  "Unnamed / T Start",
+  "Unnamed / Rock | Wall"
+ ],
+ "de_train": [],
+ "de_shortdust": [],
+ "de_bank": [
+  "Unnamed / Cros",
+  "Unnamed / Swat",
+  "Unnamed / Trash",
+  "Unnamed / Wall",
+  "Unnamed / Track",
+  "Unnamed / Plant",
+  "Unnamed / Swat [L]",
+  "Unnamed / Car",
+  "Unnamed / Vent",
+  "Unnamed / Under Vent",
+  "Unnamed / Swat [Push]",
+  "Unnamed / Truck",
+  "Unnamed / Swat To Plant"
+ ],
+ "de_nuke": [],
+ "de_vertigo": [
+  "Corner",
+  "Barrels",
+  "CT SPOT",
+  "Barrels JUMP"
+ ]
+}

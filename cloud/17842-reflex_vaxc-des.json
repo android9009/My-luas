@@ -1,0 +1,32 @@
+{
+  "de_vertigo": [
+    {
+      "weapon": "weapon_wallbang",
+      "description": "sex",
+      "name": "sex",
+      "viewangles": [
+        1.3843843936920166,
+        -60.92031478881836
+      ],
+      "position": [
+        -2212.330322265625,
+        785.2565307617188,
+        11797.03125
+      ]
+    },
+    {
+      "weapon": "weapon_wallbang",
+      "description": "2.sex",
+      "name": "2.sex",
+      "viewangles": [
+        4.023778915405273,
+        -74.3330078125
+      ],
+      "position": [
+        -2055.789794921875,
+        817.4597778320312,
+        11829.03125
+      ]
+    }
+  ]
+}

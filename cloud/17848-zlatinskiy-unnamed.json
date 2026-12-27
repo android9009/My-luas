@@ -1,0 +1,18 @@
+{
+  "de_train": [
+    {
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -13.620020866394043,
+        -40.958927154541016
+      ],
+      "position": [
+        -440.3525695800781,
+        526.3702392578125,
+        -75.58428955078125
+      ],
+      "description": "p/round",
+      "name": "connector"
+    }
+  ]
+}

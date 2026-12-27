@@ -1,0 +1,1375 @@
+{
+  "de_cbble": [
+    {
+      "position": [
+        2992.62744140625,
+        -3590.73486328125,
+        -142.3118438720703
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -14.48699951171875,
+        153.6769561767578
+      ],
+      "name": [
+        "Unnamed",
+        "Rock ( Behind )"
+      ]
+    },
+    {
+      "position": [
+        3511.147705078125,
+        -2707.428466796875,
+        -119.70286560058594
+      ],
+      "grenade": {
+        "run": 57,
+        "recovery_yaw": 0,
+        "jump": true
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Far )"
+      ],
+      "description": "Unsafe For CT Rock",
+      "viewangles": [
+        4.2094292640686035,
+        -163.10780334472656
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        2625.39404296875,
+        -3611.8212890625,
+        -144.31573486328125
+      ],
+      "grenade": {
+        "run": 1,
+        "fov": 5.119999885559082
+      },
+      "name": [
+        "Unnamed",
+        "Plant"
+      ],
+      "viewangles": [
+        -14.357226371765137,
+        -31.059736251831055
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        2626.353759765625,
+        -3607.552490234375,
+        -143.62863159179688
+      ],
+      "grenade": {
+        "run": 1,
+        "fov": 5.119999885559082
+      },
+      "name": [
+        "Unnamed",
+        "Plant"
+      ],
+      "description": "Break Window",
+      "viewangles": [
+        -14.608016014099121,
+        -31.383127212524414
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3276.85888671875,
+        -2693.549072265625,
+        -108.98318481445312
+      ],
+      "grenade": {
+        "run_yaw": -25,
+        "recovery_yaw": 180,
+        "run": 38
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Far )"
+      ],
+      "description": "Right",
+      "viewangles": [
+        -20.81022071838379,
+        -156.39280700683594
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3647.332763671875,
+        -4335.32080078125,
+        -70.96875
+      ],
+      "grenade": {
+        "run": 15
+      },
+      "name": [
+        "Unnamed",
+        "Rock"
+      ],
+      "viewangles": [
+        -13.183000564575195,
+        -178.15834045410156
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3381.185302734375,
+        -2615.032958984375,
+        -110.44012451171875
+      ],
+      "grenade": {
+        "run": 42,
+        "jump": true,
+        "delay": 4
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Far )"
+      ],
+      "description": "Left",
+      "viewangles": [
+        1.6253811120986938,
+        -156.6217803955078
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3112.85791015625,
+        -3538.66748046875,
+        -133.3356170654297
+      ],
+      "grenade": {
+        "run": 37
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Max DMG )"
+      ],
+      "viewangles": [
+        -7.867213249206543,
+        -147.7943572998047
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3609.754150390625,
+        -4796.58984375,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ],
+      "viewangles": [
+        -12.6394681930542,
+        139.2211151123047
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3647.131103515625,
+        -4778.69775390625,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ],
+      "viewangles": [
+        -12.502488136291504,
+        141.86851501464844
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4279.220703125,
+        -3472.700927734375,
+        -166.0272979736328
+      ],
+      "grenade": {
+        "run": 28
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "description": "Right",
+      "viewangles": [
+        -16.541706085205078,
+        -177.8835906982422
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4167.71044921875,
+        -4713.07568359375,
+        -305.96875
+      ],
+      "grenade": {
+        "fov": 5.119999885559082
+      },
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "duck": true,
+      "viewangles": [
+        -13.97364616394043,
+        167.71267700195312
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4139.57763671875,
+        -4565.6064453125,
+        -305.96875
+      ],
+      "grenade": {
+        "fov": 5.119999885559082
+      },
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "duck": true,
+      "viewangles": [
+        -21.121347427368164,
+        -175.60972595214844
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4273.185546875,
+        -3473.96923828125,
+        -165.5453338623047
+      ],
+      "grenade": {
+        "run": 30
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "description": "Center",
+      "viewangles": [
+        -14.506708145141602,
+        -170.9642791748047
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3262.216064453125,
+        -3370.229248046875,
+        -132.18487548828125
+      ],
+      "grenade": {
+        "run": 85,
+        "recovery_yaw": -97,
+        "jump": true,
+        "recovery_jump": true
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Push )"
+      ],
+      "description": "Rush on Vents",
+      "viewangles": [
+        14.229195594787598,
+        -143.8076629638672
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4386.14208984375,
+        -4508.609375,
+        -305.96875
+      ],
+      "grenade": {
+        "run": 59
+      },
+      "name": [
+        "Unnamed",
+        "Bridge"
+      ],
+      "viewangles": [
+        -13.062382698059082,
+        -171.27667236328125
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4188.9072265625,
+        -2876.34375,
+        -103.17863464355469
+      ],
+      "grenade": {
+        "run": 2
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Annoying )"
+      ],
+      "viewangles": [
+        -14.000777244567871,
+        177.75216674804688
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4129.85595703125,
+        -2435.6396484375,
+        -89.9331283569336
+      ],
+      "grenade": {
+        "run": 60,
+        "recovery_yaw": -44,
+        "jump": true,
+        "recovery_jump": true
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "description": "Press Duck After Throw",
+      "viewangles": [
+        7.163225173950195,
+        -136.4194793701172
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4225.3740234375,
+        -2752.453369140625,
+        -100.2956314086914
+      ],
+      "grenade": {
+        "run": 13
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "viewangles": [
+        -21.766849517822266,
+        -148.68751525878906
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4226.7314453125,
+        -3406.612548828125,
+        -159.4676971435547
+      ],
+      "grenade": {
+        "run": 14
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Annoying )"
+      ],
+      "description": "After Throw Hold Right",
+      "viewangles": [
+        -15.499059677124023,
+        157.1488494873047
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3978.539794921875,
+        -2639.594482421875,
+        -99.4661865234375
+      ],
+      "grenade": {
+        "run": 4,
+        "jump": true,
+        "delay": 10
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Annoying )"
+      ],
+      "duck": true,
+      "viewangles": [
+        -0.9284678101539612,
+        -171.02313232421875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4050.116455078125,
+        -2588.0390625,
+        -98.17007446289062
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Annoying )"
+      ],
+      "viewangles": [
+        -16.882856369018555,
+        -172.32565307617188
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4188.7607421875,
+        -2876.43359375,
+        -103.17794036865234
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Annoying )"
+      ],
+      "viewangles": [
+        -14.603625297546387,
+        172.42025756835938
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4227.05322265625,
+        -3406.561767578125,
+        -159.50311279296875
+      ],
+      "grenade": {
+        "run": 7
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Annoying )"
+      ],
+      "viewangles": [
+        -21.278430938720703,
+        150.6534423828125
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4317.11328125,
+        -2744.554443359375,
+        -101.30369567871094
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 56
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "viewangles": [
+        6.0236005783081055,
+        -147.93524169921875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        2992.81298828125,
+        -3588.390625,
+        -142.13906860351562
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -14.97546100616455,
+        154.0836181640625
+      ],
+      "name": [
+        "Unnamed",
+        "Rock ( Behind )"
+      ]
+    },
+    {
+      "position": [
+        4204.33740234375,
+        -3491.052734375,
+        -159.72840881347656
+      ],
+      "grenade": {
+        "run": 21,
+        "run_speed": true
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "viewangles": [
+        -22.09867286682129,
+        -171.40328979492188
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4273.1845703125,
+        -3474.069580078125,
+        -165.5405731201172
+      ],
+      "grenade": {
+        "run": 30
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "description": "Left",
+      "viewangles": [
+        -9.67736530303955,
+        -166.6624298095703
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3029.19140625,
+        -3775.23779296875,
+        -170.05209350585938
+      ],
+      "grenade": {
+        "run": 6
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Far )"
+      ],
+      "viewangles": [
+        -24.153799057006836,
+        158.7366485595703
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3202.49609375,
+        -2628.0205078125,
+        -100.71927642822266
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -23.693897247314453,
+        -113.42024230957031
+      ],
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ]
+    },
+    {
+      "position": [
+        2653.745849609375,
+        -3881.042236328125,
+        -201.2117156982422
+      ],
+      "grenade": {
+        "run": 12
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Holder )"
+      ],
+      "viewangles": [
+        -24.532758712768555,
+        42.07939529418945
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        2617.22900390625,
+        -3828.436279296875,
+        -189.05908203125
+      ],
+      "grenade": {
+        "run": 4
+      },
+      "name": [
+        "Unnamed",
+        "Water ( Holder )"
+      ],
+      "viewangles": [
+        -27.779621124267578,
+        36.34971237182617
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3035.27001953125,
+        -3732.817138671875,
+        -163.76873779296875
+      ],
+      "grenade": {
+        "run": 17
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Small )"
+      ],
+      "viewangles": [
+        -22.641448974609375,
+        176.7333526611328
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3015.985595703125,
+        -3595.00927734375,
+        -142.6254425048828
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "name": [
+        "Unnamed",
+        "Rock"
+      ],
+      "viewangles": [
+        -15.310002326965332,
+        -147.08499145507812
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3025.6357421875,
+        -3732.572265625,
+        -165.2682647705078
+      ],
+      "grenade": {
+        "run": 13,
+        "jump": true,
+        "delay": 7
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Far )"
+      ],
+      "viewangles": [
+        -5.390089988708496,
+        157.42343139648438
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3156.901123046875,
+        -3434.45654296875,
+        -131.23744201660156
+      ],
+      "grenade": {
+        "run": 68,
+        "jump": true,
+        "delay": 11
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Far )"
+      ],
+      "description": "Semi-Safe",
+      "viewangles": [
+        3.2450037002563477,
+        -143.15133666992188
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3015.969970703125,
+        -3595.016845703125,
+        -142.62664794921875
+      ],
+      "grenade": {
+        "run": 17,
+        "run_yaw": 8
+      },
+      "name": [
+        "Unnamed",
+        "Rock"
+      ],
+      "viewangles": [
+        -9.295001029968262,
+        -148.72998046875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3016.0087890625,
+        -3595.01416015625,
+        -142.62875366210938
+      ],
+      "grenade": {
+        "run_yaw": 31,
+        "recovery_jump": true,
+        "recovery_yaw": 0,
+        "run": 17
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Push )"
+      ],
+      "viewangles": [
+        -10.285079002380371,
+        -156.43258666992188
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4255.52978515625,
+        -3708.37548828125,
+        -187.0229949951172
+      ],
+      "grenade": {
+        "run": 17
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "viewangles": [
+        -19.41507339477539,
+        -179.7952423095703
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4264.39208984375,
+        -3708.41796875,
+        -186.71145629882812
+      ],
+      "grenade": {
+        "run_yaw": 180,
+        "run_speed": true,
+        "run": 1
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Close )"
+      ],
+      "viewangles": [
+        -13.961246490478516,
+        -175.96871948242188
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4264.39697265625,
+        -3708.418212890625,
+        -186.71145629882812
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -8.833051681518555,
+        -175.64309692382812
+      ],
+      "name": [
+        "Unnamed",
+        "Rock ( Close )"
+      ]
+    },
+    {
+      "position": [
+        3659.847900390625,
+        -4633.22119140625,
+        -305.9687805175781
+      ],
+      "grenade": {
+        "strength": 0.5
+      },
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ],
+      "duck": true,
+      "viewangles": [
+        -24.96763038635254,
+        161.20407104492188
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        1665.2760009765625,
+        -3106.216064453125,
+        -17.639785766601562
+      ],
+      "grenade": {
+        "run": 2,
+        "run_speed": true
+      },
+      "name": [
+        "Unnamed",
+        "Rock"
+      ],
+      "viewangles": [
+        -15.267987251281738,
+        -26.299009323120117
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        2617.284423828125,
+        -3605.4267578125,
+        -143.5273895263672
+      ],
+      "grenade": {
+        "run": 3
+      },
+      "name": [
+        "Unnamed",
+        "Plant ( Left )"
+      ],
+      "viewangles": [
+        -16.31082534790039,
+        -31.385337829589844
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        2625.522705078125,
+        -3611.7568359375,
+        -144.30828857421875
+      ],
+      "grenade": {
+        "run": 13,
+        "run_speed": true
+      },
+      "name": [
+        "Unnamed",
+        "Rock"
+      ],
+      "viewangles": [
+        -25.306568145751953,
+        6.463367938995361
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        2611.5068359375,
+        -3572.545166015625,
+        -142.44911193847656
+      ],
+      "grenade": {
+        "run": 14,
+        "jump": true,
+        "delay": 9
+      },
+      "name": [
+        "Unnamed",
+        "Rock"
+      ],
+      "viewangles": [
+        -1.0185987949371338,
+        5.231375217437744
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        1660.36474609375,
+        -4435.21435546875,
+        -213.59591674804688
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Far Rock"
+      ],
+      "viewangles": [
+        -30.54562759399414,
+        94.30400085449219
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "position": [
+        3660.821044921875,
+        -4676.95068359375,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ],
+      "viewangles": [
+        -17.379947662353516,
+        149.4354248046875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        1667.9715576171875,
+        -4440.33984375,
+        -216.55416870117188
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Bridge"
+      ],
+      "viewangles": [
+        0.8469725251197815,
+        -25.581003189086914
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "position": [
+        2621.4052734375,
+        -3600.333740234375,
+        -143.41958618164062
+      ],
+      "grenade": {
+        "run": 1,
+        "run_speed": true
+      },
+      "name": [
+        "Unnamed",
+        "Boat"
+      ],
+      "viewangles": [
+        -2.24923038482666,
+        -47.685394287109375
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "position": [
+        2625.368408203125,
+        -3597.434326171875,
+        -143.36953735351562
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -12.50574779510498,
+        -53.70908737182617
+      ],
+      "name": [
+        "Unnamed",
+        "Water / Stairs"
+      ]
+    },
+    {
+      "position": [
+        1642.045654296875,
+        -4503.60986328125,
+        -232.16311645507812
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 28
+      },
+      "name": [
+        "Unnamed",
+        "Plant"
+      ],
+      "viewangles": [
+        0.1595175713300705,
+        5.054973602294922
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4018.807373046875,
+        -2556.34423828125,
+        -97.21282196044922
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "viewangles": [
+        -25.43091583251953,
+        -139.05174255371094
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4225.771484375,
+        -3428.29150390625,
+        -161.65371704101562
+      ],
+      "grenade": {
+        "run": 38
+      },
+      "name": [
+        "Unnamed",
+        "Bridge ( Left )"
+      ],
+      "viewangles": [
+        -14.748451232910156,
+        -145.86753845214844
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4225.6474609375,
+        -3428.389892578125,
+        -161.63516235351562
+      ],
+      "grenade": {
+        "run": 29
+      },
+      "name": [
+        "Unnamed",
+        "Bridge ( Right )"
+      ],
+      "description": "Throw On Fakelags",
+      "viewangles": [
+        -18.969694137573242,
+        -153.58499145507812
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4235.208984375,
+        -3726.254638671875,
+        -190.6561279296875
+      ],
+      "grenade": {
+        "run": 14
+      },
+      "name": [
+        "Unnamed",
+        "Boat"
+      ],
+      "viewangles": [
+        -4.72118616104126,
+        -98.88571166992188
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3278.228759765625,
+        -2712.824951171875,
+        -110.03253936767578
+      ],
+      "grenade": {
+        "run": 22,
+        "recovery_yaw": 0,
+        "delay": 3,
+        "jump": true,
+        "run_speed": true
+      },
+      "name": [
+        "Unnamed",
+        "Far Rock"
+      ],
+      "description": "On Fakelags",
+      "viewangles": [
+        -6.043186187744141,
+        -163.82354736328125
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4140.02978515625,
+        -4725.4287109375,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "viewangles": [
+        -20.753372192382812,
+        163.3889923095703
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        2705.082763671875,
+        -2328.94580078125,
+        -58.283302307128906
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Far )"
+      ],
+      "viewangles": [
+        -16.320354461669922,
+        -142.9995880126953
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4271.05126953125,
+        -3678.772705078125,
+        -179.10865783691406
+      ],
+      "grenade": {
+        "run": 6
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "viewangles": [
+        -24.365333557128906,
+        -178.85513305664062
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3474.234375,
+        -2413.918212890625,
+        -107.99787139892578
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 20
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "description": "Safe",
+      "viewangles": [
+        1.1304738521575928,
+        -157.11643981933594
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3348.33447265625,
+        -2425.627685546875,
+        -104.53516387939453
+      ],
+      "grenade": {
+        "run": 5,
+        "run_speed": true
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Middle )"
+      ],
+      "viewangles": [
+        -26.416378021240234,
+        -116.78227996826172
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        4188.1318359375,
+        -3826.020751953125,
+        -219.31626892089844
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Boat"
+      ],
+      "description": "Open Door",
+      "viewangles": [
+        -2.8990612030029297,
+        -130.8743438720703
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        2918.632080078125,
+        -3628.89208984375,
+        -151.41749572753906
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "name": [
+        "Unnamed",
+        "Boat"
+      ],
+      "viewangles": [
+        1.325944185256958,
+        -58.10185623168945
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3632.0185546875,
+        -4598.03173828125,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "viewangles": [
+        -28.43928337097168,
+        3.609344482421875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        3632.096923828125,
+        -4598.03125,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "viewangles": [
+        -27.46271514892578,
+        -3.211286783218384
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3331.7431640625,
+        -4522.71923828125,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "viewangles": [
+        -9.717691421508789,
+        -16.869808197021484
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        3331.7900390625,
+        -4522.7802734375,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "viewangles": [
+        -10.775890350341797,
+        -16.707008361816406
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4141.86376953125,
+        -4524.64599609375,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Boat"
+      ],
+      "description": "Max DMG",
+      "grenade": {
+        "run": 3
+      },
+      "viewangles": [
+        -24.12545394897461,
+        -165.06637573242188
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "position": [
+        4140.25341796875,
+        -4525.126953125,
+        -305.96875
+      ],
+      "duck": true,
+      "name": [
+        "Unnamed",
+        "Boat"
+      ],
+      "viewangles": [
+        -28.914011001586914,
+        -164.80020141601562
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "position": [
+        2725.15673828125,
+        -2340.331298828125,
+        -59.541900634765625
+      ],
+      "grenade": {
+        "run": 5
+      },
+      "name": [
+        "Unnamed",
+        "Rock ( Far )"
+      ],
+      "viewangles": [
+        -15.887761116027832,
+        -141.4236602783203
+      ],
+      "weapon": "weapon_hegrenade"
+    }
+  ]
+}

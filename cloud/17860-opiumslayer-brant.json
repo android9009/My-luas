@@ -1,0 +1,1135 @@
+{
+  "de_cbble": [
+    {
+      "viewangles": [
+        5.279906272888184,
+        -81.3635482788086
+      ],
+      "position": [
+        235.0194091796875,
+        -92.08745574951172,
+        -16.38368034362793
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": -90,
+        "run": 4
+      },
+      "name": [
+        "Unnamed",
+        "Fountain /Unsafe/"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        8.550130844116211,
+        -78.7619857788086
+      ],
+      "position": [
+        228.41104125976562,
+        -92.03125,
+        -16.93438720703125
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": -90,
+        "run": 10
+      },
+      "name": [
+        "Unnamed",
+        "Fountain"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        22.818750381469727,
+        -55.78575897216797
+      ],
+      "description": "r%skeet",
+      "name": [
+        "Unnamed",
+        "St1vaha"
+      ],
+      "position": [
+        -858.1564331054688,
+        -392.82373046875,
+        165.03125
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -42.2933464050293,
+        -73.59587860107422
+      ],
+      "position": [
+        -25.68406867980957,
+        -16.044389724731445,
+        -31.96875
+      ],
+      "grenade": {
+        "delay": 25,
+        "jump": true,
+        "recovery_jump": true,
+        "recovery_yaw": 90
+      },
+      "name": [
+        "Unnamed",
+        "Fountain"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -4.355524063110352,
+        -65.48628234863281
+      ],
+      "description": "r%skeet",
+      "name": [
+        "Unnamed",
+        "Fountain"
+      ],
+      "position": [
+        -81.61740112304688,
+        -361.30877685546875,
+        -31.42402458190918
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -3.8298964500427246,
+        136.59268188476562
+      ],
+      "description": "r%skeet",
+      "name": [
+        "Unnamed",
+        "St1vaha"
+      ],
+      "position": [
+        206.21640014648438,
+        -1022.439697265625,
+        -51.64009094238281
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "viewangles": [
+        -18.620386123657227,
+        -85.9061279296875
+      ],
+      "position": [
+        101.5986099243164,
+        -384.3712463378906,
+        -51.730796813964844
+      ],
+      "grenade": {
+        "run_yaw": 180,
+        "recovery_yaw": 180,
+        "run": 16
+      },
+      "name": [
+        "Unnamed",
+        "Fountain"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        2.6307320594787598,
+        -13.856761932373047
+      ],
+      "position": [
+        123.9535140991211,
+        -149.9944610595703,
+        -25.63916778564453
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": -51,
+        "run": 3
+      },
+      "name": [
+        "Unnamed",
+        "Cracker Spot"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        14.794248580932617,
+        136.17584228515625
+      ],
+      "description": "R%SKEET",
+      "name": [
+        "Unnamed",
+        "Boost"
+      ],
+      "position": [
+        206.22402954101562,
+        -1022.4461059570312,
+        -51.640098571777344
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "viewangles": [
+        0.7358704209327698,
+        -167.4640655517578
+      ],
+      "description": "r%skeet",
+      "name": [
+        "Unnamed",
+        "Rock"
+      ],
+      "position": [
+        206.25328063964844,
+        -1022.4703369140625,
+        -51.640098571777344
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "viewangles": [
+        1.8102970123291016,
+        -40.884788513183594
+      ],
+      "description": "r%skeet",
+      "name": [
+        "Unnamed",
+        "Fountain"
+      ],
+      "position": [
+        -399.9572448730469,
+        -496.0420837402344,
+        -31.96875
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "viewangles": [
+        -10.192103385925293,
+        -34.5897216796875
+      ],
+      "description": "r%skeet",
+      "name": [
+        "Unnamed",
+        "Cracker Spot"
+      ],
+      "position": [
+        -399.95550537109375,
+        -496.037109375,
+        -31.96875
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "viewangles": [
+        -43.53033447265625,
+        -92.23583221435547
+      ],
+      "position": [
+        196.1231231689453,
+        -452.5819396972656,
+        -63.96875
+      ],
+      "grenade": {
+        "strength": 0.5
+      },
+      "name": [
+        "Unnamed",
+        "Fountain"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -1.0997356176376343,
+        120.89395141601562
+      ],
+      "position": [
+        172.5778350830078,
+        -1028.3282470703125,
+        -51.64008712768555
+      ],
+      "grenade": {
+        "jump": true,
+        "recovery_yaw": -124,
+        "run": 7
+      },
+      "name": "Long /Corner/",
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -26.43976593017578,
+        119.79825592041016
+      ],
+      "position": [
+        174.73313903808594,
+        -1027.922119140625,
+        -51.64009094238281
+      ],
+      "grenade": {
+        "recovery_yaw": -124,
+        "run": 6
+      },
+      "name": [
+        "Unnamed",
+        "Long"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        18.17074966430664,
+        -112.62339782714844
+      ],
+      "position": [
+        228.9931182861328,
+        -181.47181701660156,
+        -16.886568069458008
+      ],
+      "grenade": {
+        "run_yaw": 90,
+        "jump": true,
+        "recovery_yaw": -135,
+        "run": 14
+      },
+      "name": [
+        "Unnamed",
+        "Fountain"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -9.611126899719238,
+        -64.84097290039062
+      ],
+      "position": [
+        192.32107543945312,
+        -103.78189849853516,
+        -19.942787170410156
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": -90,
+        "run": 20
+      },
+      "name": [
+        "Unnamed",
+        "Chicken Coop"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -19.556432723999023,
+        122.51168060302734
+      ],
+      "position": [
+        -1071.9940185546875,
+        -995.964599609375,
+        -113.93490600585938
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "run_yaw": -104,
+        "recovery_yaw": 0,
+        "run": 11
+      },
+      "name": [
+        "Unnamed",
+        "DropRoom"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -20.983203887939453,
+        127.92521667480469
+      ],
+      "position": [
+        -1008.0029907226562,
+        -936.0020141601562,
+        -123.96875
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "run_yaw": -126,
+        "recovery_yaw": 0,
+        "run": 6
+      },
+      "name": [
+        "Unnamed",
+        "DropRoom"
+      ],
+      "description": "R%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -21.06722640991211,
+        129.55055236816406
+      ],
+      "position": [
+        -1007.9916381835938,
+        -996.013916015625,
+        -122.63544464111328
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "run_yaw": -104,
+        "recovery_yaw": 0,
+        "run": 9
+      },
+      "name": [
+        "Unnamed",
+        "DropRoom"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -20.70044708251953,
+        124.09502410888672
+      ],
+      "position": [
+        -1072.0108642578125,
+        -935.9849853515625,
+        -107.23573303222656
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "run_yaw": -120,
+        "recovery_yaw": 0,
+        "run": 9
+      },
+      "name": [
+        "Unnamed",
+        "DropRoom"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        1.2060047388076782,
+        -77.01046752929688
+      ],
+      "position": [
+        223.3223419189453,
+        -92.04159545898438,
+        -17.36875343322754
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": -89
+      },
+      "name": [
+        "Unnamed",
+        "Fountain /Safe/"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -5.449905872344971,
+        108.09651947021484
+      ],
+      "position": [
+        206.2344970703125,
+        -1022.42431640625,
+        -51.64009094238281
+      ],
+      "grenade": {
+        "run_yaw": 41,
+        "jump": true,
+        "run": 13
+      },
+      "name": [
+        "Unnamed",
+        "Pillar"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "viewangles": [
+        -41.80002975463867,
+        -148.5300750732422
+      ],
+      "position": [
+        76.4210205078125,
+        -164.8468475341797,
+        -29.6014461517334
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 1
+      },
+      "name": "Pillar",
+      "description": "r%skeet",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -36.364768981933594,
+        -65.53141784667969
+      ],
+      "position": [
+        47.9725227355957,
+        -16.065214157104492,
+        -23.180648803710938
+      ],
+      "grenade": {
+        "recovery_yaw": 90,
+        "jump": true
+      },
+      "name": [
+        "Unnamed",
+        "Pillar /Safe/"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -21.450279235839844,
+        -126.7933349609375
+      ],
+      "position": [
+        47.978233337402344,
+        -16.009628295898438,
+        -23.179279327392578
+      ],
+      "grenade": {
+        "delay": 10,
+        "jump": true,
+        "run": 5
+      },
+      "name": [
+        "Unnamed",
+        "Cracker Spot /Semi-Safe/"
+      ],
+      "description": "R%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -45.078086853027344,
+        -116.89271545410156
+      ],
+      "position": [
+        -36.424591064453125,
+        -78.93788146972656,
+        -31.96875
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "recovery_yaw": 90,
+        "run": 8
+      },
+      "name": [
+        "Unnamed",
+        "St1vaha /Mid/"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -28.54482650756836,
+        32.895774841308594
+      ],
+      "position": [
+        -720.7162475585938,
+        -757.347900390625,
+        -31.96875
+      ],
+      "grenade": {
+        "run": 5
+      },
+      "name": [
+        "Unnamed",
+        "Cracker Spot"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -6.63920259475708,
+        31.906267166137695
+      ],
+      "position": [
+        -765.8812866210938,
+        -776.7400512695312,
+        -31.96875
+      ],
+      "grenade": {
+        "jump": true,
+        "recovery_yaw": -113,
+        "run": 30
+      },
+      "name": [
+        "Unnamed",
+        "Fountain"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -51.20005798339844,
+        98.27044677734375
+      ],
+      "position": [
+        -157.90707397460938,
+        -630.2347412109375,
+        -61.96875
+      ],
+      "grenade": {
+        "recovery_yaw": 90,
+        "jump": true
+      },
+      "name": [
+        "Unnamed",
+        "Long(arch) /Full/ + Corner /Full/"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "Long"
+      ],
+      "viewangles": [
+        -41.95558166503906,
+        100.51124572753906
+      ],
+      "weapon": "weapon_molotov",
+      "position": [
+        -160.84886169433594,
+        -624.3473510742188,
+        -61.96875
+      ]
+    },
+    {
+      "viewangles": [
+        -61.4357795715332,
+        95.96613311767578
+      ],
+      "position": [
+        -170.0091552734375,
+        -651.3312377929688,
+        -61.96875
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 7
+      },
+      "name": "Long /Mid/",
+      "description": "r%skeet",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        28.68840789794922,
+        -15.740020751953125
+      ],
+      "position": [
+        101.50968933105469,
+        -132.22657775878906,
+        -27.523422241210938
+      ],
+      "grenade": {
+        "jump": true,
+        "recovery_yaw": -90,
+        "run": 20
+      },
+      "name": [
+        "Unnamed",
+        "Cracker Spot"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -22.996274948120117,
+        96.9283447265625
+      ],
+      "position": [
+        142.9314727783203,
+        -999.950439453125,
+        -51.64009094238281
+      ],
+      "grenade": {
+        "delay": 1,
+        "jump": true,
+        "recovery_yaw": -90,
+        "run": 2
+      },
+      "name": [
+        "Unnamed",
+        "Long /Corner/"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -38.693668365478516,
+        -134.6982421875
+      ],
+      "position": [
+        134.4340057373047,
+        -385.19757080078125,
+        -63.96875
+      ],
+      "grenade": {
+        "delay": 33,
+        "jump": true,
+        "recovery_jump": true,
+        "recovery_yaw": 90
+      },
+      "name": [
+        "Unnamed",
+        "Rock"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "duck": true,
+      "weapon": "weapon_molotov",
+      "description": "r%skeet",
+      "grenade": {
+        "recovery_yaw": -90,
+        "run": 41
+      },
+      "position": [
+        -471.8702392578125,
+        -907.5982666015625,
+        -112.49510955810547
+      ],
+      "viewangles": [
+        -24.996780395507812,
+        32.227333068847656
+      ],
+      "name": [
+        "Unnamed",
+        "Fountain"
+      ]
+    },
+    {
+      "viewangles": [
+        -30.02933120727539,
+        -37.74683380126953
+      ],
+      "position": [
+        -636.5665283203125,
+        2.1202797889709473,
+        0.03125
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": 90,
+        "run": 9
+      },
+      "name": [
+        "Unnamed",
+        "Quick Peek Spot"
+      ],
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -46.915428161621094,
+        -132.66685485839844
+      ],
+      "position": [
+        166.95635986328125,
+        -80.0562973022461,
+        -22.05661392211914
+      ],
+      "grenade": {
+        "run_yaw": -17,
+        "jump": true,
+        "run": 22
+      },
+      "name": [
+        "Unnamed",
+        "All [Lethal]"
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -39.05754089355469,
+        -142.08277893066406
+      ],
+      "position": [
+        103.73485565185547,
+        -203.6020965576172,
+        -27.32521629333496
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "run": 5,
+        "jump": true,
+        "recovery_yaw": 180,
+        "run_yaw": -90
+      },
+      "name": "Pillar",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        2.530034303665161,
+        -43.9083137512207
+      ],
+      "position": [
+        103.0911636352539,
+        -94.36465454101562,
+        -27.37874412536621
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 49
+      },
+      "name": "Fountain 1v1",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -42.7900276184082,
+        -126.79512023925781
+      ],
+      "position": [
+        37.73693084716797,
+        -99.15170288085938,
+        -31.96875
+      ],
+      "grenade": {
+        "jump": true,
+        "recovery_yaw": 103,
+        "run": 9
+      },
+      "name": "St1vaha",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -27.99469566345215,
+        -33.45998764038086
+      ],
+      "position": [
+        -303.954833984375,
+        -16.040388107299805,
+        -31.96875
+      ],
+      "grenade": {
+        "run_speed": true,
+        "run": 5
+      },
+      "name": [
+        "Unnamed",
+        "St1vaha / Pillar"
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "Droproom"
+      ],
+      "viewangles": [
+        14.025318145751953,
+        -66.74010467529297
+      ],
+      "weapon": "weapon_hegrenade",
+      "position": [
+        -867.0136108398438,
+        -211.0998077392578,
+        131.13888549804688
+      ]
+    },
+    {
+      "viewangles": [
+        25.300251007080078,
+        -61.09450912475586
+      ],
+      "position": [
+        -860.33984375,
+        -327.3772277832031,
+        158.71751403808594
+      ],
+      "grenade": {
+        "run": 2
+      },
+      "name": [
+        "Unnamed",
+        "St1vaha"
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        18.149574279785156,
+        -114.97499084472656
+      ],
+      "position": [
+        192.85577392578125,
+        -132.9290771484375,
+        -19.897567749023438
+      ],
+      "grenade": {
+        "run_yaw": 72,
+        "jump": true,
+        "recovery_yaw": -28,
+        "run": 32
+      },
+      "name": [
+        "Unnamed",
+        "Fountain Cross"
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        -38.60999298095703,
+        -120.4690933227539
+      ],
+      "position": [
+        167.01840209960938,
+        -80.10576629638672,
+        -22.05044174194336
+      ],
+      "grenade": {
+        "run_yaw": -38,
+        "jump": true,
+        "run": 21
+      },
+      "name": "Corner / Boost",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -46.365020751953125,
+        -129.79017639160156
+      ],
+      "position": [
+        38.24592208862305,
+        -98.86772155761719,
+        -31.968748092651367
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 7
+      },
+      "name": "Pillar",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -30.6895751953125,
+        -132.59605407714844
+      ],
+      "position": [
+        92.29057312011719,
+        -106.1242904663086,
+        -28.281496047973633
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 5
+      },
+      "name": [
+        "Unnamed",
+        "Droproom"
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -32.00999450683594,
+        -131.21522521972656
+      ],
+      "position": [
+        207.34237670898438,
+        -417.62042236328125,
+        -63.96875
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 9
+      },
+      "name": "Fountain -70",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        6.710149765014648,
+        -93.48674011230469
+      ],
+      "position": [
+        206.59310913085938,
+        -430.2351989746094,
+        -63.96875
+      ],
+      "grenade": {
+        "delay": 8,
+        "jump": true,
+        "run_yaw": 180,
+        "run": 3
+      },
+      "name": "Fountain Back",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": "Fountain -80",
+      "viewangles": [
+        -6.8748345375061035,
+        -82.9255599975586
+      ],
+      "weapon": "weapon_hegrenade",
+      "position": [
+        207.24571228027344,
+        -417.43719482421875,
+        -63.96875
+      ]
+    },
+    {
+      "name": "Fountain",
+      "viewangles": [
+        -21.064847946166992,
+        -76.63059997558594
+      ],
+      "weapon": "weapon_molotov",
+      "position": [
+        73.12765502929688,
+        -326.008544921875,
+        -52.015743255615234
+      ]
+    },
+    {
+      "name": "Corner R8",
+      "viewangles": [
+        -31.349937438964844,
+        150.73898315429688
+      ],
+      "weapon": "weapon_molotov",
+      "position": [
+        184.31715393066406,
+        -449.52801513671875,
+        -63.96875
+      ]
+    },
+    {
+      "viewangles": [
+        -13.474892616271973,
+        -177.33587646484375
+      ],
+      "position": [
+        196.27638244628906,
+        -452.4747009277344,
+        -63.96875
+      ],
+      "grenade": {
+        "delay": 13,
+        "jump": true
+      },
+      "name": "Rock",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -14.905023574829102,
+        -81.42538452148438
+      ],
+      "position": [
+        74.24048614501953,
+        -369.8687438964844,
+        -43.688255310058594
+      ],
+      "grenade": {
+        "run_yaw": 180,
+        "run_speed": true,
+        "run": 11
+      },
+      "name": "Fountain Back",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "viewangles": [
+        1.7935245037078857,
+        -39.8275146484375
+      ],
+      "position": [
+        85.87062072753906,
+        -326.97711181640625,
+        -63.96875
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "recovery_yaw": -9,
+        "run": 25
+      },
+      "name": "Fountain /Push/",
+      "description": "r%skeet",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "viewangles": [
+        -22.77000617980957,
+        -68.49656677246094
+      ],
+      "position": [
+        -81.7122802734375,
+        -361.3243713378906,
+        -31.403928756713867
+      ],
+      "grenade": {
+        "run": 1,
+        "strength": 0.5
+      },
+      "name": "Fountain Back",
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": "Droproom",
+      "viewangles": [
+        14.135098457336426,
+        -66.41958618164062
+      ],
+      "weapon": "weapon_molotov",
+      "position": [
+        -867.0072631835938,
+        -211.1671600341797,
+        131.1551055908203
+      ]
+    }
+  ]
+}

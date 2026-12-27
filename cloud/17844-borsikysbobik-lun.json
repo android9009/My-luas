@@ -1,0 +1,3489 @@
+{
+  "de_overpass": [
+    {
+      "viewangles": [
+        8.624076843261719,
+        173.96644592285156
+      ],
+      "grenade": {
+        "run": 1,
+        "run_speed": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Pillar",
+        "Pillar"
+      ],
+      "position": [
+        -928.286376953125,
+        -37.72968673706055,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -18.337345123291016,
+        88.59635162353516
+      ],
+      "position": [
+        -2405.7001953125,
+        48.1627082824707,
+        421.7003173828125
+      ],
+      "duck": true,
+      "weapon": "weapon_hegrenade",
+      "grenade": {
+        "run": 11
+      },
+      "name": [
+        "Unnamed",
+        "Trash"
+      ]
+    },
+    {
+      "viewangles": [
+        -16.665307998657227,
+        96.50102996826172
+      ],
+      "grenade": {
+        "run": 18
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Inside Bank"
+      ],
+      "position": [
+        -2384.246337890625,
+        -79.1142578125,
+        411.27752685546875
+      ]
+    },
+    {
+      "viewangles": [
+        11.907121658325195,
+        48.992759704589844
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 17
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "here",
+        "Trash"
+      ],
+      "position": [
+        -3230.921875,
+        92.19998168945312,
+        513.4901123046875
+      ]
+    },
+    {
+      "viewangles": [
+        6.9704060554504395,
+        60.146873474121094
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 20,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Barrels"
+      ],
+      "position": [
+        -1814.6749267578125,
+        -1283.28857421875,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -7.325987815856934,
+        33.402488708496094
+      ],
+      "grenade": {
+        "recovery_yaw": -63,
+        "run": 2
+      },
+      "weapon": "weapon_smokegrenade",
+      "name": "Barrels",
+      "position": [
+        -1884.3787841796875,
+        -359.4017333984375,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -36.557029724121094,
+        87.47746276855469
+      ],
+      "grenade": {
+        "run_speed": true,
+        "run": 7,
+        "strength": 0.5
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Construction",
+        "Barrels / Pillar"
+      ],
+      "position": [
+        -873.47021484375,
+        -562.6061401367188,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -24.31009864807129,
+        -38.19785690307617
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 9,
+        "recovery_yaw": -90,
+        "delay": 5,
+        "recovery_jump": true,
+        "strength": 0.5
+      },
+      "weapon": "weapon_molotov",
+      "name": "Barrel [Fakeduck]",
+      "position": [
+        -1414.8489990234375,
+        -950.107177734375,
+        19.038360595703125
+      ]
+    },
+    {
+      "viewangles": [
+        -26.07040786743164,
+        167.5279998779297
+      ],
+      "grenade": {
+        "run": 11
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "CT Walkway",
+      "position": [
+        -555.8049926757812,
+        -144.23883056640625,
+        2.8178863525390625
+      ]
+    },
+    {
+      "viewangles": [
+        -37.20527648925781,
+        -58.577518463134766
+      ],
+      "grenade": {
+        "recovery_yaw": -90,
+        "run": 4
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Truck"
+      ],
+      "position": [
+        -2112.54931640625,
+        1111.4390869140625,
+        381.75994873046875
+      ]
+    },
+    {
+      "name": [
+        "Unnamed",
+        "Truck"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -29.769041061401367,
+        -58.73423767089844
+      ],
+      "position": [
+        -2112.60791015625,
+        1111.4903564453125,
+        381.7071838378906
+      ]
+    },
+    {
+      "viewangles": [
+        -55.54966735839844,
+        62.91900634765625
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 1
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Truck"
+      ],
+      "position": [
+        -2358.03076171875,
+        70.95027160644531,
+        476.03125
+      ]
+    },
+    {
+      "name": [
+        "Water",
+        "Close Push"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -24.8358097076416,
+        59.493526458740234
+      ],
+      "position": [
+        -1299.9400634765625,
+        -830.7944946289062,
+        11.17465591430664
+      ]
+    },
+    {
+      "viewangles": [
+        -30.130146026611328,
+        36.042213439941406
+      ],
+      "grenade": {
+        "strength": 0.5
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Stairs",
+        "Connector"
+      ],
+      "position": [
+        -2781.716796875,
+        -1694.4952392578125,
+        460.73577880859375
+      ]
+    },
+    {
+      "viewangles": [
+        6.3245720863342285,
+        32.061058044433594
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 1,
+        "strength": 0.5
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Connector"
+      ],
+      "position": [
+        -3083.791748046875,
+        -1820.3248291015625,
+        512.03125
+      ]
+    },
+    {
+      "viewangles": [
+        8.682005882263184,
+        54.31026840209961
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 17,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Wood"
+      ],
+      "position": [
+        -1823.98486328125,
+        -1281.537841796875,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        6.716409683227539,
+        60.35167694091797
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "run": 24,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Corner"
+      ],
+      "position": [
+        -3699.142822265625,
+        -824.1610107421875,
+        488.962890625
+      ]
+    },
+    {
+      "viewangles": [
+        0.08902287483215332,
+        -28.583358764648438
+      ],
+      "grenade": {
+        "recovery_yaw": -90,
+        "run": 6
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Heaven",
+        "Box"
+      ],
+      "position": [
+        -1942.8992919921875,
+        566.8545532226562,
+        256.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -3.6949777603149414,
+        -28.539356231689453
+      ],
+      "grenade": {
+        "recovery_yaw": -90,
+        "run": 6
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Heaven",
+        "Box"
+      ],
+      "position": [
+        -1942.9119873046875,
+        566.8613891601562,
+        256.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -8.192975997924805,
+        -62.59791564941406
+      ],
+      "position": [
+        -2645.35986328125,
+        1465.501220703125,
+        445.6900634765625
+      ],
+      "grenade": {
+        "run": 13
+      },
+      "weapon": "weapon_molotov",
+      "description": "Fakeduck",
+      "name": [
+        "Unnamed",
+        "Lower Park"
+      ]
+    },
+    {
+      "viewangles": [
+        -16.265460968017578,
+        -143.23995971679688
+      ],
+      "position": [
+        -2113.0576171875,
+        1111.179443359375,
+        381.5517272949219
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "run": 31,
+        "run_yaw": 120
+      },
+      "weapon": "weapon_molotov",
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Lower Park"
+      ]
+    },
+    {
+      "viewangles": [
+        -22.631315231323242,
+        -161.767333984375
+      ],
+      "grenade": {
+        "run": 18
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Middle"
+      ],
+      "position": [
+        -1944.2393798828125,
+        -1225.590087890625,
+        240.03125
+      ]
+    },
+    {
+      "viewangles": [
+        8.315917015075684,
+        160.18482971191406
+      ],
+      "position": [
+        -929.3267211914062,
+        -40.656097412109375,
+        96.03125
+      ],
+      "grenade": {
+        "run": 6
+      },
+      "weapon": "weapon_molotov",
+      "description": "Safe",
+      "name": [
+        "Pillar",
+        "Pillar / Barrels"
+      ]
+    },
+    {
+      "name": "Pillar / Water",
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -31.869495391845703,
+        103.08892822265625
+      ],
+      "position": [
+        -869.4225463867188,
+        -550.93115234375,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -11.733609199523926,
+        62.67949676513672
+      ],
+      "position": [
+        -1123.6380615234375,
+        -577.2353515625,
+        82.06778717041016
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 13,
+        "run": 16,
+        "run_yaw": 165
+      },
+      "weapon": "weapon_hegrenade",
+      "description": "To make baimable",
+      "name": [
+        "Construction",
+        "Pillar [Lethal]"
+      ]
+    },
+    {
+      "viewangles": [
+        8.682005882263184,
+        59.85426712036133
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 22,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Pillar / Water"
+      ],
+      "position": [
+        -1823.656005859375,
+        -1333.616455078125,
+        97.52117919921875
+      ]
+    },
+    {
+      "viewangles": [
+        -11.585820198059082,
+        -62.41303634643555
+      ],
+      "grenade": {
+        "run": 2
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "plant",
+        "Plant"
+      ],
+      "position": [
+        -2645.311767578125,
+        1465.436279296875,
+        445.73724365234375
+      ]
+    },
+    {
+      "viewangles": [
+        -10.804571151733398,
+        -38.38718032836914
+      ],
+      "grenade": {
+        "recovery_yaw": 79,
+        "run": 11
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Plant"
+      ],
+      "position": [
+        -1860.9285888671875,
+        27.75497817993164,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -67.38481140136719,
+        86.20796203613281
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 33
+      },
+      "weapon": "weapon_molotov",
+      "name": "Short Push",
+      "position": [
+        -1265.21533203125,
+        -723.1121826171875,
+        11.262210845947266
+      ]
+    },
+    {
+      "viewangles": [
+        -12.905853271484375,
+        129.45193481445312
+      ],
+      "grenade": {
+        "run": 7
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Fountain",
+        "Left Rock"
+      ],
+      "position": [
+        -3218.4580078125,
+        -2299.219970703125,
+        469.7181091308594
+      ]
+    },
+    {
+      "name": [
+        "Long",
+        "Right Rock"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -16.84340476989746,
+        -107.41455078125
+      ],
+      "position": [
+        -3497.3798828125,
+        -257.85223388671875,
+        519.1349487304688
+      ]
+    },
+    {
+      "viewangles": [
+        -14.063979148864746,
+        -84.22639465332031
+      ],
+      "grenade": {
+        "run": 7
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Long",
+        "Far Rock"
+      ],
+      "position": [
+        -3591.7392578125,
+        -220.53492736816406,
+        515.68896484375
+      ]
+    },
+    {
+      "viewangles": [
+        2.1841583251953125,
+        -45.02616882324219
+      ],
+      "grenade": {
+        "recovery_yaw": 46,
+        "run": 14
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Sandbags",
+      "position": [
+        -2112.06689453125,
+        843.7247924804688,
+        256.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -21.825103759765625,
+        -55.189170837402344
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "run": 25,
+        "run_yaw": -105
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Short"
+      ],
+      "position": [
+        -1223.499755859375,
+        280.6455993652344,
+        14.34933090209961
+      ]
+    },
+    {
+      "viewangles": [
+        -0.2768501043319702,
+        29.297012329101562
+      ],
+      "position": [
+        -1314.9132080078125,
+        -688.690185546875,
+        11.971023559570312
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "run": 24,
+        "recovery_yaw": 118
+      },
+      "weapon": "weapon_hegrenade",
+      "description": "Lethal",
+      "name": [
+        "Short",
+        "Short Push"
+      ]
+    },
+    {
+      "viewangles": [
+        -1.3839635848999023,
+        153.5863494873047
+      ],
+      "grenade": {
+        "run": 11
+      },
+      "weapon": "weapon_molotov",
+      "name": "HS Spot",
+      "position": [
+        -1086.0986328125,
+        -951.0630493164062,
+        0.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -20.23555564880371,
+        -68.21685791015625
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "run": 12,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ],
+      "position": [
+        -886.4828491210938,
+        -444.34393310546875,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -26.452871322631836,
+        110.26073455810547
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 5
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Trash"
+      ],
+      "position": [
+        -1776.165283203125,
+        964.2681884765625,
+        197.54385375976562
+      ]
+    },
+    {
+      "viewangles": [
+        -64.8717041015625,
+        69.16057586669922
+      ],
+      "position": [
+        -2422.65771484375,
+        35.12882995605469,
+        422.15716552734375
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 13
+      },
+      "weapon": "weapon_molotov",
+      "description": "Behind",
+      "name": [
+        "Truck",
+        "Truck"
+      ]
+    },
+    {
+      "viewangles": [
+        -15.87673568725586,
+        25.56602668762207
+      ],
+      "grenade": {
+        "run": 5
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "T Spawn",
+        "Truck "
+      ],
+      "position": [
+        -3323.108154296875,
+        147.0028839111328,
+        516.1231689453125
+      ]
+    },
+    {
+      "name": [
+        "Unnamed",
+        "Underwater"
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -1.1430206298828125,
+        -38.65135192871094
+      ],
+      "position": [
+        -2229.990234375,
+        867.2415161132812,
+        256.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -20.064006805419922,
+        176.60421752929688
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 18
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Gustello",
+      "position": [
+        -869.688720703125,
+        -448.9017028808594,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        5.82956600189209,
+        111.00180053710938
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 24
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Wall"
+      ],
+      "position": [
+        -2957.100341796875,
+        -1924.5391845703125,
+        474.16534423828125
+      ]
+    },
+    {
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -1.4510204792022705,
+        -32.865352630615234
+      ],
+      "position": [
+        -2229.97998046875,
+        867.234375,
+        256.03125
+      ]
+    },
+    {
+      "name": [
+        "Construction",
+        "Wood"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -34.0620002746582,
+        95.52130889892578
+      ],
+      "position": [
+        -866.2837524414062,
+        -553.1357421875,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -17.300804138183594,
+        57.94247817993164
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 8
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Wood"
+      ],
+      "position": [
+        -1215.4598388671875,
+        -637.4994506835938,
+        48.92328643798828
+      ]
+    },
+    {
+      "viewangles": [
+        -9.052152633666992,
+        77.63094329833984
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 7,
+        "run": 19,
+        "run_yaw": 178
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Short",
+        "Pillar / Water"
+      ],
+      "position": [
+        -1140.1258544921875,
+        -524.9072265625,
+        71.07038879394531
+      ]
+    },
+    {
+      "viewangles": [
+        -2.8805694580078125,
+        -157.57286071777344
+      ],
+      "duck": true,
+      "weapon": "weapon_smokegrenade",
+      "name": [
+        "Barrels",
+        "Pillar"
+      ],
+      "position": [
+        -784.0230712890625,
+        394.07818603515625,
+        96.03125
+      ]
+    },
+    {
+      "name": [
+        "Canal",
+        "Short"
+      ],
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -40.1308708190918,
+        94.441162109375
+      ],
+      "position": [
+        -637.8812255859375,
+        -914.456787109375,
+        22.685386657714844
+      ]
+    },
+    {
+      "viewangles": [
+        -29.16215705871582,
+        154.44358825683594
+      ],
+      "grenade": {
+        "run": 18
+      },
+      "weapon": "weapon_molotov",
+      "name": "Gustello [Far]",
+      "position": [
+        -217.13629150390625,
+        -923.4354858398438,
+        27.25682830810547
+      ]
+    },
+    {
+      "viewangles": [
+        -14.926912307739258,
+        -73.14469146728516
+      ],
+      "grenade": {
+        "run": 3
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Pillar",
+        "Stairs"
+      ],
+      "position": [
+        -1065.6663818359375,
+        133.4084014892578,
+        99.03125
+      ]
+    },
+    {
+      "viewangles": [
+        10.725020408630371,
+        65.07503509521484
+      ],
+      "grenade": {
+        "recovery_yaw": 125,
+        "run": 16
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Monster",
+        "Wood"
+      ],
+      "position": [
+        -702.236572265625,
+        -986.3934326171875,
+        24.794754028320312
+      ]
+    },
+    {
+      "viewangles": [
+        -3.070720672607422,
+        166.8966522216797
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 10,
+        "run": 4,
+        "run_yaw": 30
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Gustello",
+      "position": [
+        -1137.2593994140625,
+        -527.6182250976562,
+        72.64769744873047
+      ]
+    },
+    {
+      "viewangles": [
+        -36.8840446472168,
+        88.4369125366211
+      ],
+      "grenade": {
+        "run": 2
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Short",
+        "Pillar"
+      ],
+      "position": [
+        -863.00048828125,
+        -577.0171508789062,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -40.47992706298828,
+        100.50408172607422
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Construction",
+        "Wood"
+      ],
+      "position": [
+        -862.9999389648438,
+        -577,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -11.847129821777344,
+        146.0965576171875
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 26,
+        "run_yaw": -59,
+        "recovery_yaw": 68,
+        "delay": 11
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Construction",
+        "Heaven"
+      ],
+      "position": [
+        -960.683349609375,
+        -619.4857177734375,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -4.342581748962402,
+        128.74075317382812
+      ],
+      "grenade": {
+        "recovery_yaw": 63,
+        "delay": 6,
+        "run": 24,
+        "jump": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Heaven [Far]",
+      "position": [
+        -878.7064208984375,
+        -606.7581787109375,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -12.195002555847168,
+        155.14999389648438
+      ],
+      "grenade": {
+        "recovery_yaw": 104,
+        "delay": 17,
+        "jump": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Construction",
+        "CT Walkway"
+      ],
+      "position": [
+        -869.0296630859375,
+        -448.9901123046875,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -8.547502517700195,
+        23.804000854492188
+      ],
+      "grenade": {
+        "recovery_yaw": -46,
+        "delay": 17,
+        "run": 5,
+        "jump": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Walkway",
+        "Pillar"
+      ],
+      "position": [
+        -1944.6378173828125,
+        -491.1590881347656,
+        128.03125
+      ]
+    },
+    {
+      "name": "Gustello",
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -21.227140426635742,
+        172.92994689941406
+      ],
+      "position": [
+        -1137.20849609375,
+        -527.614501953125,
+        72.67095184326172
+      ]
+    },
+    {
+      "viewangles": [
+        -4.72119140625,
+        27.5417537689209
+      ],
+      "grenade": {
+        "recovery_yaw": -22,
+        "run_speed": true,
+        "run": 1
+      },
+      "weapon": "weapon_smokegrenade",
+      "name": "Pillar / Water",
+      "position": [
+        -1884.3502197265625,
+        -359.3882141113281,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -16.75509262084961,
+        -67.29866027832031
+      ],
+      "grenade": {
+        "run": 1,
+        "run_speed": true
+      },
+      "weapon": "weapon_molotov",
+      "name": "Stairs",
+      "position": [
+        -1089.65673828125,
+        112.7060546875,
+        99.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -0.9973264932632446,
+        -39.079368591308594
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "run": 32,
+        "recovery_yaw": 61,
+        "delay": 10,
+        "jump": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Stairs",
+      "position": [
+        -1913.8778076171875,
+        -0.4663306474685669,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -11.840764999389648,
+        44.17241287231445
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 16
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Sandbags",
+      "position": [
+        -1848.4793701171875,
+        -474.25360107421875,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -23.047321319580078,
+        -154.5825653076172
+      ],
+      "grenade": {
+        "run": 17,
+        "run_speed": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Gustello",
+      "position": [
+        -739.2749633789062,
+        59.25565719604492,
+        57.672088623046875
+      ]
+    },
+    {
+      "viewangles": [
+        -27.171567916870117,
+        148.20175170898438
+      ],
+      "grenade": {
+        "run": 16
+      },
+      "weapon": "weapon_molotov",
+      "name": "Heaven",
+      "position": [
+        -636.6931762695312,
+        -17.455486297607422,
+        12.403366088867188
+      ]
+    },
+    {
+      "viewangles": [
+        -40.86572265625,
+        147.76815795898438
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "run": 13
+      },
+      "weapon": "weapon_molotov",
+      "name": "Short",
+      "position": [
+        -707.6819458007812,
+        -139.05552673339844,
+        41.87574005126953
+      ]
+    },
+    {
+      "viewangles": [
+        -10.649897575378418,
+        127.83954620361328
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": 180,
+        "run": 24,
+        "run_yaw": -60
+      },
+      "weapon": "weapon_molotov",
+      "name": "Pillar",
+      "position": [
+        -549.8175048828125,
+        -449.5380554199219,
+        6.330963134765625
+      ]
+    },
+    {
+      "viewangles": [
+        -19.029985427856445,
+        86.14012145996094
+      ],
+      "grenade": {
+        "jump": true,
+        "run_speed": true,
+        "strength": 0.5,
+        "run_yaw": -92,
+        "recovery_yaw": 130,
+        "delay": 9,
+        "run": 3
+      },
+      "weapon": "weapon_molotov",
+      "name": "Pillar / Water",
+      "position": [
+        -1158.3221435546875,
+        -638.9894409179688,
+        67.97872924804688
+      ]
+    },
+    {
+      "viewangles": [
+        -13.166826248168945,
+        79.69055938720703
+      ],
+      "grenade": {
+        "recovery_yaw": -90,
+        "delay": 12,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": "Barrels",
+      "position": [
+        -1145.640869140625,
+        -638.2304077148438,
+        74.27894592285156
+      ]
+    },
+    {
+      "viewangles": [
+        -9.400002479553223,
+        97.52501678466797
+      ],
+      "grenade": {
+        "recovery_yaw": -160,
+        "delay": 4,
+        "strength": 0.5,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "position": [
+        -1145.6815185546875,
+        -638.226806640625,
+        74.25662231445312
+      ]
+    },
+    {
+      "viewangles": [
+        -16.198577880859375,
+        -73.55657196044922
+      ],
+      "grenade": {
+        "run": 1,
+        "run_speed": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Pillar",
+        "Stairs"
+      ],
+      "position": [
+        -1026.4708251953125,
+        113.01177215576172,
+        99.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -14.89617919921875,
+        -73.2309799194336
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Pillar",
+        "Stairs"
+      ],
+      "position": [
+        -1026.5257568359375,
+        111.3128662109375,
+        99.03125
+      ]
+    },
+    {
+      "name": "Gustello",
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -7.9840850830078125,
+        -148.16690063476562
+      ],
+      "position": [
+        -970.7152099609375,
+        197.466552734375,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -12.704011917114258,
+        -166.12803649902344
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 26
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Short"
+      ],
+      "position": [
+        -1808.031494140625,
+        -306.7048645019531,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        5.489999294281006,
+        169.4199981689453
+      ],
+      "grenade": {
+        "recovery_yaw": -155,
+        "run": 12
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Pillar",
+        "Barrels"
+      ],
+      "position": [
+        -934.632080078125,
+        -50.07251739501953,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -47.625,
+        -178.61000061035156
+      ],
+      "grenade": {
+        "recovery_yaw": -24,
+        "delay": 28,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": "Gustello",
+      "position": [
+        -988.9827880859375,
+        -369.99957275390625,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -41.849998474121094,
+        156.52996826171875
+      ],
+      "grenade": {
+        "recovery_yaw": 7,
+        "delay": 26,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "CT Walkway"
+      ],
+      "position": [
+        -989.0596313476562,
+        -369.96185302734375,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -14.598002433776855,
+        156.60043334960938
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 11,
+        "run": 32
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Gustello",
+      "position": [
+        -261.629638671875,
+        -906.5814819335938,
+        27.042144775390625
+      ]
+    },
+    {
+      "viewangles": [
+        -20.53499984741211,
+        125.66999816894531
+      ],
+      "position": [
+        -614.2236938476562,
+        -1136.5445556640625,
+        64.4386215209961
+      ],
+      "grenade": {
+        "run": 1,
+        "run_speed": true
+      },
+      "weapon": "weapon_hegrenade",
+      "description": "Lethal",
+      "name": [
+        "Stairs",
+        "Short Push"
+      ]
+    },
+    {
+      "viewangles": [
+        -24.853731155395508,
+        126.33455657958984
+      ],
+      "grenade": {
+        "recovery_yaw": 90,
+        "run_speed": true,
+        "run": 2,
+        "run_yaw": -28
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Scaffold",
+        "Scafford"
+      ],
+      "position": [
+        -542.065673828125,
+        -1142.7384033203125,
+        59.39251708984375
+      ]
+    },
+    {
+      "viewangles": [
+        -26.274568557739258,
+        101.54007720947266
+      ],
+      "grenade": {
+        "run": 19,
+        "run_speed": true
+      },
+      "weapon": "weapon_molotov",
+      "name": "Barrels / Pillar",
+      "position": [
+        -539.7817993164062,
+        -1154.439697265625,
+        63.6470947265625
+      ]
+    },
+    {
+      "viewangles": [
+        -24.1200008392334,
+        81.11499786376953
+      ],
+      "grenade": {
+        "run": 23,
+        "run_yaw": 90
+      },
+      "weapon": "weapon_molotov",
+      "name": "Pillar / Water",
+      "position": [
+        -542,
+        -1143,
+        59.485618591308594
+      ]
+    },
+    {
+      "viewangles": [
+        -28.115997314453125,
+        116.54780578613281
+      ],
+      "grenade": {
+        "run": 2
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Water"
+      ],
+      "position": [
+        -541.611328125,
+        -1142.6319580078125,
+        59.326873779296875
+      ]
+    },
+    {
+      "viewangles": [
+        -27.152828216552734,
+        145.11012268066406
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "run": 2
+      },
+      "weapon": "weapon_molotov",
+      "name": "Gustello",
+      "position": [
+        -542.1258544921875,
+        -1142.892333984375,
+        59.459228515625
+      ]
+    },
+    {
+      "viewangles": [
+        -16.555076599121094,
+        118.91633605957031
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 2,
+        "run": 23
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Wood"
+      ],
+      "position": [
+        -159.9817352294922,
+        -1016.3412475585938,
+        30.060096740722656
+      ]
+    },
+    {
+      "viewangles": [
+        -1.1439423561096191,
+        13.443739891052246
+      ],
+      "grenade": {
+        "recovery_yaw": -90,
+        "run": 8
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Sandbags"
+      ],
+      "position": [
+        -1939.572509765625,
+        459.16534423828125,
+        256.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -23.476686477661133,
+        -2.2418782711029053
+      ],
+      "grenade": {
+        "run": 1,
+        "run_speed": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Monster"
+      ],
+      "position": [
+        -1819.4493408203125,
+        -306.3115539550781,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -19.27208137512207,
+        76.82771301269531
+      ],
+      "grenade": {
+        "strength": 0.5,
+        "run_speed": true,
+        "run": 4,
+        "run_yaw": 179
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ],
+      "position": [
+        -2152.7216796875,
+        555.0858154296875,
+        514.2550048828125
+      ]
+    },
+    {
+      "viewangles": [
+        -12.507709503173828,
+        34.57681655883789
+      ],
+      "grenade": {
+        "recovery_yaw": 179,
+        "delay": 14,
+        "run": 1,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Fakeduck Pillar"
+      ],
+      "position": [
+        -1907.8316650390625,
+        -489.911376953125,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -19.40410804748535,
+        76.82779693603516
+      ],
+      "grenade": {
+        "run_speed": true,
+        "strength": 0.5,
+        "run_yaw": 180,
+        "recovery_yaw": 180,
+        "run": 5
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ],
+      "position": [
+        -2152.703125,
+        555.051025390625,
+        514.2579345703125
+      ]
+    },
+    {
+      "viewangles": [
+        -16.600008010864258,
+        66.45394897460938
+      ],
+      "position": [
+        -2447.064208984375,
+        80.214599609375,
+        425.22418212890625
+      ],
+      "duck": true,
+      "weapon": "weapon_hegrenade",
+      "grenade": {
+        "run": 2
+      },
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ]
+    },
+    {
+      "viewangles": [
+        -18.228059768676758,
+        132.9438934326172
+      ],
+      "grenade": {
+        "recovery_yaw": 90,
+        "delay": 14,
+        "run": 4,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Rock[2]",
+        "Left Rock"
+      ],
+      "position": [
+        -3056.4267578125,
+        -2287.422119140625,
+        474.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -54.91196823120117,
+        118.56871032714844
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "run": 7,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Rock",
+        "Rock"
+      ],
+      "position": [
+        -3184.13037109375,
+        -2242.803955078125,
+        468.0364990234375
+      ]
+    },
+    {
+      "viewangles": [
+        -1.6039998531341553,
+        31.71999740600586
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "run": 14,
+        "recovery_yaw": 180,
+        "delay": 12,
+        "jump": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ],
+      "position": [
+        -3292.990478515625,
+        215.98568725585938,
+        512.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -2.9039690494537354,
+        -19.24400520324707
+      ],
+      "grenade": {
+        "recovery_yaw": -37,
+        "delay": 7,
+        "run": 3,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Monster Entry"
+      ],
+      "position": [
+        -1840.7607421875,
+        -284.528076171875,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -28.673757553100586,
+        158.10682678222656
+      ],
+      "grenade": {
+        "run": 13
+      },
+      "weapon": "weapon_molotov",
+      "name": "Gustello",
+      "position": [
+        -217.1471405029297,
+        -923.431396484375,
+        27.25682830810547
+      ]
+    },
+    {
+      "viewangles": [
+        2.6450178623199463,
+        129.07369995117188
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 18,
+        "recovery_yaw": 0
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Construction",
+        "Heaven Corner"
+      ],
+      "position": [
+        -856.04541015625,
+        -636.4536743164062,
+        96.03125
+      ]
+    },
+    {
+      "name": [
+        "Water",
+        "Water"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -10.000100135803223,
+        113.68828582763672
+      ],
+      "position": [
+        -856.0380249023438,
+        -569.4732055664062,
+        96.03125
+      ]
+    },
+    {
+      "name": [
+        "Unnamed",
+        "Barrels"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -12.376067161560059,
+        88.24846649169922
+      ],
+      "position": [
+        -865.2595825195312,
+        -582.7844848632812,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        10.550000190734863,
+        98.26000213623047
+      ],
+      "position": [
+        -1144.897705078125,
+        -638.8502197265625,
+        74.68382263183594
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 31,
+        "run_yaw": -90,
+        "recovery_yaw": 142,
+        "delay": 2
+      },
+      "weapon": "weapon_hegrenade",
+      "description": "Unsafe",
+      "name": [
+        "Unnamed",
+        "Barrels"
+      ]
+    },
+    {
+      "viewangles": [
+        -25.40999984741211,
+        68.91000366210938
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 10,
+        "run_yaw": 177,
+        "delay": 22,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Pillar Back"
+      ],
+      "position": [
+        -1136.936767578125,
+        -585.8583984375,
+        75.87480926513672
+      ]
+    },
+    {
+      "viewangles": [
+        -18.400100708007812,
+        -105.94374084472656
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "run_speed": true,
+        "run": 1,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Short"
+      ],
+      "position": [
+        -952.0888061523438,
+        280.00042724609375,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -21.370153427124023,
+        -104.35376739501953
+      ],
+      "grenade": {
+        "run_speed": true,
+        "run": 12,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Short"
+      ],
+      "position": [
+        -958.1766357421875,
+        281.3595275878906,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -51.743797302246094,
+        119.36067199707031
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "run": 15,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Rock",
+        "Rock"
+      ],
+      "position": [
+        -3173.92822265625,
+        -2291.5439453125,
+        470.992919921875
+      ]
+    },
+    {
+      "viewangles": [
+        -19.910913467407227,
+        153.4859619140625
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "run": 7
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Corner"
+      ],
+      "position": [
+        -1648.4310302734375,
+        -2366.03955078125,
+        336.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -23.187959671020508,
+        109.36417388916016
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 15,
+        "run": 10
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Corner"
+      ],
+      "position": [
+        -2180.97216796875,
+        -975.6548461914062,
+        390.02264404296875
+      ]
+    },
+    {
+      "viewangles": [
+        -20.503847122192383,
+        53.18523025512695
+      ],
+      "position": [
+        -3698.03125,
+        -609.796875,
+        490.12884521484375
+      ],
+      "grenade": {
+        "recovery_yaw": -90,
+        "run": 3
+      },
+      "weapon": "weapon_molotov",
+      "description": "Right",
+      "name": [
+        "Unnamed",
+        "Corner"
+      ]
+    },
+    {
+      "viewangles": [
+        -22.20703887939453,
+        64.39204406738281
+      ],
+      "position": [
+        -3698.13720703125,
+        -610.0121459960938,
+        490.11407470703125
+      ],
+      "grenade": {
+        "recovery_yaw": -90,
+        "run": 5
+      },
+      "weapon": "weapon_molotov",
+      "description": "Left",
+      "name": [
+        "Unnamed",
+        "Corner"
+      ]
+    },
+    {
+      "viewangles": [
+        -0.6910043954849243,
+        58.13572311401367
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 25,
+        "run_yaw": -12,
+        "recovery_yaw": -90,
+        "delay": 4
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "SWAT / Trash"
+      ],
+      "position": [
+        -3698.02490234375,
+        -609.7423706054688,
+        490.13177490234375
+      ]
+    },
+    {
+      "viewangles": [
+        -7.963744163513184,
+        17.404766082763672
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 3,
+        "run_yaw": 180,
+        "recovery_yaw": 180,
+        "delay": 9,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Truck"
+      ],
+      "position": [
+        -3138.114990234375,
+        291.9043884277344,
+        475.00677490234375
+      ]
+    },
+    {
+      "viewangles": [
+        -19.171987533569336,
+        35.54010009765625
+      ],
+      "grenade": {
+        "jump": true,
+        "run_speed": true,
+        "run": 3,
+        "delay": 17
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Stairs"
+      ],
+      "position": [
+        -3126.442626953125,
+        211.23336791992188,
+        494.956298828125
+      ]
+    },
+    {
+      "viewangles": [
+        -44.39576721191406,
+        99.34054565429688
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "run": 14,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Wall"
+      ],
+      "position": [
+        -3416.576904296875,
+        -1154.5657958984375,
+        505.41351318359375
+      ]
+    },
+    {
+      "viewangles": [
+        -18.744159698486328,
+        94.10676574707031
+      ],
+      "grenade": {
+        "recovery_yaw": 0,
+        "delay": 14,
+        "run": 5,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Wood"
+      ],
+      "position": [
+        -718.8922119140625,
+        -1636.695068359375,
+        145.02963256835938
+      ]
+    },
+    {
+      "viewangles": [
+        -23.341981887817383,
+        108.5848159790039
+      ],
+      "grenade": {
+        "recovery_yaw": 0,
+        "delay": 14,
+        "run": 1,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": [
+        "Unnamed",
+        "Short"
+      ],
+      "position": [
+        -636.9466552734375,
+        -1549.2723388671875,
+        145.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -12.789999961853027,
+        134.94000244140625
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "run": 22,
+        "run_yaw": -96,
+        "recovery_yaw": 160,
+        "delay": 3
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Barrels"
+      ],
+      "position": [
+        -550,
+        -450,
+        6.3432769775390625
+      ]
+    },
+    {
+      "viewangles": [
+        -7.12000036239624,
+        123.17500305175781
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 23,
+        "run_yaw": -70,
+        "recovery_yaw": 160,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": [
+        "Unnamed",
+        "Pillar"
+      ],
+      "position": [
+        -550,
+        -450,
+        6.3432769775390625
+      ]
+    },
+    {
+      "viewangles": [
+        -18.338024139404297,
+        108.49024200439453
+      ],
+      "grenade": {
+        "run": 5
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Pillar L",
+      "position": [
+        -595.0416870117188,
+        -1193.2105712890625,
+        88.63207244873047
+      ]
+    },
+    {
+      "viewangles": [
+        -18.589929580688477,
+        115.75874328613281
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 7
+      },
+      "weapon": "weapon_molotov",
+      "name": "Wood",
+      "position": [
+        -256.1185607910156,
+        -840.79150390625,
+        46.072601318359375
+      ]
+    },
+    {
+      "viewangles": [
+        -29.084671020507812,
+        -156.43798828125
+      ],
+      "grenade": {
+        "run": 2,
+        "run_speed": true
+      },
+      "weapon": "weapon_molotov",
+      "name": "Gustello",
+      "position": [
+        -685.5586547851562,
+        79.74937438964844,
+        30.8095703125
+      ]
+    },
+    {
+      "viewangles": [
+        -13.079998016357422,
+        -31.33311653137207
+      ],
+      "grenade": {
+        "recovery_yaw": -63,
+        "delay": 14,
+        "run": 3,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": "Stairs",
+      "position": [
+        -1870.4376220703125,
+        -249.48822021484375,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -6.609462738037109,
+        30.251544952392578
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 12,
+        "run": 2,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_molotov",
+      "name": "Full Site",
+      "position": [
+        -1867.68701171875,
+        -458.8458251953125,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -1.5949468612670898,
+        24.490324020385742
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 5,
+        "run": 6,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_molotov",
+      "name": "Pillar",
+      "position": [
+        -1867.7667236328125,
+        -458.8843994140625,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        4.730030059814453,
+        28.336740493774414
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 5,
+        "run": 7,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Plant",
+      "position": [
+        -1867.7841796875,
+        -458.90771484375,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -0.11001545935869217,
+        -45.88695526123047
+      ],
+      "grenade": {
+        "recovery_yaw": 78,
+        "run": 2
+      },
+      "weapon": "weapon_molotov",
+      "name": "Sandbags",
+      "position": [
+        -2029.700439453125,
+        779.3137817382812,
+        241.16619873046875
+      ]
+    },
+    {
+      "viewangles": [
+        0.10001649707555771,
+        7.577017784118652
+      ],
+      "grenade": {
+        "recovery_yaw": -90,
+        "run": 15
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Sandbags",
+      "position": [
+        -1939.69287109375,
+        467.8819580078125,
+        256.03125
+      ]
+    },
+    {
+      "name": "Gustello",
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -11.264948844909668,
+        -176.19900512695312
+      ],
+      "position": [
+        -711.6984252929688,
+        -109.060791015625,
+        43.880706787109375
+      ]
+    },
+    {
+      "name": "Gustello",
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -3.6749773025512695,
+        -176.814208984375
+      ],
+      "position": [
+        -947.4762573242188,
+        -233.47903442382812,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -15.949651718139648,
+        79.50816345214844
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 7,
+        "run": 4
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Pillar [Max DMG]",
+      "position": [
+        -1141.6966552734375,
+        -638.9297485351562,
+        76.28501892089844
+      ]
+    },
+    {
+      "viewangles": [
+        -16.170198440551758,
+        58.559913635253906
+      ],
+      "grenade": {
+        "recovery_yaw": 0,
+        "delay": 7,
+        "jump": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Wood",
+      "position": [
+        -1211.4110107421875,
+        -638.7855834960938,
+        49.510986328125
+      ]
+    },
+    {
+      "viewangles": [
+        1.0998024940490723,
+        127.060546875
+      ],
+      "position": [
+        -1086.25537109375,
+        -951.0928344726562,
+        0.03125
+      ],
+      "grenade": {
+        "jump": true,
+        "recovery_yaw": -149,
+        "run": 20,
+        "run_yaw": 72
+      },
+      "weapon": "weapon_hegrenade",
+      "description": "UNSAFE",
+      "name": "Gustello"
+    },
+    {
+      "viewangles": [
+        -27.22456932067871,
+        158.02284240722656
+      ],
+      "position": [
+        -1086.0595703125,
+        -951.091552734375,
+        0.03125
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "run": 14,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_molotov",
+      "description": "Safe",
+      "name": "Gustello "
+    },
+    {
+      "viewangles": [
+        -8.540863037109375,
+        97.0403823852539
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 12,
+        "run": 28
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Barrels",
+      "position": [
+        -594.7280883789062,
+        -1227.6563720703125,
+        105.85540771484375
+      ]
+    },
+    {
+      "viewangles": [
+        4.51999568939209,
+        101.27671813964844
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 50,
+        "run_yaw": 9,
+        "recovery_yaw": -18,
+        "delay": 3
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Barrels [Pistol]",
+      "position": [
+        -590.887939453125,
+        -1303.773193359375,
+        136.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -16.94000244140625,
+        -82.49002075195312
+      ],
+      "grenade": {
+        "run": 15
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Stairs",
+      "position": [
+        -796.3199462890625,
+        495.9822692871094,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -7.589972496032715,
+        78.29661560058594
+      ],
+      "duck": true,
+      "weapon": "weapon_molotov",
+      "name": "Heaven",
+      "position": [
+        -2130.65283203125,
+        265.7374267578125,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -15.975150108337402,
+        -30.587196350097656
+      ],
+      "duck": true,
+      "weapon": "weapon_smokegrenade",
+      "name": "Barrels",
+      "position": [
+        -2073.606201171875,
+        1181.579833984375,
+        403.31671142578125
+      ]
+    },
+    {
+      "viewangles": [
+        -14.479294776916504,
+        -28.673831939697266
+      ],
+      "duck": true,
+      "weapon": "weapon_smokegrenade",
+      "name": "Water",
+      "position": [
+        -2073.571533203125,
+        1181.5838623046875,
+        403.3149719238281
+      ]
+    },
+    {
+      "viewangles": [
+        -20.161563873291016,
+        -58.93177032470703
+      ],
+      "grenade": {
+        "run": 5
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Truck",
+      "position": [
+        -2699.970947265625,
+        1561.9652099609375,
+        381.3841552734375
+      ]
+    },
+    {
+      "viewangles": [
+        -7.009956359863281,
+        -63.07923126220703
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "delay": 3,
+        "run": 17
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Plant",
+      "position": [
+        -2648.79345703125,
+        1498.2393798828125,
+        423.86810302734375
+      ]
+    },
+    {
+      "viewangles": [
+        -20.09319496154785,
+        -83.88691711425781
+      ],
+      "position": [
+        -786.2756958007812,
+        426.3237609863281,
+        96.03125
+      ],
+      "grenade": {
+        "recovery_yaw": 171,
+        "run": 1
+      },
+      "weapon": "weapon_molotov",
+      "description": "Safe",
+      "name": "Stairs"
+    },
+    {
+      "viewangles": [
+        -68.20023345947266,
+        157.3694305419922
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "weapon": "weapon_smokegrenade",
+      "name": "Stairs",
+      "position": [
+        -784.0803833007812,
+        480.0829772949219,
+        96.03125
+      ]
+    },
+    {
+      "name": "Gustello",
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -4.454935550689697,
+        -152.73065185546875
+      ],
+      "position": [
+        -1022.61181640625,
+        85.93761444091797,
+        98.36309814453125
+      ]
+    },
+    {
+      "viewangles": [
+        -5.830060958862305,
+        31.39794158935547
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "run": 1
+      },
+      "weapon": "weapon_smokegrenade",
+      "name": "Barrels",
+      "position": [
+        -1856.1539306640625,
+        -287.9648132324219,
+        128.03125
+      ]
+    },
+    {
+      "name": "Pillar",
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -4.894961833953857,
+        24.479496002197266
+      ],
+      "position": [
+        -1856.1573486328125,
+        -287.9689025878906,
+        128.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -14.685155868530273,
+        127.1241455078125
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 12
+      },
+      "weapon": "weapon_smokegrenade",
+      "name": "Stairs",
+      "position": [
+        -976.646728515625,
+        153.12942504882812,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -1.4849330186843872,
+        -147.23020935058594
+      ],
+      "grenade": {
+        "run": 2,
+        "run_yaw": -15
+      },
+      "weapon": "weapon_smokegrenade",
+      "name": "Gustello",
+      "position": [
+        -976.6754760742188,
+        153.24249267578125,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -17.104705810546875,
+        97.0453109741211
+      ],
+      "grenade": {
+        "run": 6
+      },
+      "weapon": "weapon_molotov",
+      "name": "Bank",
+      "position": [
+        -2385.2109375,
+        40.24961853027344,
+        420.98687744140625
+      ]
+    },
+    {
+      "viewangles": [
+        -11.22017765045166,
+        -144.88021850585938
+      ],
+      "duck": true,
+      "weapon": "weapon_smokegrenade",
+      "name": "Gustello",
+      "position": [
+        -784.0223388671875,
+        394.0557556152344,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -54.94508743286133,
+        158.3542938232422
+      ],
+      "grenade": {
+        "run_speed": true,
+        "run": 9,
+        "strength": 0.5
+      },
+      "weapon": "weapon_smokegrenade",
+      "name": "Short",
+      "position": [
+        -256.1002502441406,
+        -840.854736328125,
+        46.082275390625
+      ]
+    },
+    {
+      "viewangles": [
+        -17.836416244506836,
+        66.5518569946289
+      ],
+      "duck": true,
+      "weapon": "weapon_molotov",
+      "name": "Stairs",
+      "position": [
+        -2446.105712890625,
+        81.75604248046875,
+        425.32781982421875
+      ]
+    },
+    {
+      "viewangles": [
+        -30.28821563720703,
+        134.81744384765625
+      ],
+      "grenade": {
+        "recovery_yaw": 180,
+        "run": 15
+      },
+      "weapon": "weapon_molotov",
+      "name": "Party FD",
+      "position": [
+        -1680.009765625,
+        -2381.213134765625,
+        336.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -49.437557220458984,
+        138.6126708984375
+      ],
+      "grenade": {
+        "run": 7
+      },
+      "weapon": "weapon_molotov",
+      "name": "Truck",
+      "position": [
+        -1161.732177734375,
+        -295.4199523925781,
+        98.03125
+      ]
+    },
+    {
+      "name": "Nading",
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -23.37497901916504,
+        -54.614017486572266
+      ],
+      "position": [
+        -900.8002319335938,
+        184.19837951660156,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -28.975040435791016,
+        171.8682098388672
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "weapon": "weapon_molotov",
+      "name": "Behind Wall",
+      "position": [
+        -256.0894470214844,
+        -840.8702392578125,
+        46.08628845214844
+      ]
+    },
+    {
+      "viewangles": [
+        -12.10009765625,
+        112.95008087158203
+      ],
+      "position": [
+        -490.7503356933594,
+        -1184.4345703125,
+        60.903587341308594
+      ],
+      "grenade": {
+        "recovery_yaw": -82,
+        "delay": 14,
+        "run": 18,
+        "jump": true
+      },
+      "weapon": "weapon_hegrenade",
+      "description": "Molly First",
+      "name": "Pillar L [Lethal]"
+    },
+    {
+      "viewangles": [
+        -7.644992351531982,
+        123.59505462646484
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 28,
+        "run_yaw": -36,
+        "recovery_yaw": 0,
+        "delay": 12
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Water",
+      "position": [
+        -594.7400512695312,
+        -1227.7174072265625,
+        105.88777160644531
+      ]
+    },
+    {
+      "viewangles": [
+        -16.390045166015625,
+        124.53269958496094
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 15,
+        "run": 6
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Scafford",
+      "position": [
+        -574.9927368164062,
+        -1094.0389404296875,
+        44.04283142089844
+      ]
+    },
+    {
+      "viewangles": [
+        -21.395267486572266,
+        112.92918395996094
+      ],
+      "grenade": {
+        "run": 13,
+        "run_speed": true
+      },
+      "weapon": "weapon_molotov",
+      "name": "Pillar / Water",
+      "position": [
+        -490.7380676269531,
+        -1184.4615478515625,
+        60.9017333984375
+      ]
+    },
+    {
+      "viewangles": [
+        -8.239965438842773,
+        -37.217796325683594
+      ],
+      "position": [
+        -1870.451904296875,
+        -249.47119140625,
+        128.03125
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 11,
+        "run_yaw": 15,
+        "recovery_yaw": -82,
+        "delay": 14
+      },
+      "weapon": "weapon_hegrenade",
+      "description": "Unsafe",
+      "name": "Stairs"
+    },
+    {
+      "viewangles": [
+        -25.685056686401367,
+        158.709228515625
+      ],
+      "grenade": {
+        "run": 14,
+        "run_yaw": -46
+      },
+      "weapon": "weapon_molotov",
+      "name": "Gustello",
+      "position": [
+        -489.216796875,
+        -1185.3218994140625,
+        60.423736572265625
+      ]
+    },
+    {
+      "viewangles": [
+        1.4849019050598145,
+        148.5897979736328
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 1,
+        "run": 23,
+        "run_yaw": -10
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Gustello",
+      "position": [
+        -490.63165283203125,
+        -1184.479736328125,
+        60.86088562011719
+      ]
+    },
+    {
+      "viewangles": [
+        2.640232563018799,
+        -53.31909942626953
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 7
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Stairs",
+      "position": [
+        -1215.9949951171875,
+        -171.8501434326172,
+        99.75050354003906
+      ]
+    },
+    {
+      "viewangles": [
+        2.30269455909729,
+        -53.34944152832031
+      ],
+      "grenade": {
+        "jump": true,
+        "run_speed": true,
+        "run": 1,
+        "strength": 0.5
+      },
+      "weapon": "weapon_molotov",
+      "name": "Stairs",
+      "position": [
+        -1216.0203857421875,
+        -171.8414306640625,
+        99.75210571289062
+      ]
+    },
+    {
+      "viewangles": [
+        0.5599432587623596,
+        104.79550170898438
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 6,
+        "run": 17,
+        "run_yaw": -12
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Pillar / Barrels",
+      "position": [
+        -594.9758911132812,
+        -1193.1492919921875,
+        88.60128784179688
+      ]
+    },
+    {
+      "viewangles": [
+        -46.420074462890625,
+        100.9347152709961
+      ],
+      "grenade": {
+        "strength": 0.5
+      },
+      "weapon": "weapon_molotov",
+      "name": "Scafford",
+      "position": [
+        -1156.2476806640625,
+        -638.919677734375,
+        69.012451171875
+      ]
+    },
+    {
+      "viewangles": [
+        -15.044618606567383,
+        115.09008026123047
+      ],
+      "grenade": {
+        "jump": true,
+        "run_speed": true,
+        "strength": 0.5,
+        "run_yaw": 180,
+        "recovery_yaw": -113,
+        "delay": 10,
+        "run": 3
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Scafford",
+      "position": [
+        -1153.1661376953125,
+        -638.347412109375,
+        70.52032470703125
+      ]
+    },
+    {
+      "viewangles": [
+        7.370627403259277,
+        104.18346405029297
+      ],
+      "grenade": {
+        "jump": true,
+        "recovery_yaw": 58,
+        "run": 21,
+        "run_yaw": -79
+      },
+      "weapon": "weapon_molotov",
+      "name": "Water [Rush]",
+      "position": [
+        -1120.298095703125,
+        -608.6552734375,
+        85.39402770996094
+      ]
+    },
+    {
+      "viewangles": [
+        -6.709829330444336,
+        100.27440643310547
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 13,
+        "run": 5,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Water",
+      "position": [
+        -1120.364990234375,
+        -608.7594604492188,
+        85.36503601074219
+      ]
+    },
+    {
+      "viewangles": [
+        -2.5300045013427734,
+        91.2016830444336
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 5,
+        "run": 7,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_molotov",
+      "name": "Full Water",
+      "position": [
+        -1120.3330078125,
+        -608.7461547851562,
+        85.37364959716797
+      ]
+    },
+    {
+      "viewangles": [
+        -27.059768676757812,
+        117.35890197753906
+      ],
+      "grenade": {
+        "jump": true,
+        "run": 3,
+        "run_yaw": -90
+      },
+      "weapon": "weapon_molotov",
+      "name": "Pillar / Water",
+      "position": [
+        -653.012451171875,
+        -953.9041748046875,
+        25.50920867919922
+      ]
+    },
+    {
+      "viewangles": [
+        -32.05472183227539,
+        98.7855453491211
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 4,
+        "run": 1,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_molotov",
+      "name": "Wood",
+      "position": [
+        -652.907470703125,
+        -953.6723022460938,
+        25.494476318359375
+      ]
+    },
+    {
+      "viewangles": [
+        -20.0751953125,
+        75.47502136230469
+      ],
+      "position": [
+        -1283.688720703125,
+        -811.90185546875,
+        10.452316284179688
+      ],
+      "grenade": {
+        "jump": true,
+        "delay": 21,
+        "run": 14,
+        "run_yaw": -55
+      },
+      "weapon": "weapon_hegrenade",
+      "description": "Hold Short",
+      "name": "Pillar [Lethal]"
+    },
+    {
+      "viewangles": [
+        -9.0747652053833,
+        -134.71170043945312
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "weapon": "weapon_molotov",
+      "name": "Under Water",
+      "position": [
+        -813.3584594726562,
+        40.11534118652344,
+        94.71307373046875
+      ]
+    },
+    {
+      "viewangles": [
+        -23.089794158935547,
+        175.1828155517578
+      ],
+      "grenade": {
+        "run": 9
+      },
+      "weapon": "weapon_molotov",
+      "name": "CT Walkway",
+      "position": [
+        -700.8095703125,
+        127.27457427978516,
+        38.437400817871094
+      ]
+    },
+    {
+      "viewangles": [
+        -11.339811325073242,
+        122.64179229736328
+      ],
+      "grenade": {
+        "run": 15
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Under Water",
+      "position": [
+        -790.644775390625,
+        61.14524841308594,
+        83.3501968383789
+      ]
+    },
+    {
+      "viewangles": [
+        -10.129803657531738,
+        -134.17730712890625
+      ],
+      "grenade": {
+        "run": 14
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Under Water",
+      "position": [
+        -790.6253662109375,
+        61.14093780517578,
+        83.34466552734375
+      ]
+    },
+    {
+      "viewangles": [
+        -2.5556344985961914,
+        75.7677001953125
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "weapon": "weapon_molotov",
+      "name": "Barrels [Pistol Round]",
+      "position": [
+        -967.4088745117188,
+        -431.741455078125,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -3.0472488403320312,
+        87.0755615234375
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "weapon": "weapon_molotov",
+      "name": "Barrels [Pistol Round]",
+      "position": [
+        -1039.526123046875,
+        -469.71368408203125,
+        96.03125
+      ]
+    },
+    {
+      "name": "Barrels [Pistol Round]",
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -7.426572322845459,
+        75.81272888183594
+      ],
+      "position": [
+        -967.3900756835938,
+        -431.6625061035156,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -1.9281936883926392,
+        153.76234436035156
+      ],
+      "grenade": {
+        "run": 11
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "HS Spot",
+      "position": [
+        -1086.3060302734375,
+        -951.1177368164062,
+        0.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -17.10467529296875,
+        83.66287231445312
+      ],
+      "grenade": {
+        "run": 1,
+        "run_speed": true
+      },
+      "weapon": "weapon_molotov",
+      "name": "Under Water",
+      "position": [
+        -1059.582275390625,
+        -602.5126953125,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -10.339698791503906,
+        83.30297088623047
+      ],
+      "grenade": {
+        "run": 3
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Under Water",
+      "position": [
+        -1059.5697021484375,
+        -602.5218505859375,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -20.116500854492188,
+        83.66304779052734
+      ],
+      "grenade": {
+        "run": 7,
+        "run_speed": true
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "Scafford [Pistol Round]",
+      "position": [
+        -1039.52685546875,
+        -469.73394775390625,
+        96.03125
+      ]
+    },
+    {
+      "viewangles": [
+        -9.294940948486328,
+        -67.66107177734375
+      ],
+      "position": [
+        -697.6484985351562,
+        -926.0021362304688,
+        25.400901794433594
+      ],
+      "duck": true,
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 1
+      },
+      "name": "Barrel [Fakeduck]"
+    },
+    {
+      "viewangles": [
+        -23.59489631652832,
+        160.49366760253906
+      ],
+      "grenade": {
+        "run": 2,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_molotov",
+      "name": "HS Spot",
+      "position": [
+        -256.0320739746094,
+        -840.882568359375,
+        46.091278076171875
+      ]
+    },
+    {
+      "viewangles": [
+        -21.064970016479492,
+        163.57374572753906
+      ],
+      "grenade": {
+        "run_speed": true,
+        "run": 1,
+        "run_yaw": 180
+      },
+      "weapon": "weapon_hegrenade",
+      "name": "HS Spot",
+      "position": [
+        -255.93527221679688,
+        -840.9359130859375,
+        46.103515625
+      ]
+    }
+  ]
+}

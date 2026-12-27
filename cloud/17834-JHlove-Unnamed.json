@@ -1,0 +1,3541 @@
+{
+  "cs_office": [
+    {
+      "name": [
+        "Unnamed",
+        "OF WD"
+      ],
+      "description": "fd",
+      "viewangles": [
+        -4.257702827453613,
+        97.96434783935547
+      ],
+      "grenade": {
+        "run": 32
+      },
+      "position": [
+        1013.5485229492188,
+        -667.8995361328125,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF WD"
+      ],
+      "description": "70HP",
+      "viewangles": [
+        -2.577028274536133,
+        97.96434783935547
+      ],
+      "grenade": {
+        "run": 13
+      },
+      "position": [
+        1013.5485229492188,
+        -667.8995361328125,
+        -158.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWSC"
+      ],
+      "position": [
+        981.7322387695312,
+        -266.8387145996094,
+        -158.96875
+      ],
+      "viewangles": [
+        -6.950443267822266,
+        45.657257080078125
+      ],
+      "grenade": {
+        "run": 4
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "fd",
+      "viewangles": [
+        -11.989991188049316,
+        67.50125122070312
+      ],
+      "grenade": {
+        "run": 22
+      },
+      "position": [
+        -134.96875,
+        -1124.96875,
+        -222.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "fd",
+      "viewangles": [
+        -11.989991188049316,
+        67.50125122070312
+      ],
+      "grenade": {
+        "run": 22
+      },
+      "position": [
+        -134.96875,
+        -1124.96875,
+        -222.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF SF"
+      ],
+      "description": "l",
+      "viewangles": [
+        -3.7348766326904297,
+        -53.88475036621094
+      ],
+      "grenade": {
+        "run": 15
+      },
+      "position": [
+        1277.942138671875,
+        984.7964477539062,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LQ"
+      ],
+      "description": "r",
+      "viewangles": [
+        -1.2698873281478882,
+        -48.251136779785156
+      ],
+      "grenade": {
+        "run": 11
+      },
+      "position": [
+        1277.942138671875,
+        984.7964477539062,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWSC"
+      ],
+      "position": [
+        712.5875854492188,
+        -573.98486328125,
+        -159.96875
+      ],
+      "viewangles": [
+        -1.175130844116211,
+        48.08562088012695
+      ],
+      "grenade": {
+        "run": 16
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HL"
+      ],
+      "position": [
+        536.9293212890625,
+        -858.0287475585938,
+        -223.96875
+      ],
+      "viewangles": [
+        -6.977719783782959,
+        -120.34844207763672
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HL"
+      ],
+      "position": [
+        536.923583984375,
+        -858.0383911132812,
+        -223.96875
+      ],
+      "viewangles": [
+        -6.977719783782959,
+        -120.34844207763672
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZLHW"
+      ],
+      "position": [
+        1271.9500732421875,
+        -1161.75537109375,
+        -255.17031860351562
+      ],
+      "viewangles": [
+        -15.369999885559082,
+        125.36259460449219
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZLHW"
+      ],
+      "position": [
+        1271.953125,
+        -1161.761474609375,
+        -255.17068481445312
+      ],
+      "viewangles": [
+        -19.3700008392334,
+        125.36259460449219
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "fd"
+      ],
+      "description": "r",
+      "viewangles": [
+        -6.163038730621338,
+        -50.607627868652344
+      ],
+      "grenade": {
+        "run": 6
+      },
+      "position": [
+        790.2208251953125,
+        -446.10162353515625,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "fd"
+      ],
+      "description": "r",
+      "viewangles": [
+        -6.163038730621338,
+        -50.607627868652344
+      ],
+      "grenade": {
+        "run": 5
+      },
+      "position": [
+        790.220947265625,
+        -446.1015319824219,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of xhwmk"
+      ],
+      "position": [
+        723.9746704101562,
+        -1454.061279296875,
+        -279.96875
+      ],
+      "viewangles": [
+        -17,
+        76.53181457519531
+      ],
+      "grenade": {
+        "run": 4
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of xhwmk"
+      ],
+      "position": [
+        723.9713745117188,
+        -1454.04736328125,
+        -279.96875
+      ],
+      "viewangles": [
+        -20,
+        76.53181457519531
+      ],
+      "grenade": {
+        "run": 4
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of zlhw"
+      ],
+      "position": [
+        51.20981216430664,
+        -109.73165130615234,
+        -159.96875
+      ],
+      "viewangles": [
+        -7.291834831237793,
+        40.84700012207031
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of zlhw"
+      ],
+      "position": [
+        58.72037124633789,
+        -108.73297882080078,
+        -159.96875
+      ],
+      "viewangles": [
+        -6.851830005645752,
+        40.73702621459961
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -12.82205867767334,
+        69.63349151611328
+      ],
+      "grenade": {
+        "run": 2
+      },
+      "position": [
+        -82.0695571899414,
+        -1022.3259887695312,
+        -223.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -14.170000076293945,
+        68.25
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "position": [
+        -82.07437896728516,
+        -1022.3026123046875,
+        -223.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -21.665307998657227,
+        36.27193832397461
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        -118.30597686767578,
+        -811.3115234375,
+        -279.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF WD"
+      ],
+      "position": [
+        774.0180053710938,
+        -1502.792724609375,
+        -282.97509765625
+      ],
+      "viewangles": [
+        -21.5,
+        80
+      ],
+      "grenade": {
+        "run": 33
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF WD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -21.5,
+        80
+      ],
+      "grenade": {
+        "run": 40
+      },
+      "position": [
+        774.0065307617188,
+        -1502.766357421875,
+        -282.9685363769531
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWSC"
+      ],
+      "position": [
+        981.72119140625,
+        -266.8500061035156,
+        -159.96875
+      ],
+      "viewangles": [
+        -6.950443267822266,
+        45.657257080078125
+      ],
+      "grenade": {
+        "run": 8
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF AC"
+      ],
+      "position": [
+        311.2969665527344,
+        18.017518997192383,
+        -159.96875
+      ],
+      "viewangles": [
+        -7.239999771118164,
+        28.979999542236328
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF AC"
+      ],
+      "position": [
+        311.2969665527344,
+        18.017518997192383,
+        -159.96875
+      ],
+      "viewangles": [
+        -7.239999771118164,
+        28.979999542236328
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZB"
+      ],
+      "position": [
+        1203.989501953125,
+        -80.03890991210938,
+        -159.96875
+      ],
+      "viewangles": [
+        -0.8804228901863098,
+        -47.736473083496094
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZB"
+      ],
+      "position": [
+        1203.9903564453125,
+        -80.03982543945312,
+        -159.96875
+      ],
+      "viewangles": [
+        -0.8804228901863098,
+        -47.736473083496094
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF CLMK"
+      ],
+      "position": [
+        512.290771484375,
+        18.009111404418945,
+        -111.96875
+      ],
+      "viewangles": [
+        3.5,
+        68.75041961669922
+      ],
+      "grenade": {
+        "run": 2,
+        "recovery_yaw": 86,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF CLMK"
+      ],
+      "position": [
+        512.2955932617188,
+        18.021331787109375,
+        -111.96875
+      ],
+      "viewangles": [
+        3.5,
+        68.75041961669922
+      ],
+      "grenade": {
+        "run": 2,
+        "recovery_yaw": 86,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -14.807096481323242,
+        69.7306900024414
+      ],
+      "position": [
+        -19.460277557373047,
+        -849.6221313476562,
+        -215.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -11.703845024108887,
+        68.6081314086914
+      ],
+      "position": [
+        -19.460819244384766,
+        -849.5528564453125,
+        -215.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF CK"
+      ],
+      "position": [
+        -249.95950317382812,
+        -781.3697509765625,
+        -279.96875
+      ],
+      "viewangles": [
+        -1.1388405561447144,
+        -151.22862243652344
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LX"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -5.358944416046143,
+        179.61355590820312
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "position": [
+        565.4091186523438,
+        -444.45550537109375,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LX"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -5.3589324951171875,
+        179.64431762695312
+      ],
+      "grenade": {
+        "run": 2
+      },
+      "position": [
+        565.3442993164062,
+        -444.4552307128906,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "FD"
+      ],
+      "description": "L",
+      "viewangles": [
+        -4.259086608886719,
+        -51.49622344970703
+      ],
+      "position": [
+        730.7742309570312,
+        -418.0396423339844,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "FD"
+      ],
+      "description": "L",
+      "viewangles": [
+        -4.6726837158203125,
+        -51.500606536865234
+      ],
+      "position": [
+        730.7908325195312,
+        -418.0490417480469,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -14.65859603881836,
+        121.31761169433594
+      ],
+      "grenade": {
+        "run": 1,
+        "run_speed": true
+      },
+      "position": [
+        1271.952880859375,
+        -1161.76220703125,
+        -255.17019653320312
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -20.037616729736328,
+        125.26713562011719
+      ],
+      "position": [
+        1271.9500732421875,
+        -1161.751708984375,
+        -255.1698760986328
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "position": [
+        -591.0165405273438,
+        -599.427734375,
+        -292.656494140625
+      ],
+      "viewangles": [
+        -21.38397979736328,
+        7.576503276824951
+      ],
+      "grenade": {
+        "run": 30
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "position": [
+        -591.0165405273438,
+        -599.427734375,
+        -292.656494140625
+      ],
+      "viewangles": [
+        -21.38397979736328,
+        7.576503276824951
+      ],
+      "grenade": {
+        "run": 29
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWSC"
+      ],
+      "position": [
+        712.5875854492188,
+        -573.98486328125,
+        -159.96875
+      ],
+      "viewangles": [
+        -2.4401307106018066,
+        48.195621490478516
+      ],
+      "grenade": {
+        "run": 15,
+        "recovery_yaw": 180,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -6.709609508514404,
+        136.761474609375
+      ],
+      "position": [
+        1436.3914794921875,
+        -302.28790283203125,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -6.709609508514404,
+        136.761474609375
+      ],
+      "position": [
+        1436.3914794921875,
+        -302.28790283203125,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMJD"
+      ],
+      "position": [
+        1328.022216796875,
+        751.9676513671875,
+        -159.96875
+      ],
+      "viewangles": [
+        -11.415349960327148,
+        27.71346664428711
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMJD"
+      ],
+      "position": [
+        1328.0272216796875,
+        751.9708251953125,
+        -159.96875
+      ],
+      "viewangles": [
+        1.6395177841186523,
+        27.184049606323242
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF RJW"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -0.7589514255523682,
+        117.45697784423828
+      ],
+      "position": [
+        1739.167236328125,
+        702.0652465820312,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMK"
+      ],
+      "description": "TQYP",
+      "viewangles": [
+        1.3965314626693726,
+        87.9512939453125
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": 180,
+        "run_yaw": 90
+      },
+      "position": [
+        1597.4178466796875,
+        192.22802734375,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMK"
+      ],
+      "description": "TQYP",
+      "viewangles": [
+        1.3965314626693726,
+        87.9512939453125
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": 180,
+        "run_yaw": 90
+      },
+      "position": [
+        1597.4178466796875,
+        192.22802734375,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF SF"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -2.7932252883911133,
+        144.60617065429688
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": -36
+      },
+      "position": [
+        1818.4556884765625,
+        31.198822021484375,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF SF"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -2.7932252883911133,
+        144.60617065429688
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": -36
+      },
+      "position": [
+        1818.4556884765625,
+        31.198822021484375,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -3.1272075176239014,
+        -141.32351684570312
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": 180
+      },
+      "position": [
+        2039.1156005859375,
+        -199.35964965820312,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -3.1272075176239014,
+        -141.32351684570312
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": 180
+      },
+      "position": [
+        2039.1156005859375,
+        -199.35964965820312,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF RJW"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -1.7819862365722656,
+        38.628517150878906
+      ],
+      "position": [
+        1603.7254638671875,
+        -501.17645263671875,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF RJW"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -7.365569591522217,
+        23.976272583007812
+      ],
+      "position": [
+        1589.9869384765625,
+        -507.9911193847656,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -3.795093059539795,
+        -13.13527774810791
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": -90
+      },
+      "position": [
+        870.7706298828125,
+        981.1019287109375,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZLHW"
+      ],
+      "position": [
+        18.03125,
+        -260.083984375,
+        -159.96875
+      ],
+      "viewangles": [
+        -6.489830493927002,
+        -40.21609878540039
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": 90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZLHW"
+      ],
+      "description": "50HP",
+      "viewangles": [
+        -7.589832305908203,
+        -40.82109069824219
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": 90
+      },
+      "position": [
+        97.4901351928711,
+        -332.74237060546875,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        0.5793368816375732,
+        -129.56822204589844
+      ],
+      "position": [
+        1131.1260986328125,
+        103.63105773925781,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "description": "56HP",
+      "viewangles": [
+        0.591805636882782,
+        -129.42172241210938
+      ],
+      "position": [
+        1131.1153564453125,
+        103.62297058105469,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -3.294234037399292,
+        -121.86632537841797
+      ],
+      "position": [
+        1231.9375,
+        364.0026550292969,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "T",
+        "OF QMK"
+      ],
+      "description": "53hp",
+      "viewangles": [
+        -1.5029181241989136,
+        -122.61701965332031
+      ],
+      "grenade": {
+        "run": 3,
+        "recovery_yaw": 180
+      },
+      "position": [
+        1231.840087890625,
+        364.12786865234375,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        3.3848092555999756,
+        -56.39649963378906
+      ],
+      "grenade": {
+        "run": 6,
+        "run_speed": true
+      },
+      "position": [
+        1184.0213623046875,
+        559.9786376953125,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMK"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -4.151003360748291,
+        167.39991760253906
+      ],
+      "position": [
+        1739.1634521484375,
+        702.07568359375,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "fd"
+      ],
+      "description": "BMH",
+      "viewangles": [
+        0.21997134387493134,
+        -130.01876831054688
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "position": [
+        1712.735107421875,
+        692.2139892578125,
+        -159.96875
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF CLMK"
+      ],
+      "description": "TQYP",
+      "viewangles": [
+        -8.447997093200684,
+        144.7160186767578
+      ],
+      "grenade": {
+        "run": 26,
+        "recovery_yaw": 180,
+        "recovery_jump": true,
+        "run_yaw": -25
+      },
+      "position": [
+        1451.8896484375,
+        732.5828247070312,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF CLMK"
+      ],
+      "description": "ZYAQ",
+      "viewangles": [
+        -7.149999141693115,
+        168.29994201660156
+      ],
+      "grenade": {
+        "run": 14,
+        "recovery_yaw": 177,
+        "run_yaw": -66
+      },
+      "position": [
+        1423.8890380859375,
+        788.228759765625,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMK"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -2.297855854034424,
+        31.701364517211914
+      ],
+      "grenade": {
+        "run": 6
+      },
+      "position": [
+        594.03125,
+        799.5230102539062,
+        -158.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "FD"
+      ],
+      "description": "L",
+      "viewangles": [
+        -2.7401323318481445,
+        -50.03606033325195
+      ],
+      "grenade": {
+        "recovery_yaw": 90
+      },
+      "position": [
+        645.409912109375,
+        -310.6034240722656,
+        -158.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -8.607072830200195,
+        41.31282424926758
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        782.016357421875,
+        -912.2022094726562,
+        -158.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        2.1217920780181885,
+        113.56776428222656
+      ],
+      "position": [
+        985.6458129882812,
+        -860.3468017578125,
+        -158.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "description": "SJW",
+      "viewangles": [
+        -8.65250015258789,
+        136.6280059814453
+      ],
+      "grenade": {
+        "run": 6
+      },
+      "position": [
+        1053.803955078125,
+        -442.8623352050781,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "description": "SJW",
+      "viewangles": [
+        9.836584091186523,
+        136.4064483642578
+      ],
+      "position": [
+        1053.9686279296875,
+        -443.0107116699219,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "position": [
+        1317.81884765625,
+        306.8648681640625,
+        -159.96875
+      ],
+      "viewangles": [
+        -2.762775421142578,
+        -131.70480346679688
+      ],
+      "grenade": {
+        "run": 9
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "description": "53HP",
+      "viewangles": [
+        -2.2769417762756348,
+        -130.3949737548828
+      ],
+      "grenade": {
+        "run": 4
+      },
+      "position": [
+        1309.359619140625,
+        312.7030029296875,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZSW"
+      ],
+      "position": [
+        958.263916015625,
+        -500.302001953125,
+        -159.96875
+      ],
+      "viewangles": [
+        -6.102404594421387,
+        89.98368835449219
+      ],
+      "grenade": {
+        "delay": 8,
+        "run": 8
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "kitchen",
+        "OF XHWMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -6.618412971496582,
+        117.03526306152344
+      ],
+      "position": [
+        1480.555419921875,
+        -481.5042724609375,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        2.6717047691345215,
+        55.00077438354492
+      ],
+      "position": [
+        1329.6568603515625,
+        -519.0165405273438,
+        -115.96875
+      ],
+      "duck": true,
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -2.8842954635620117,
+        -169.43417358398438
+      ],
+      "grenade": {
+        "run": 2,
+        "recovery_yaw": 180,
+        "delay": 2
+      },
+      "position": [
+        1597.3489990234375,
+        192.23764038085938,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -3.703993797302246,
+        -144.68276977539062
+      ],
+      "position": [
+        1309.348876953125,
+        312.70343017578125,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -3.286771297454834,
+        -19.772123336791992
+      ],
+      "grenade": {
+        "run": 12
+      },
+      "position": [
+        1002.0337524414062,
+        1001.8805541992188,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF SF"
+      ],
+      "position": [
+        1053.18603515625,
+        880.0966796875,
+        -159.96875
+      ],
+      "viewangles": [
+        -8.610604286193848,
+        30.97190284729004
+      ],
+      "grenade": {
+        "run": 22
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZSW"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -3.764618158340454,
+        89.91790008544922
+      ],
+      "grenade": {
+        "run": 8,
+        "recovery_yaw": 180,
+        "delay": 8
+      },
+      "position": [
+        954.789794921875,
+        -638.0430297851562,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZSW"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -3.8253726959228516,
+        90.34123992919922
+      ],
+      "grenade": {
+        "run": 8,
+        "recovery_yaw": 180,
+        "delay": 8
+      },
+      "position": [
+        954.795166015625,
+        -638.0429077148438,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YHSF"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -13.024290084838867,
+        39.774288177490234
+      ],
+      "grenade": {
+        "run": 25,
+        "recovery_jump": true,
+        "delay": 10,
+        "recovery_yaw": 180
+      },
+      "position": [
+        912.2817993164062,
+        880.1365356445312,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YHSF"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -15.444306373596191,
+        39.829288482666016
+      ],
+      "grenade": {
+        "run": 20,
+        "recovery_jump": true,
+        "delay": 10,
+        "recovery_yaw": 180
+      },
+      "position": [
+        912.2817993164062,
+        880.1365356445312,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMK"
+      ],
+      "position": [
+        880.51123046875,
+        880.03125,
+        -159.96875
+      ],
+      "viewangles": [
+        -10.082640647888184,
+        36.98416519165039
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_jump": true,
+        "delay": 10,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "position": [
+        1351.415283203125,
+        200.07827758789062,
+        -159.96875
+      ],
+      "viewangles": [
+        -4.660407543182373,
+        -153.7202911376953
+      ],
+      "grenade": {
+        "run": 2,
+        "recovery_yaw": 180,
+        "delay": 2
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -5.024656295776367,
+        -167.39962768554688
+      ],
+      "grenade": {
+        "run": 2,
+        "recovery_yaw": 180,
+        "delay": 2
+      },
+      "position": [
+        1351.2513427734375,
+        200.062744140625,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LQ"
+      ],
+      "description": "ZYAQ",
+      "viewangles": [
+        -2.1058382987976074,
+        48.33940505981445
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "delay": 1,
+        "run_yaw": 90,
+        "run": 17,
+        "recovery_yaw": 180
+      },
+      "position": [
+        961.72802734375,
+        -447.0731506347656,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of lq"
+      ],
+      "description": "ZYAQ",
+      "viewangles": [
+        -2.0200374126434326,
+        48.35041427612305
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "delay": 1,
+        "run_yaw": 90,
+        "run": 17,
+        "recovery_yaw": 180
+      },
+      "position": [
+        961.6837158203125,
+        -447.103759765625,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LTK"
+      ],
+      "position": [
+        1085.1478271484375,
+        -124.0426254272461,
+        -159.96875
+      ],
+      "viewangles": [
+        1.1087801456451416,
+        -115.05120849609375
+      ],
+      "grenade": {
+        "run": 3,
+        "recovery_yaw": 90,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LTK"
+      ],
+      "position": [
+        1085.1429443359375,
+        -124.05278015136719,
+        -159.96875
+      ],
+      "viewangles": [
+        -3.488116502761841,
+        -115.12374877929688
+      ],
+      "grenade": {
+        "run": 3,
+        "recovery_yaw": 90,
+        "recovery_jump": true
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "fd"
+      ],
+      "description": "tqyp",
+      "viewangles": [
+        -3.220803737640381,
+        -83.02867889404297
+      ],
+      "grenade": {
+        "run": 21,
+        "recovery_yaw": 180,
+        "recovery_jump": true,
+        "run_yaw": -70
+      },
+      "position": [
+        1131.1427001953125,
+        103.67607879638672,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of yh"
+      ],
+      "description": "zyaq",
+      "viewangles": [
+        -2.764626979827881,
+        -90.56636047363281
+      ],
+      "grenade": {
+        "run": 12,
+        "recovery_yaw": 180,
+        "run_yaw": -88
+      },
+      "position": [
+        1131.1026611328125,
+        103.7015151977539,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of rjf"
+      ],
+      "description": "r",
+      "viewangles": [
+        1.782026767730713,
+        -30.48236083984375
+      ],
+      "grenade": {
+        "run": 12,
+        "recovery_yaw": -90
+      },
+      "position": [
+        1597.41259765625,
+        192.22695922851562,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF RJF"
+      ],
+      "description": "R",
+      "viewangles": [
+        0.6336311101913452,
+        -25.453166961669922
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "position": [
+        1597.455322265625,
+        192.21133422851562,
+        -159.96873474121094
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "description": "JLZD",
+      "viewangles": [
+        -3.049149751663208,
+        -169.4315643310547
+      ],
+      "grenade": {
+        "run": 1,
+        "recovery_yaw": 180
+      },
+      "position": [
+        1614.290771484375,
+        184.73410034179688,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LTK"
+      ],
+      "description": "ZYAQ",
+      "viewangles": [
+        10.671113967895508,
+        90.23402404785156
+      ],
+      "grenade": {
+        "run": 9,
+        "jump": true,
+        "run_yaw": 68
+      },
+      "position": [
+        502.1947937011719,
+        -1825.051025390625,
+        -335.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of ltk"
+      ],
+      "description": "zyaq",
+      "viewangles": [
+        10.433511734008789,
+        83.77960205078125
+      ],
+      "grenade": {
+        "run": 10,
+        "jump": true,
+        "run_yaw": 95
+      },
+      "position": [
+        502.2018737792969,
+        -1825.0467529296875,
+        -335.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of ltk"
+      ],
+      "description": "zyaq",
+      "viewangles": [
+        22.3927059173584,
+        -80.64362335205078
+      ],
+      "grenade": {
+        "run": 15,
+        "jump": true,
+        "run_yaw": -91
+      },
+      "position": [
+        536.9844360351562,
+        -858.0230712890625,
+        -223.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of rjf"
+      ],
+      "description": "l",
+      "viewangles": [
+        1.9008148908615112,
+        33.678489685058594
+      ],
+      "grenade": {
+        "run": 11,
+        "recovery_yaw": 90
+      },
+      "position": [
+        1590.006103515625,
+        -507.9563293457031,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of rjf"
+      ],
+      "description": "l",
+      "viewangles": [
+        1.544414758682251,
+        33.71809005737305
+      ],
+      "grenade": {
+        "run": 11,
+        "recovery_yaw": 90
+      },
+      "position": [
+        1590.0064697265625,
+        -507.9615173339844,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of zlhw"
+      ],
+      "position": [
+        -591.0259399414062,
+        -599.4407348632812,
+        -292.6591796875
+      ],
+      "viewangles": [
+        -18.136775970458984,
+        9.20844841003418
+      ],
+      "grenade": {
+        "run": 1
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LQ"
+      ],
+      "description": "ZYAQ",
+      "viewangles": [
+        -2.089998245239258,
+        67.78982543945312
+      ],
+      "grenade": {
+        "run": 1,
+        "recovery_yaw": 90
+      },
+      "position": [
+        818.9362182617188,
+        -573.96337890625,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LQ"
+      ],
+      "description": "ZYAQ",
+      "viewangles": [
+        -2.089998245239258,
+        67.78982543945312
+      ],
+      "grenade": {
+        "run": 1,
+        "recovery_yaw": 90
+      },
+      "position": [
+        818.9442749023438,
+        -573.9503173828125,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF RJW"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -1.3749253749847412,
+        119.443359375
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "position": [
+        1610.454833984375,
+        117.70089721679688,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF RJW"
+      ],
+      "position": [
+        1610.454833984375,
+        117.70089721679688,
+        -159.96875
+      ],
+      "viewangles": [
+        -1.3749253749847412,
+        119.443359375
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YHSF"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -15.248994827270508,
+        51.50167465209961
+      ],
+      "grenade": {
+        "run": 20,
+        "recovery_yaw": 180,
+        "recovery_jump": true
+      },
+      "position": [
+        1087.8331298828125,
+        880.2479858398438,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -19.30512237548828,
+        -11.159709930419922
+      ],
+      "grenade": {
+        "run": 20
+      },
+      "position": [
+        -1379.9532470703125,
+        316.6966857910156,
+        -292.9516906738281
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "description": "TQYP",
+      "viewangles": [
+        -6.8533759117126465,
+        -22.433088302612305
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": 90
+      },
+      "position": [
+        21.164770126342773,
+        -332.85174560546875,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "position": [
+        -772.1502075195312,
+        -613.997314453125,
+        -318.4735412597656
+      ],
+      "viewangles": [
+        -20.273334503173828,
+        7.186391830444336
+      ],
+      "grenade": {
+        "run": 13
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZLHW"
+      ],
+      "position": [
+        -672.6282348632812,
+        -649.9794311523438,
+        -313.844970703125
+      ],
+      "viewangles": [
+        -21.098371505737305,
+        10.681402206420898
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF DJAC"
+      ],
+      "position": [
+        749.9729614257812,
+        281.1883239746094,
+        -159.96875
+      ],
+      "viewangles": [
+        -7.238295555114746,
+        -140.7530975341797
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF AC"
+      ],
+      "position": [
+        56.104366302490234,
+        -60.8408088684082,
+        -159.96875
+      ],
+      "viewangles": [
+        -4.237757682800293,
+        25.590839385986328
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "position": [
+        610.0338745117188,
+        -184.2765350341797,
+        -159.96875
+      ],
+      "viewangles": [
+        -5.148343086242676,
+        -63.08930206298828
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF FZW"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -6.936221122741699,
+        -72.66791534423828
+      ],
+      "position": [
+        1299.9630126953125,
+        1039.98486328125,
+        -159.96875
+      ],
+      "duck": true,
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMK"
+      ],
+      "position": [
+        644.6845703125,
+        1032.923095703125,
+        -159.96875
+      ],
+      "viewangles": [
+        -6.710323333740234,
+        -13.170183181762695
+      ],
+      "grenade": {
+        "run": 30,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZSW"
+      ],
+      "position": [
+        943.0150756835938,
+        -506.8353576660156,
+        -159.96875
+      ],
+      "viewangles": [
+        -4.806997299194336,
+        87.42335510253906
+      ],
+      "grenade": {
+        "run": 18,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF WD"
+      ],
+      "description": "ZYAQ",
+      "viewangles": [
+        3.222956895828247,
+        83.81859588623047
+      ],
+      "grenade": {
+        "run": 40,
+        "recovery_yaw": 0,
+        "jump": true
+      },
+      "position": [
+        838.2693481445312,
+        -1638.912841796875,
+        -308.831298828125
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJQD"
+      ],
+      "position": [
+        1037.9830322265625,
+        -338.0245666503906,
+        -159.96875
+      ],
+      "viewangles": [
+        -7.018421173095703,
+        -155.17373657226562
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -20.258434295654297,
+        -88.14665985107422
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        -831.2218627929688,
+        1263.965087890625,
+        -282.0832824707031
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF SF"
+      ],
+      "position": [
+        -1405.5028076171875,
+        800.1534423828125,
+        -294.8965759277344
+      ],
+      "viewangles": [
+        5.096537113189697,
+        -25.446701049804688
+      ],
+      "grenade": {
+        "run": 10,
+        "jump": true
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LTK"
+      ],
+      "position": [
+        643.7911987304688,
+        -375.22125244140625,
+        -159.96875
+      ],
+      "viewangles": [
+        -5.159850120544434,
+        -36.74736785888672
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJQD"
+      ],
+      "position": [
+        -1451.50634765625,
+        -344.0374755859375,
+        -291.87255859375
+      ],
+      "viewangles": [
+        -16.196596145629883,
+        -4.066586017608643
+      ],
+      "grenade": {
+        "run": 30
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF FZW"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        0.7150225639343262,
+        -70.73014831542969
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": -90,
+        "run_yaw": -4
+      },
+      "position": [
+        1321.7659912109375,
+        959.133544921875,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF RJW"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        5.5550312995910645,
+        117.04085540771484
+      ],
+      "position": [
+        1683.5816650390625,
+        804.7083129882812,
+        -119.07495880126953
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "position": [
+        1266.3250732421875,
+        516.478271484375,
+        -159.96875
+      ],
+      "viewangles": [
+        -2.364976167678833,
+        -112.55559539794922
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMK"
+      ],
+      "position": [
+        1276.533935546875,
+        559.9732666015625,
+        -159.96875
+      ],
+      "viewangles": [
+        -23.529909133911133,
+        -75.78507995605469
+      ],
+      "grenade": {
+        "run": 20,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "office",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -7.08487606048584,
+        33.060543060302734
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        701.8137817382812,
+        -923.0213623046875,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF FZW"
+      ],
+      "position": [
+        1275.11328125,
+        976.9482421875,
+        -159.96875
+      ],
+      "viewangles": [
+        -0.8217772841453552,
+        -57.14299011230469
+      ],
+      "grenade": {
+        "run": 2,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YHSF"
+      ],
+      "position": [
+        1151.635986328125,
+        880.4668579101562,
+        -159.96875
+      ],
+      "viewangles": [
+        -13.779809951782227,
+        59.77927017211914
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "position": [
+        1184.033935546875,
+        559.9808959960938,
+        -159.96875
+      ],
+      "viewangles": [
+        -14.24414348602295,
+        -61.38471984863281
+      ],
+      "grenade": {
+        "run": 23,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LTK"
+      ],
+      "position": [
+        525.6096801757812,
+        -1465.9720458984375,
+        -279.96875
+      ],
+      "viewangles": [
+        -15.389989852905273,
+        114.68497467041016
+      ],
+      "grenade": {
+        "run": 1,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        1.3299673795700073,
+        26.465578079223633
+      ],
+      "grenade": {
+        "run": 20,
+        "recovery_yaw": 0,
+        "jump": true
+      },
+      "position": [
+        -990.8212280273438,
+        -903.957763671875,
+        -312.4539489746094
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        2.5822432041168213,
+        3.591299295425415
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90,
+        "jump": true
+      },
+      "position": [
+        -912.1868286132812,
+        -615.4456176757812,
+        -308.3845520019531
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF HMJD"
+      ],
+      "position": [
+        1533.65673828125,
+        709.73681640625,
+        -159.96875
+      ],
+      "viewangles": [
+        -1.674968957901001,
+        138.67027282714844
+      ],
+      "grenade": {
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -1.3357840776443481,
+        38.162147521972656
+      ],
+      "grenade": {
+        "run": 5,
+        "recovery_yaw": 180
+      },
+      "position": [
+        -560.77587890625,
+        -230.6001434326172,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJQD"
+      ],
+      "position": [
+        -905.7686767578125,
+        -416.1133117675781,
+        -301.9866027832031
+      ],
+      "viewangles": [
+        -22.577985763549805,
+        -0.10178036242723465
+      ],
+      "duck": true,
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF DJAC"
+      ],
+      "position": [
+        -316.777099609375,
+        231.14707946777344,
+        -159.96875
+      ],
+      "viewangles": [
+        -5.893730163574219,
+        -24.006732940673828
+      ],
+      "grenade": {
+        "fov": 5.119999885559082,
+        "recovery_yaw": 70,
+        "run": 20
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJQD"
+      ],
+      "position": [
+        -905.73974609375,
+        -416.1221618652344,
+        -301.99517822265625
+      ],
+      "viewangles": [
+        -22.577985763549805,
+        -0.10178036242723465
+      ],
+      "duck": true,
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "position": [
+        -560.77587890625,
+        -230.6001434326172,
+        -159.96875
+      ],
+      "viewangles": [
+        -1.3357840776443481,
+        38.162147521972656
+      ],
+      "grenade": {
+        "run": 5,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF CLMK"
+      ],
+      "description": "TQYP",
+      "viewangles": [
+        -1.674968957901001,
+        138.67027282714844
+      ],
+      "grenade": {
+        "recovery_yaw": -90
+      },
+      "position": [
+        1533.65625,
+        709.7362670898438,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        4.122232913970947,
+        -0.47870200872421265
+      ],
+      "grenade": {
+        "run": 15,
+        "jump": true
+      },
+      "position": [
+        -698.8746948242188,
+        -559.4491577148438,
+        -297.2156982421875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        3.089967966079712,
+        26.630578994750977
+      ],
+      "grenade": {
+        "run": 20,
+        "recovery_yaw": 0,
+        "jump": true
+      },
+      "position": [
+        -990.818115234375,
+        -903.9562377929688,
+        -312.4547119140625
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LTK"
+      ],
+      "position": [
+        525.6096801757812,
+        -1465.9720458984375,
+        -279.96875
+      ],
+      "viewangles": [
+        -15.389989852905273,
+        114.68497467041016
+      ],
+      "grenade": {
+        "run": 1,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YHSF"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -13.538243293762207,
+        59.68596649169922
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": 180
+      },
+      "position": [
+        1151.60498046875,
+        880.4705200195312,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF QMK"
+      ],
+      "description": "ZYAQ",
+      "viewangles": [
+        -11.325309753417969,
+        -61.331787109375
+      ],
+      "grenade": {
+        "run": 23,
+        "recovery_yaw": 180
+      },
+      "position": [
+        1184.0235595703125,
+        559.9824829101562,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJHD"
+      ],
+      "description": "FD",
+      "viewangles": [
+        -19.30512237548828,
+        -11.159709930419922
+      ],
+      "grenade": {
+        "run": 20
+      },
+      "position": [
+        -1379.9532470703125,
+        316.6966857910156,
+        -292.9516906738281
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "position": [
+        701.8137817382812,
+        -923.0213623046875,
+        -159.96875
+      ],
+      "viewangles": [
+        -7.08487606048584,
+        33.060543060302734
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LTK"
+      ],
+      "description": "L",
+      "viewangles": [
+        -2.364976167678833,
+        -112.55559539794922
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "position": [
+        1266.3214111328125,
+        516.4660034179688,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJQD"
+      ],
+      "position": [
+        -1451.5177001953125,
+        -344.03668212890625,
+        -291.87255859375
+      ],
+      "viewangles": [
+        -16.196596145629883,
+        -4.066586017608643
+      ],
+      "grenade": {
+        "run": 25
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJQD"
+      ],
+      "position": [
+        -488.3682861328125,
+        -669.0686645507812,
+        -288.1494445800781
+      ],
+      "viewangles": [
+        -29.897600173950195,
+        29.223766326904297
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YLJQD"
+      ],
+      "position": [
+        -463.1391906738281,
+        -675.4961547851562,
+        -275.5408935546875
+      ],
+      "viewangles": [
+        -24.617582321166992,
+        65.7985610961914
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LTK"
+      ],
+      "description": "R",
+      "viewangles": [
+        0.4502125382423401,
+        -102.58221435546875
+      ],
+      "grenade": {
+        "run": 3,
+        "recovery_yaw": 90
+      },
+      "position": [
+        1074.8477783203125,
+        119.68805694580078,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF LTK"
+      ],
+      "description": "R",
+      "viewangles": [
+        -6.754779815673828,
+        -36.69197463989258
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        636.3936157226562,
+        -372.36407470703125,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -22.018606185913086,
+        35.90803527832031
+      ],
+      "grenade": {
+        "run": 15
+      },
+      "position": [
+        -145.61915588378906,
+        -829.9676513671875,
+        -279.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZLHW"
+      ],
+      "position": [
+        1044.1475830078125,
+        -126.91934967041016,
+        -159.96875
+      ],
+      "viewangles": [
+        -3.9386396408081055,
+        -117.05341339111328
+      ],
+      "grenade": {
+        "run": 5,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -4.125200271606445,
+        -19.796001434326172
+      ],
+      "grenade": {
+        "run": 30,
+        "recovery_yaw": -90
+      },
+      "position": [
+        880.0181274414062,
+        1039.9705810546875,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -3.9051737785339355,
+        -21.640644073486328
+      ],
+      "grenade": {
+        "run": 30,
+        "recovery_yaw": -90
+      },
+      "position": [
+        943.4558715820312,
+        1039.96630859375,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZSW"
+      ],
+      "position": [
+        1356.907958984375,
+        1031.336181640625,
+        -159.96875
+      ],
+      "viewangles": [
+        0.9899954199790955,
+        -86.29479217529297
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YHSF"
+      ],
+      "description": "DC",
+      "viewangles": [
+        -13.035109519958496,
+        42.43440246582031
+      ],
+      "grenade": {
+        "run": 15,
+        "recovery_yaw": 180,
+        "recovery_jump": true
+      },
+      "position": [
+        957.2462158203125,
+        880.0194702148438,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of qmk"
+      ],
+      "position": [
+        615.4306640625,
+        -206.198486328125,
+        -159.96875
+      ],
+      "viewangles": [
+        -4.512782573699951,
+        -59.7894401550293
+      ],
+      "grenade": {
+        "run": 10
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of ac"
+      ],
+      "position": [
+        56.106143951416016,
+        -60.83946990966797,
+        -159.96875
+      ],
+      "viewangles": [
+        -4.237757682800293,
+        25.590839385986328
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of qmk"
+      ],
+      "description": "tqyp",
+      "viewangles": [
+        -6.8533759117126465,
+        -22.433088302612305
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": 90
+      },
+      "position": [
+        21.168354034423828,
+        -332.8532409667969,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of yljqd"
+      ],
+      "position": [
+        1037.96875,
+        -338.03118896484375,
+        -159.96875
+      ],
+      "viewangles": [
+        -7.018421173095703,
+        -155.17373657226562
+      ],
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YHSF"
+      ],
+      "position": [
+        1092.022705078125,
+        880.08984375,
+        -159.96875
+      ],
+      "viewangles": [
+        -13.929718971252441,
+        52.500404357910156
+      ],
+      "grenade": {
+        "run": 12,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "position": [
+        829.8250122070312,
+        -939.3234252929688,
+        -159.96875
+      ],
+      "viewangles": [
+        4.190093040466309,
+        74.89025115966797
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZSW"
+      ],
+      "description": "BMH",
+      "viewangles": [
+        -10.87989616394043,
+        -112.0547866821289
+      ],
+      "position": [
+        1184.0772705078125,
+        559.968017578125,
+        -159.96875
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZSW"
+      ],
+      "position": [
+        1037.9093017578125,
+        -559.3583984375,
+        -159.96875
+      ],
+      "viewangles": [
+        -4.066162109375,
+        99.9637222290039
+      ],
+      "grenade": {
+        "run": 50,
+        "recovery_yaw": -90
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "BMH",
+      "viewangles": [
+        -4.2044782638549805,
+        -45.60045623779297
+      ],
+      "position": [
+        1184.0362548828125,
+        559.9663696289062,
+        -159.96875
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF XHWMK"
+      ],
+      "description": "BMH",
+      "viewangles": [
+        1.2404643297195435,
+        -80.30579376220703
+      ],
+      "position": [
+        1329.99560546875,
+        -519.0142822265625,
+        -115.96875
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF YH"
+      ],
+      "description": "BMH",
+      "viewangles": [
+        -1.2795920372009277,
+        127.30304718017578
+      ],
+      "grenade": {
+        "run": 5,
+        "recovery_yaw": 180
+      },
+      "position": [
+        1618.15087890625,
+        120.40188598632812,
+        -159.96875
+      ],
+      "weapon": "weapon_smokegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF CK"
+      ],
+      "position": [
+        -249.95950317382812,
+        -781.3697509765625,
+        -279.96875
+      ],
+      "viewangles": [
+        -1.1388405561447144,
+        -151.22862243652344
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF RJW"
+      ],
+      "description": "ZYRJ",
+      "viewangles": [
+        -0.7589514255523682,
+        117.45697784423828
+      ],
+      "position": [
+        1739.167236328125,
+        702.0652465820312,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF FQY"
+      ],
+      "position": [
+        649.1906127929688,
+        -1471.96875,
+        -279.96875
+      ],
+      "viewangles": [
+        -11.187095642089844,
+        52.767967224121094
+      ],
+      "grenade": {
+        "run": 5,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF FQY"
+      ],
+      "position": [
+        649.1906127929688,
+        -1471.96875,
+        -279.96875
+      ],
+      "viewangles": [
+        -11.187095642089844,
+        52.767967224121094
+      ],
+      "grenade": {
+        "run": 5,
+        "recovery_yaw": 180
+      },
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "OF ZLHW"
+      ],
+      "description": "50HP",
+      "viewangles": [
+        -7.589832305908203,
+        -40.82109069824219
+      ],
+      "grenade": {
+        "run": 9,
+        "recovery_yaw": 90
+      },
+      "position": [
+        97.4901351928711,
+        -332.74237060546875,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of yljhd"
+      ],
+      "description": "fd",
+      "viewangles": [
+        -6.8197855949401855,
+        140.61376953125
+      ],
+      "grenade": {
+        "run": 5,
+        "recovery_yaw": 90,
+        "recovery_jump": true
+      },
+      "position": [
+        695.9742431640625,
+        -64.82655334472656,
+        -159.96875
+      ],
+      "weapon": "weapon_hegrenade"
+    },
+    {
+      "name": [
+        "Unnamed",
+        "of yljhd"
+      ],
+      "description": "fd",
+      "viewangles": [
+        -6.8197855949401855,
+        140.61376953125
+      ],
+      "grenade": {
+        "run": 5,
+        "recovery_yaw": 90,
+        "recovery_jump": true
+      },
+      "position": [
+        695.9742431640625,
+        -64.82655334472656,
+        -159.96875
+      ],
+      "weapon": "weapon_molotov"
+    }
+  ]
+}

@@ -1,0 +1,976 @@
+{
+ "de_cbble": [
+  {
+   "weapon": "weapon_molotov",
+   "viewangles": [
+    -20.362659454345703,
+    83.15264129638672
+   ],
+   "position": [
+    143.96029663085938,
+    -1240.5631103515625,
+    -115.00720977783203
+   ],
+   "grenade": {
+    "recovery_yaw": 0
+   },
+   "name": [
+    "Back fountain",
+    "Long"
+   ]
+  },
+  {
+   "name": [
+    "Bombsite B",
+    "Long"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "run": 5,
+    "jump": true
+   },
+   "viewangles": [
+    -56.607059478759766,
+    94.21151733398438
+   ],
+   "position": [
+    -180.6685333251953,
+    -660.7157592773438,
+    -61.96875
+   ]
+  },
+  {
+   "original_distance": 1998.8377685546875,
+   "name": [
+    " Platform",
+    "Rock"
+   ],
+   "weapon": "weapon_molotov",
+   "visible_alpha": 0,
+   "position": [
+    702.5341796875,
+    -22.285175323486328,
+    0.03125
+   ],
+   "text_offset": 0,
+   "bestname": "Stairs / Boost",
+   "viewangles": [
+    -10.670262336730957,
+    -135.24285888671875
+   ],
+   "grenade": {
+    "run": 9
+   },
+   "distance": 1998.9603271484375,
+   "in_range": false,
+   "distance_width_mp": 0,
+   "in_range_text": false,
+   "show_icon": true,
+   "distance_alpha": 0,
+   "icon_offset": 5
+  },
+  {
+   "in_range_draw_mp": 0,
+   "show_icon": true,
+   "bestname": "Rock",
+   "distance_width_mp": 0,
+   "in_range_text": true,
+   "text_offset": 0,
+   "distance_alpha": 0,
+   "icon_offset": 0,
+   "viewangles": [
+    -19.06694984436035,
+    -128.47914123535156
+   ],
+   "weapon": "weapon_hegrenade",
+   "visible_alpha": 0,
+   "distance": 360.89788818359375,
+   "original_distance": 360.89788818359375,
+   "in_range": true,
+   "is_visible": false,
+   "position": [
+    -7.023055553436279,
+    -452.5233154296875,
+    -31.96875
+   ],
+   "grenade": {
+    "strength": 0.5
+   },
+   "name": [
+    "B",
+    "Rock"
+   ]
+  },
+  {
+   "position": [
+    -78.92288208007812,
+    -360.09503173828125,
+    -31.592777252197266
+   ],
+   "grenade": {
+    "run": 11
+   },
+   "viewangles": [
+    -19.49295997619629,
+    -87.6464614868164
+   ],
+   "weapon": "weapon_molotov",
+   "name": [
+    "B Site",
+    "Fountain"
+   ]
+  },
+  {
+   "distance": 1336.04541015625,
+   "original_distance": 1336.04541015625,
+   "is_visible": false,
+   "show_icon": true,
+   "bestname": "Fountain",
+   "icon_offset": 0,
+   "viewangles": [
+    -18.929004669189453,
+    -92.97396850585938
+   ],
+   "text_offset": 0,
+   "name": [
+    "Back of Tree",
+    "Fountain"
+   ],
+   "position": [
+    65.54939270019531,
+    -333.2580261230469,
+    -47.53868865966797
+   ],
+   "visible_alpha": 0,
+   "distance_width_mp": 0,
+   "in_range_text": false,
+   "weapon": "weapon_molotov",
+   "distance_alpha": 0.37060999870300293,
+   "in_range": true,
+   "grenade": {
+    "run": 3,
+    "recovery_yaw": 90
+   }
+  },
+  {
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "jump": true,
+    "run": 12
+   },
+   "position": [
+    -300.03118896484375,
+    -16.155414581298828,
+    -31.96875
+   ],
+   "viewangles": [
+    -8.71558666229248,
+    -34.558048248291016
+   ],
+   "description": "outside",
+   "in_range_draw_mp": 0,
+   "name": [
+    " Main",
+    "Drop"
+   ]
+  },
+  {
+   "grenade": {
+    "recovery_yaw": 0,
+    "run": 1,
+    "run_yaw": 177,
+    "delay": 26,
+    "jump": true
+   },
+   "name": [
+    "Bombsite",
+    "Drop"
+   ],
+   "viewangles": [
+    -25.651569366455078,
+    -175.24261474609375
+   ],
+   "position": [
+    184.71896362304688,
+    -454.630859375,
+    -63.96875
+   ],
+   "weapon": "weapon_hegrenade"
+  },
+  {
+   "viewangles": [
+    8.935367584228516,
+    -151.29025268554688
+   ],
+   "name": [
+    "CT Start",
+    "Wall"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "recovery_jump": true,
+    "delay": 1,
+    "recovery_yaw": 0,
+    "run": 7,
+    "jump": true
+   },
+   "position": [
+    -1246.6688232421875,
+    1011.0516967773438,
+    11832.03125
+   ]
+  },
+  {
+   "name": [
+    "Long",
+    "Wall"
+   ],
+   "viewangles": [
+    5.64764404296875,
+    -19.37464141845703
+   ],
+   "in_range": false,
+   "position": [
+    205.2624053955078,
+    -136.6768035888672,
+    -18.864498138427734
+   ],
+   "original_distance": 1509.346435546875,
+   "weapon": "weapon_molotov",
+   "icon_offset": 7,
+   "distance": 1516.9716796875,
+   "is_visible": false,
+   "description": "safe",
+   "distance_alpha": 0,
+   "visible_alpha": 0,
+   "distance_width_mp": 0,
+   "in_range_text": false,
+   "text_offset": 7,
+   "bestname": "Fountain [Back]",
+   "grenade": {
+    "run": 10
+   }
+  },
+  {
+   "original_distance": 1294.0703125,
+   "name": [
+    " Main",
+    "Boost"
+   ],
+   "weapon": "weapon_molotov",
+   "visible_alpha": 0,
+   "viewangles": [
+    -11.83778190612793,
+    -45.767723083496094
+   ],
+   "text_offset": 1,
+   "position": [
+    -158.48147583007812,
+    -22.524837493896484,
+    -31.96875
+   ],
+   "is_visible": false,
+   "grenade": {
+    "jump": true,
+    "run": 7
+   },
+   "distance": 1294.0732421875,
+   "in_range": true,
+   "distance_width_mp": 0,
+   "in_range_text": false,
+   "bestname": "Short / Boost",
+   "distance_alpha": 0,
+   "icon_offset": 3
+  },
+  {
+   "show_icon": true,
+   "bestname": "Boost",
+   "distance_width_mp": 0,
+   "viewangles": [
+    -49.4254035949707,
+    -133.3070068359375
+   ],
+   "text_offset": 0,
+   "position": [
+    90.1661376953125,
+    -107.58615112304688,
+    -28.4556884765625
+   ],
+   "distance": 509.4266662597656,
+   "is_visible": true,
+   "in_range_draw_mp": 0,
+   "visible_alpha": 0,
+   "icon_offset": 0,
+   "distance_alpha": 0,
+   "original_distance": 509.4266662597656,
+   "weapon": "weapon_hegrenade",
+   "in_range_text": true,
+   "name": [
+    "Boost",
+    "Boost"
+   ],
+   "grenade": {
+    "run": 16,
+    "jump": true
+   },
+   "in_range": true
+  },
+  {
+   "description": "dangerous",
+   "viewangles": [
+    -22.31915855407715,
+    2.4236600399017334
+   ],
+   "name": [
+    "Balcony",
+    "Barrels"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "run": 2
+   },
+   "position": [
+    -2652.41064453125,
+    406.6177673339844,
+    11778.03125
+   ]
+  },
+  {
+   "description": "Safe for 3d",
+   "viewangles": [
+    -35.608306884765625,
+    25.733449935913086
+   ],
+   "name": [
+    "Barrels",
+    "Barrels"
+   ],
+   "weapon": "weapon_hegrenade",
+   "grenade": {
+    "jump": true,
+    "recovery_jump": true,
+    "delay": 21,
+    "recovery_yaw": 0
+   },
+   "position": [
+    -2197.029541015625,
+    260.6066589355469,
+    11776.03125
+   ]
+  },
+  {
+   "description": "dangerous",
+   "viewangles": [
+    -12.132403373718262,
+    -160.05996704101562
+   ],
+   "name": [
+    "Conus",
+    "2D"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "run": 4
+   },
+   "position": [
+    -1394.074951171875,
+    771.8006591796875,
+    11776.03125
+   ]
+  },
+  {
+   "viewangles": [
+    -17.105331420898438,
+    127.3447036743164
+   ],
+   "name": [
+    "Corridor",
+    "2D"
+   ],
+   "weapon": "weapon_hegrenade",
+   "grenade": {
+    "run": 1
+   },
+   "position": [
+    -1548.96240234375,
+    -336.4106750488281,
+    11776.03125
+   ]
+  },
+  {
+   "bestname": "cbble droproom",
+   "distance": 1916.8529052734375,
+   "weapon": "weapon_smokegrenade",
+   "in_range": false,
+   "name": [
+    "Chicken",
+    "cbble long"
+   ],
+   "icon_offset": 5,
+   "text_offset": 2,
+   "original_distance": 1916.8492431640625,
+   "position": [
+    669.4757080078125,
+    -1390.96875,
+    -79.96875
+   ],
+   "visible_alpha": 0,
+   "distance_width_mp": 0,
+   "in_range_text": false,
+   "distance_alpha": 0,
+   "description": "Deep",
+   "grenade": {
+    "recovery_yaw": 0,
+    "jump": true,
+    "run": 7
+   },
+   "viewangles": [
+    -5.139328956604004,
+    129.91416931152344
+   ]
+  },
+  {
+   "bestname": "cbble long",
+   "icon_offset": 2,
+   "text_offset": 0,
+   "visible_alpha": 0,
+   "name": [
+    "Corner",
+    "cbble long"
+   ],
+   "in_range_text": false,
+   "distance_alpha": 0,
+   "distance": 839.265869140625,
+   "in_range": true,
+   "position": [
+    -229.8239288330078,
+    -687.54345703125,
+    -61.96875
+   ],
+   "weapon": "weapon_molotov",
+   "show_icon": true,
+   "original_distance": 839.2757568359375,
+   "is_visible": true,
+   "description": "deep",
+   "distance_width_mp": 0,
+   "viewangles": [
+    -28.048583984375,
+    54.69703674316406
+   ]
+  },
+  {
+   "viewangles": [
+    -16.42735481262207,
+    -71.90080261230469
+   ],
+   "description": "crouch oneway",
+   "weapon": "weapon_molotov",
+   "name": [
+    "DROP_CROUCH",
+    "Droproom"
+   ],
+   "grenade": {
+    "fov": 5.119999885559082,
+    "run": 1
+   },
+   "position": [
+    -966.3565673828125,
+    471.22613525390625,
+    1.03125
+   ]
+  },
+  {
+   "viewangles": [
+    -48.764217376708984,
+    120.03396606445312
+   ],
+   "weapon": "weapon_molotov",
+   "name": [
+    "Drop",
+    "Droproom"
+   ],
+   "grenade": {
+    "fov": 5.119999885559082,
+    "recovery_yaw": -90
+   },
+   "position": [
+    -463.41900634765625,
+    -969.302001953125,
+    -121.38300323486328
+   ]
+  },
+  {
+   "weapon": "weapon_molotov",
+   "viewangles": [
+    -27.176738739013672,
+    16.77582550048828
+   ],
+   "position": [
+    -917.0997314453125,
+    -925.9650268554688,
+    -125.05973815917969
+   ],
+   "grenade": {
+    "run": 7
+   },
+   "name": [
+    "CT start",
+    "Stairs"
+   ]
+  },
+  {
+   "viewangles": [
+    -35.59108352661133,
+    -34.46015930175781
+   ],
+   "weapon": "weapon_molotov",
+   "name": [
+    "Drop & Stairs",
+    "Stairs"
+   ],
+   "grenade": {
+    "run": 9
+   },
+   "position": [
+    -303.97021484375,
+    -16.030263900756836,
+    -31.96875
+   ]
+  },
+  {
+   "description": "best molotov Legendary",
+   "name": [
+    "Alley",
+    "Pillar"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "delay": 2,
+    "jump": true
+   },
+   "viewangles": [
+    -17.72649574279785,
+    90.16732788085938
+   ],
+   "position": [
+    -6.183774471282959,
+    -239.98684692382812,
+    -31.96875
+   ]
+  },
+  {
+   "description": "safe",
+   "viewangles": [
+    -20.54646110534668,
+    175.13893127441406
+   ],
+   "name": [
+    "CT Spawn",
+    "Pillar"
+   ],
+   "weapon": "weapon_molotov",
+   "position": [
+    -1293.9818115234375,
+    882.0223388671875,
+    11776.03125
+   ]
+  },
+  {
+   "viewangles": [
+    -24.08927345275879,
+    -130.00526428222656
+   ],
+   "name": [
+    "Back of B",
+    "3D"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "run": 30
+   },
+   "position": [
+    -1429.7822265625,
+    965.5184326171875,
+    11776.03125
+   ]
+  },
+  {
+   "description": "safe",
+   "viewangles": [
+    -40.41498947143555,
+    45.68281555175781
+   ],
+   "name": [
+    "Balcony",
+    "3D"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "run": 1,
+    "strength": 0.5
+   },
+   "position": [
+    -2652.5751953125,
+    423.8412780761719,
+    11778.03125
+   ]
+  },
+  {
+   "viewangles": [
+    -10.604008674621582,
+    -142.09446716308594
+   ],
+   "name": [
+    "Back of B",
+    "Vents"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "recovery_yaw": 180,
+    "run": 9,
+    "run_yaw": 90
+   },
+   "position": [
+    -1530.955322265625,
+    974.0616455078125,
+    11776.03125
+   ]
+  },
+  {
+   "description": "Rush",
+   "viewangles": [
+    0.1309623420238495,
+    142.82884216308594
+   ],
+   "name": [
+    "CT",
+    "Vents"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "recovery_yaw": 0,
+    "recovery_jump": true,
+    "run": 29,
+    "jump": true
+   },
+   "position": [
+    -1093.8912353515625,
+    795.244140625,
+    11776.03125
+   ]
+  },
+  {
+   "viewangles": [
+    -24.593923568725586,
+    46.47533416748047
+   ],
+   "name": [
+    "3-box",
+    "Triple Box"
+   ],
+   "weapon": "weapon_molotov",
+   "grenade": {
+    "strength": 0,
+    "recovery_yaw": 0,
+    "run": 8,
+    "jump": true
+   },
+   "position": [
+    -2633.982177734375,
+    417.097900390625,
+    11755.921875
+   ]
+  },
+  {
+   "viewangles": [
+    -18.9532470703125,
+    -175.90408325195312
+   ],
+   "name": [
+    "Back of B",
+    "Triple Box"
+   ],
+   "weapon": "weapon_hegrenade",
+   "grenade": {
+    "run_yaw": 180,
+    "delay": 23,
+    "recovery_yaw": -90,
+    "run_speed": true,
+    "run": 1,
+    "jump": true
+   },
+   "position": [
+    -1322.9644775390625,
+    967.6162719726562,
+    11776.03125
+   ]
+  },
+  {
+   "viewangles": [
+    -7.212981224060059,
+    -35.14107131958008
+   ],
+   "description": "St1vaha / Outside of Droproom",
+   "weapon": "weapon_hegrenade",
+   "name": [
+    " Main",
+    "Corner"
+   ],
+   "grenade": {
+    "run": 12,
+    "jump": true
+   },
+   "position": [
+    -299.9026184082031,
+    -16.285062789916992,
+    -31.96875
+   ]
+  },
+  {
+   "bestname": "Corner",
+   "distance": 488.8438415527344,
+   "viewangles": [
+    -25.651569366455078,
+    -175.24261474609375
+   ],
+   "text_offset": 1,
+   "icon_offset": 1,
+   "position": [
+    184.71896362304688,
+    -454.630859375,
+    -63.96875
+   ],
+   "grenade": {
+    "run_yaw": 177,
+    "run": 1,
+    "delay": 26,
+    "recovery_yaw": 0,
+    "jump": true
+   },
+   "original_distance": 486.83929443359375,
+   "weapon": "weapon_hegrenade",
+   "visible_alpha": 0,
+   "distance_width_mp": 0,
+   "in_range_text": true,
+   "is_visible": false,
+   "distance_alpha": 0,
+   "in_range": true,
+   "name": [
+    "Bombsite",
+    "Corner"
+   ]
+  },
+  {
+   "grenade": {
+    "run_yaw": 45,
+    "recovery_jump": true,
+    "recovery_yaw": -140,
+    "run": 9
+   },
+   "viewangles": [
+    -6.819589614868164,
+    112.45085144042969
+   ],
+   "weapon": "weapon_hegrenade",
+   "description": "safe",
+   "position": [
+    211.23643493652344,
+    -1031.7015380859375,
+    -51.640098571777344
+   ],
+   "name": [
+    "Fountain",
+    "Short"
+   ]
+  },
+  {
+   "position": [
+    579.6149291992188,
+    788.42919921875,
+    2.5271999835968018
+   ],
+   "grenade": {
+    "jump": true,
+    "run": 28
+   },
+   "viewangles": [
+    -55.17610168457031,
+    96.79389953613281
+   ],
+   "weapon": "weapon_molotov",
+   "name": [
+    "Long",
+    "Short"
+   ]
+  },
+  {
+   "bestname": "cbble droproom",
+   "icon_offset": 5,
+   "text_offset": 0,
+   "visible_alpha": 0,
+   "name": [
+    "Chicken",
+    "cbble droproom"
+   ],
+   "in_range_text": false,
+   "distance_alpha": 0,
+   "distance": 1916.8529052734375,
+   "in_range": false,
+   "position": [
+    669.4756469726562,
+    -1390.96875,
+    -79.96875
+   ],
+   "weapon": "weapon_smokegrenade",
+   "show_icon": true,
+   "original_distance": 1916.8492431640625,
+   "grenade": {
+    "jump": true,
+    "recovery_yaw": 0
+   },
+   "description": "deep",
+   "distance_width_mp": 0,
+   "viewangles": [
+    0.2233426570892334,
+    141.1228485107422
+   ]
+  },
+  {
+   "bestname": "cbble droproom",
+   "icon_offset": 2,
+   "text_offset": 0,
+   "visible_alpha": 0,
+   "name": [
+    "DROP_CROUCH",
+    "cbble droproom"
+   ],
+   "in_range_text": false,
+   "distance_alpha": 0,
+   "distance": 790.95068359375,
+   "in_range": true,
+   "show_icon": true,
+   "position": [
+    -934.9976196289062,
+    502.8197326660156,
+    -0.96875
+   ],
+   "weapon": "weapon_hegrenade",
+   "grenade": {
+    "fov": 5.119999885559082,
+    "run": 4
+   },
+   "original_distance": 790.9563598632812,
+   "distance_width_mp": 0,
+   "description": "fakeduck",
+   "is_visible": false,
+   "viewangles": [
+    -18.559141159057617,
+    -73.80538940429688
+   ]
+  },
+  {
+   "bestname": "Fountain [center+right]",
+   "distance": 1138.97705078125,
+   "weapon": "weapon_molotov",
+   "in_range": true,
+   "name": [
+    "Bombsite",
+    "cbble penquan"
+   ],
+   "icon_offset": 5,
+   "text_offset": 1,
+   "original_distance": 1129.534423828125,
+   "position": [
+    -78.9229965209961,
+    -360.0950012207031,
+    -31.593000411987305
+   ],
+   "visible_alpha": 0,
+   "distance_width_mp": 0,
+   "in_range_text": false,
+   "is_visible": false,
+   "distance_alpha": 0,
+   "grenade": {
+    "run": 4
+   },
+   "viewangles": [
+    -19.333518981933594,
+    -86.14897918701172
+   ]
+  },
+  {
+   "bestname": "cbble penquan",
+   "icon_offset": 6,
+   "text_offset": 0,
+   "visible_alpha": 0,
+   "name": [
+    "Bombsite B",
+    "cbble penquan"
+   ],
+   "in_range_text": false,
+   "distance_alpha": 0,
+   "distance": 803.4717407226562,
+   "in_range": true,
+   "show_icon": true,
+   "position": [
+    -76.68917083740234,
+    -359.3841552734375,
+    -31.734819412231445
+   ],
+   "weapon": "weapon_hegrenade",
+   "grenade": {
+    "strength": 0.5,
+    "run": 1
+   },
+   "original_distance": 799.6155395507812,
+   "distance_width_mp": 0,
+   "description": "deep",
+   "is_visible": false,
+   "viewangles": [
+    -27.19291114807129,
+    -65.45999145507812
+   ]
+  },
+  {
+   "position": [
+    -823.96875,
+    -1055.96875,
+    -124.13871002197266
+   ],
+   "grenade": {
+    "run": 6
+   },
+   "viewangles": [
+    -16.715763092041016,
+    33.788795471191406
+   ],
+   "weapon": "weapon_smokegrenade",
+   "name": [
+    "B Door",
+    "B Long"
+   ]
+  },
+  {
+   "position": [
+    -1540.9755859375,
+    -1226.96875,
+    5.454048156738281
+   ],
+   "grenade": {
+    "jump": true
+   },
+   "weapon": "weapon_smokegrenade",
+   "viewangles": [
+    -50.672637939453125,
+    41.49363327026367
+   ],
+   "tickrate": [
+    64
+   ],
+   "name": [
+    "Connector",
+    "B Long"
+   ]
+  }
+ ]
+}

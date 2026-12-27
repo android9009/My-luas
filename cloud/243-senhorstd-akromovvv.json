@@ -1,0 +1,18 @@
+{
+  "de_train": [
+    {
+      "viewangles": [
+        -25.445953369140625,
+        -25.211894989013672
+      ],
+      "name": "Plant [Lethal]",
+      "weapon": "weapon_hegrenade",
+      "description": "10 hp lethal",
+      "position": [
+        -236.70419311523438,
+        43.36452865600586,
+        -215.96875
+      ]
+    }
+  ]
+}

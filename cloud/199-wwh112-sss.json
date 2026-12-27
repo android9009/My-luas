@@ -1,0 +1,640 @@
+{
+  "de_dust2_night": [
+    {
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -13.310072898864746,
+        48.79475021362305
+      ],
+      "position": [
+        152.03201293945312,
+        -84.4996337890625,
+        135.54852294921875
+      ],
+      "name": "A Long"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true
+      },
+      "viewangles": [
+        -45.07410430908203,
+        62.75376892089844
+      ],
+      "position": [
+        162.7621307373047,
+        -79.23613739013672,
+        135.54852294921875
+      ],
+      "name": "A Door"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true
+      },
+      "viewangles": [
+        -76.89031219482422,
+        -131.9453582763672
+      ],
+      "position": [
+        821.9187622070312,
+        805.197998046875,
+        46.329368591308594
+      ],
+      "name": "A BOX"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 12
+      },
+      "viewangles": [
+        4.06911563873291,
+        -113.98011779785156
+      ],
+      "position": [
+        936.063720703125,
+        1199.9832763671875,
+        40.13922882080078
+      ],
+      "name": "T Spawn"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "recovery_yaw": 90
+      },
+      "viewangles": [
+        -20.240949630737305,
+        -128.8661651611328
+      ],
+      "position": [
+        -34.84577560424805,
+        1469.2130126953125,
+        0.03125
+      ],
+      "name": "White Wall"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "recovery_yaw": -120,
+        "run": 30,
+        "jump": true
+      },
+      "viewangles": [
+        5.718990325927734,
+        131.63433837890625
+      ],
+      "position": [
+        -0.009534375742077827,
+        304.0266418457031,
+        7.189292907714844
+      ],
+      "name": "CatWalk"
+    },
+    {
+      "position": [
+        105.15357208251953,
+        1376.8377685546875,
+        0.03125
+      ],
+      "viewangles": [
+        -22.221111297607422,
+        52.703861236572266
+      ],
+      "name": "A Short",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "strength": 0.5
+      },
+      "viewangles": [
+        -15.720067024230957,
+        -140.3118133544922
+      ],
+      "position": [
+        408.3150634765625,
+        1688.8095703125,
+        48.572608947753906
+      ],
+      "name": "CatWalk"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 3
+      },
+      "viewangles": [
+        7.819958209991455,
+        40.8031005859375
+      ],
+      "position": [
+        -223.9825897216797,
+        1214.5797119140625,
+        0.03125
+      ],
+      "name": "Stairs"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 0
+      },
+      "viewangles": [
+        -19.08501434326172,
+        136.03489685058594
+      ],
+      "position": [
+        -688.4701538085938,
+        1334.43896484375,
+        -111.96875
+      ],
+      "name": "B Tunnel"
+    },
+    {
+      "position": [
+        -1132.0274658203125,
+        1247.54736328125,
+        -95.7451400756836
+      ],
+      "viewangles": [
+        -8.360001564025879,
+        44.534751892089844
+      ],
+      "name": "B Tunnel",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run_yaw": 44,
+        "run": 14,
+        "delay": 4,
+        "jump": true
+      },
+      "viewangles": [
+        13.886180877685547,
+        80.34705352783203
+      ],
+      "position": [
+        -1898.36181640625,
+        1291.376708984375,
+        32.03125
+      ],
+      "name": "Big Box"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 3
+      },
+      "viewangles": [
+        -25.080015182495117,
+        135.16845703125
+      ],
+      "position": [
+        -347.15185546875,
+        1828.212646484375,
+        -126.73704528808594
+      ],
+      "name": "Window"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 20
+      },
+      "viewangles": [
+        -1.1001750230789185,
+        126.49214935302734
+      ],
+      "position": [
+        -438.364990234375,
+        1909.69921875,
+        -127.18251037597656
+      ],
+      "name": "B  Door"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 13
+      },
+      "viewangles": [
+        -12.485193252563477,
+        -55.61933135986328
+      ],
+      "position": [
+        -344.31146240234375,
+        2330.64990234375,
+        -113.97998046875
+      ],
+      "name": "CT Spawn"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 19
+      },
+      "viewangles": [
+        -2.695250988006592,
+        -144.66407775878906
+      ],
+      "position": [
+        372.9214782714844,
+        -269.90411376953125,
+        5.263111114501953
+      ],
+      "name": "T Platform"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 13
+      },
+      "viewangles": [
+        -29.535430908203125,
+        -135.42929077148438
+      ],
+      "position": [
+        194.2589111328125,
+        -383.80767822265625,
+        9.741756439208984
+      ],
+      "name": "T Spawn"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 8
+      },
+      "viewangles": [
+        -2.9704227447509766,
+        -127.73416900634766
+      ],
+      "position": [
+        789.3211669921875,
+        890.5984497070312,
+        1.4231910705566406
+      ],
+      "name": "A Door"
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "grenade": {
+        "jump": true,
+        "run": 43
+      },
+      "viewangles": [
+        -4.16780424118042,
+        -136.6361083984375
+      ],
+      "position": [
+        281.38360595703125,
+        -318.20831298828125,
+        4.199745178222656
+      ],
+      "name": "T Spawn"
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "grenade": {
+        "run": 3
+      },
+      "viewangles": [
+        -20.349990844726562,
+        52.40454864501953
+      ],
+      "position": [
+        105.02518463134766,
+        1376.6861572265625,
+        0.03125
+      ],
+      "name": "Short"
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "grenade": {
+        "run": 0
+      },
+      "viewangles": [
+        -16.665023803710938,
+        134.65992736816406
+      ],
+      "position": [
+        -688.8184204101562,
+        1328.3839111328125,
+        -111.96875
+      ],
+      "name": "B Tunnel"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 30
+      },
+      "viewangles": [
+        -70.68577575683594,
+        -126.2288818359375
+      ],
+      "position": [
+        1112.324951171875,
+        827.2349853515625,
+        1.8925666809082031
+      ],
+      "name": "A door"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 13
+      },
+      "viewangles": [
+        -61.959163665771484,
+        13.138908386230469
+      ],
+      "position": [
+        559.318603515625,
+        479.16339111328125,
+        2.6765213012695312
+      ],
+      "name": "Pit"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 25
+      },
+      "viewangles": [
+        -88.33999633789062,
+        18.195865631103516
+      ],
+      "position": [
+        561.4102172851562,
+        488.8626403808594,
+        2.500457763671875
+      ],
+      "name": "Pit Side"
+    },
+    {
+      "position": [
+        154.8140411376953,
+        -71.88035583496094,
+        135.54852294921875
+      ],
+      "viewangles": [
+        -9.679983139038086,
+        49.600032806396484
+      ],
+      "name": "A door",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 14
+      },
+      "viewangles": [
+        -71.28013610839844,
+        -147.8306884765625
+      ],
+      "position": [
+        1112.4962158203125,
+        831.7045288085938,
+        1.9515914916992188
+      ],
+      "name": "A Box"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run_yaw": 180,
+        "run": 5
+      },
+      "viewangles": [
+        -20.69014549255371,
+        169.2068634033203
+      ],
+      "position": [
+        -1029.4888916015625,
+        2095.242431640625,
+        -35.28083038330078
+      ],
+      "name": "B door"
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "grenade": {
+        "jump": true,
+        "run": 8
+      },
+      "viewangles": [
+        6.314767360687256,
+        -47.7484130859375
+      ],
+      "position": [
+        -1000.4852905273438,
+        -665.5240478515625,
+        128.03125
+      ],
+      "name": "T Spawn"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "recovery_yaw": -90,
+        "run": 5
+      },
+      "viewangles": [
+        -7.21523904800415,
+        36.126461029052734
+      ],
+      "position": [
+        -1711.954833984375,
+        925.678466796875,
+        32.03125
+      ],
+      "name": "B Tunnel"
+    },
+    {
+      "position": [
+        -38.79587936401367,
+        1364.6318359375,
+        0.03125
+      ],
+      "viewangles": [
+        4.8846635818481445,
+        147.40658569335938
+      ],
+      "name": "Mid door",
+      "weapon": "weapon_molotov"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 14
+      },
+      "viewangles": [
+        11.494979858398438,
+        124.90423583984375
+      ],
+      "position": [
+        -150.4244842529297,
+        1214.7886962890625,
+        0.03125
+      ],
+      "name": "CT Left"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 19
+      },
+      "viewangles": [
+        -11.660052299499512,
+        133.81922912597656
+      ],
+      "position": [
+        -147.54063415527344,
+        1219.8316650390625,
+        0.03125
+      ],
+      "name": "CT Spawn"
+    },
+    {
+      "weapon": "weapon_hegrenade",
+      "grenade": {
+        "jump": true,
+        "run": 35
+      },
+      "viewangles": [
+        -1.825471043586731,
+        126.7409439086914
+      ],
+      "position": [
+        -494.61395263671875,
+        1934.27978515625,
+        -127.03980255126953
+      ],
+      "name": "B door"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 5
+      },
+      "viewangles": [
+        -65.1312026977539,
+        163.52093505859375
+      ],
+      "position": [
+        1143.4556884765625,
+        493.18109130859375,
+        3.3051910400390625
+      ],
+      "name": "A Box"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 0
+      },
+      "viewangles": [
+        -9.350010871887207,
+        -143.1057891845703
+      ],
+      "position": [
+        -152.7393341064453,
+        2165.218017578125,
+        -125.19258117675781
+      ],
+      "name": "Mid door"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run_yaw": 180,
+        "run": 5,
+        "jump": true
+      },
+      "viewangles": [
+        16.829998016357422,
+        -32.1961784362793
+      ],
+      "position": [
+        -1411.3671875,
+        2630.916259765625,
+        117.03125
+      ],
+      "name": "Midde"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run_yaw": 180,
+        "run": 5,
+        "jump": true
+      },
+      "viewangles": [
+        13.969995498657227,
+        -24.27628517150879
+      ],
+      "position": [
+        -1419.2308349609375,
+        2633.924072265625,
+        117.03125
+      ],
+      "name": "CT spawn"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run_yaw": 90,
+        "recovery_jump": true,
+        "recovery_yaw": -173,
+        "run": 19,
+        "jump": true
+      },
+      "viewangles": [
+        9.62492847442627,
+        35.48383712768555
+      ],
+      "position": [
+        -1980.41845703125,
+        1653.8917236328125,
+        32.03125
+      ],
+      "name": "Window"
+    },
+    {
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 5
+      },
+      "viewangles": [
+        -20.570161819458008,
+        -31.511150360107422
+      ],
+      "position": [
+        -566.504638671875,
+        1706.137939453125,
+        -115.38243103027344
+      ],
+      "name": "Stairs"
+    }
+  ]
+}

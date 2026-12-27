@@ -1,0 +1,24 @@
+{
+  "de_mirage": [
+    {
+      "name": "Pit",
+      "viewangles": [
+        13.463897705078125,
+        45.1143798828125
+      ],
+      "position": [
+        -36.848079681396484,
+        -1858.9720458984375,
+        -39.96875
+      ],
+      "grenade": {
+        "delay": 3,
+        "run": 22,
+        "jump": true,
+        "run_yaw": 30
+      },
+      "description": "Lethal",
+      "weapon": "weapon_hegrenade"
+    }
+  ]
+}

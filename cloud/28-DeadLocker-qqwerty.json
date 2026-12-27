@@ -1,0 +1,1488 @@
+{
+  "de_train": [],
+  "de_mirage": [
+    {
+      "position": [
+        16.803861618041992,
+        -2234.1328125,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "jump": true,
+        "recovery_yaw": 90,
+        "delay": 2
+      },
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "2 pillar"
+      ],
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_draw_mp": 0,
+      "viewangles": [
+        12.396690368652344,
+        -19.022253036499023
+      ],
+      "duck": true
+    },
+    {
+      "position": [
+        16.01097869873047,
+        -2239.22509765625,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "jump": true,
+        "run": 22,
+        "recovery_yaw": 180
+      },
+      "description": "MANUAL LEFT | SEMI-SAFE",
+      "distance_alpha": 0,
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        18.18004035949707,
+        -18.01582145690918
+      ],
+      "name": [
+        "Unnamed",
+        "3 pillar"
+      ],
+      "in_range_draw_mp": 0
+    },
+    {
+      "position": [
+        126.64509582519531,
+        -2006.197998046875,
+        -37.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "in_range_draw_mp": 0,
+      "name": [
+        "Unnamed",
+        "Corner"
+      ],
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -2.1019201278686523,
+        -108.588623046875
+      ],
+      "distance_alpha": 0
+    },
+    {
+      "position": [
+        38.616146087646484,
+        -2181.53857421875,
+        -35.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 15,
+        "recovery_yaw": 139
+      },
+      "in_range_draw_mp": 0,
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -8.90289306640625,
+        -51.343963623046875
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "Rip esp"
+      ]
+    },
+    {
+      "position": [
+        516.5320434570312,
+        -2254.476806640625,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run_yaw": -90,
+        "jump": true,
+        "run": 15,
+        "recovery_yaw": 180
+      },
+      "description": "UNSAFE",
+      "distance_alpha": 0,
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        18.373321533203125,
+        56.24725341796875
+      ],
+      "name": [
+        "Unnamed",
+        "Wall"
+      ],
+      "in_range_draw_mp": 0
+    },
+    {
+      "position": [
+        1318.6827392578125,
+        -1303.882080078125,
+        -167.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "name": [
+        "Unnamed",
+        "UP | DOWN"
+      ],
+      "weapon": "weapon_molotov",
+      "duck": true,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -19.409189224243164,
+        139.55149841308594
+      ],
+      "visible_alpha": 0,
+      "in_range_draw_mp": 0
+    },
+    {
+      "position": [
+        47.560829162597656,
+        -2225.731689453125,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 8,
+        "recovery_yaw": 180
+      },
+      "description": "SAFE",
+      "distance_alpha": 0,
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -8.3616304397583,
+        -35.41984558105469
+      ],
+      "name": "1,2 pillar",
+      "in_range_draw_mp": 0
+    },
+    {
+      "position": [
+        16.0477294921875,
+        -2237.3203125,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 10,
+        "recovery_yaw": 90
+      },
+      "description": "SEMI-SAFE",
+      "distance_alpha": 0,
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -3.0674939155578613,
+        -18.526906967163086
+      ],
+      "name": "2,3 pillar",
+      "in_range_draw_mp": 0
+    },
+    {
+      "position": [
+        -5.249968528747559,
+        -2128.509765625,
+        -35.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 7
+      },
+      "in_range_draw_mp": 0,
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -6.460724830627441,
+        -52.484519958496094
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "1 pillar | Corner | Rip esp"
+      ]
+    },
+    {
+      "position": [
+        929.6400756835938,
+        -2189.437744140625,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 25,
+        "recovery_yaw": -45
+      },
+      "description": "Hide spot max hp",
+      "distance_alpha": 0,
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -6.1951985359191895,
+        -167.82342529296875
+      ],
+      "name": [
+        "Unnamed",
+        "Center"
+      ],
+      "in_range_draw_mp": 0
+    },
+    {
+      "position": [
+        735.9527587890625,
+        -2183.185546875,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 22
+      },
+      "in_range_draw_mp": 0,
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -6.454121112823486,
+        -164.42787170410156
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "Center"
+      ]
+    },
+    {
+      "position": [
+        730.9010620117188,
+        -2197.080078125,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 24,
+        "recovery_yaw": -45
+      },
+      "in_range_draw_mp": 0,
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -4.960613250732422,
+        -165.61288452148438
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "Center"
+      ]
+    },
+    {
+      "position": [
+        551.95556640625,
+        -2173.53369140625,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 22,
+        "recovery_yaw": -55
+      },
+      "in_range_draw_mp": 0,
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -8.758410453796387,
+        -158.60516357421875
+      ],
+      "distance_alpha": 0,
+      "name": "Center | ALL"
+    },
+    {
+      "position": [
+        -591.71142578125,
+        -1586.4232177734375,
+        -167.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "name": [
+        "Unnamed",
+        "Push wall"
+      ],
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -59.95356750488281,
+        24.503942489624023
+      ]
+    },
+    {
+      "position": [
+        -1944.4237060546875,
+        -2029.9007568359375,
+        -281.259765625
+      ],
+      "vector": null,
+      "render_vector": null,
+      "name": "Ramp",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -19.68625259399414,
+        62.517723083496094
+      ]
+    },
+    {
+      "position": [
+        -1944.43310546875,
+        -2029.8475341796875,
+        -281.2536315917969
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 4,
+        "recovery_yaw": 180
+      },
+      "name": "Door",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -23.261470794677734,
+        73.45761108398438
+      ]
+    },
+    {
+      "position": [
+        -1944.3504638671875,
+        -2029.906982421875,
+        -281.23651123046875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "name": "Corner [Far]",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -30.123544692993164,
+        -17.4746150970459
+      ]
+    },
+    {
+      "position": [
+        -1944.3734130859375,
+        -2029.89306640625,
+        -281.2538146972656
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "strength": 0.5
+      },
+      "name": "Corner [Near]",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -40.95612716674805,
+        -18.885591506958008
+      ]
+    },
+    {
+      "position": [
+        -1944.4151611328125,
+        -2029.8690185546875,
+        -281.2498474121094
+      ],
+      "vector": null,
+      "render_vector": null,
+      "name": "Ramp",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -21.4060115814209,
+        62.796043395996094
+      ]
+    },
+    {
+      "position": [
+        -1917.4027099609375,
+        -2029.8614501953125,
+        -275.795654296875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 6,
+        "recovery_yaw": 180
+      },
+      "description": "RAMP CAN HIT",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -16.35698699951172,
+        76.04978942871094
+      ],
+      "distance_alpha": 0,
+      "name": "Door"
+    },
+    {
+      "position": [
+        -1943.8330078125,
+        -2029.8607177734375,
+        -281.1289367675781
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 5,
+        "recovery_yaw": 180
+      },
+      "name": "Door",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -19.945045471191406,
+        73.96597290039062
+      ]
+    },
+    {
+      "position": [
+        -2031.04443359375,
+        -1991.6453857421875,
+        -300.2189025878906
+      ],
+      "vector": null,
+      "render_vector": null,
+      "name": "Corner [Near]",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -13.730086326599121,
+        -20.82012367248535
+      ]
+    },
+    {
+      "position": [
+        -2027.040771484375,
+        -2013.1397705078125,
+        -299.2829895019531
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 0
+      },
+      "name": "Corner [Far]",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -28.403718948364258,
+        -18.14425277709961
+      ]
+    },
+    {
+      "position": [
+        -1777.9093017578125,
+        -600.0122680664062,
+        -167.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 0,
+        "recovery_yaw": 180
+      },
+      "name": "Fakeduck Under Ramp",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -7.256994724273682,
+        -40.8314208984375
+      ]
+    },
+    {
+      "position": [
+        -1842.9246826171875,
+        -511.08148193359375,
+        -167.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 5
+      },
+      "name": "Fakeduck Under Ramp",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -4.0203351974487305,
+        -45.46282196044922
+      ]
+    },
+    {
+      "position": [
+        -1275.9678955078125,
+        -1526.981689453125,
+        -148.53323364257812
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 20,
+        "recovery_yaw": 180
+      },
+      "description": "UNSAFE for left corner",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -9.924310684204102,
+        45.04043960571289
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "Corner [Right]"
+      ]
+    },
+    {
+      "position": [
+        -1275.9722900390625,
+        -1526.9716796875,
+        -148.5347137451172
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 8,
+        "recovery_jump": true,
+        "recovery_yaw": -90
+      },
+      "description": "UNSAFE FOR LEFT CORNER",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -8.802325248718262,
+        45.329429626464844
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "Corner [Right]"
+      ]
+    },
+    {
+      "position": [
+        -1275.9549560546875,
+        -1526.95849609375,
+        -148.53738403320312
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 33,
+        "recovery_jump": true,
+        "recovery_yaw": -67
+      },
+      "description": "PUSH",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -4.141401767730713,
+        47.77537536621094
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "Corner [Right]"
+      ]
+    },
+    {
+      "position": [
+        -1251.788330078125,
+        -1526.970947265625,
+        -151.25535583496094
+      ],
+      "vector": null,
+      "render_vector": null,
+      "description": "SAFE",
+      "name": [
+        "Unnamed",
+        "Corner [Left]"
+      ],
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        10.359367370605469,
+        47.41968536376953
+      ],
+      "distance_alpha": 0
+    },
+    {
+      "position": [
+        -1221.2237548828125,
+        -1525.3909912109375,
+        -154.86756896972656
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 5,
+        "recovery_jump": true,
+        "recovery_yaw": 180
+      },
+      "description": "SAFE",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -26.412250518798828,
+        161.15640258789062
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "Corner [Left]"
+      ]
+    },
+    {
+      "position": [
+        -1216.029296875,
+        -1526.9713134765625,
+        -155.2786865234375
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 12,
+        "jump": true,
+        "recovery_jump": true,
+        "recovery_yaw": 180
+      },
+      "description": "SAFE",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -1.8127620220184326,
+        162.2357177734375
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "Connector+Corner"
+      ]
+    },
+    {
+      "position": [
+        -1216.02490234375,
+        -1526.965087890625,
+        -155.27923583984375
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 1,
+        "recovery_yaw": 180
+      },
+      "description": "BEST DMG | SAFE",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -10.487536430358887,
+        161.69198608398438
+      ],
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "Corner [Left]"
+      ]
+    },
+    {
+      "position": [
+        44.21052551269531,
+        -1563.494384765625,
+        -173.990478515625
+      ],
+      "vector": null,
+      "render_vector": null,
+      "name": "UP | DOWN",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -16.140758514404297,
+        172.9412384033203
+      ]
+    },
+    {
+      "position": [
+        -1422.3394775390625,
+        -1569.024658203125,
+        -248.03060913085938
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 13,
+        "recovery_jump": true,
+        "recovery_yaw": 90
+      },
+      "name": "Corner",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        1.0358551740646362,
+        -115.4565200805664
+      ]
+    },
+    {
+      "position": [
+        -1462.42236328125,
+        -1619.5361328125,
+        -255.22242736816406
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run_yaw": 90,
+        "jump": true,
+        "run": 14,
+        "recovery_yaw": 180
+      },
+      "description": "Unsafe",
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        -8.37206745147705,
+        71.00672149658203
+      ],
+      "distance_alpha": 0,
+      "name": "Ramp [Lethal]"
+    },
+    {
+      "position": [
+        25.961008071899414,
+        -2208.4111328125,
+        -35.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "jump": true,
+        "recovery_yaw": 90,
+        "delay": 7
+      },
+      "distance_alpha": 0,
+      "name": [
+        "Unnamed",
+        "1 pillar"
+      ],
+      "weapon": "weapon_hegrenade",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "description": "MAX DMG",
+      "viewangles": [
+        10.745710372924805,
+        -35.81468200683594
+      ],
+      "duck": true
+    },
+    {
+      "vector": null,
+      "movement": {
+        "steps": [
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          },
+          {
+            "move_yaw": -83.10557556152344,
+            "viewangles": [
+              -4.01382303237915,
+              -83.10557556152344
+            ]
+          }
+        ]
+      },
+      "render_vector": null,
+      "name": "new spot",
+      "position": [
+        16.571002960205078,
+        -1746.5533447265625,
+        -144.33157348632812
+      ],
+      "weapon": "weapon_wallbang",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -10.74617862701416,
+        -80.13650512695312
+      ]
+    },
+    {
+      "position": [
+        -638.1553344726562,
+        -896.6741333007812,
+        -235.6356201171875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "jump": true,
+        "run": 20,
+        "recovery_yaw": 180
+      },
+      "description": "SAFE",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        5.790082931518555,
+        119.90511322021484
+      ],
+      "distance_alpha": 0,
+      "name": "Window"
+    },
+    {
+      "position": [
+        -836.5485229492188,
+        -1306.0728759765625,
+        -167.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "jump": true,
+        "run": 18,
+        "recovery_yaw": 180
+      },
+      "description": "SAFE",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        5.704818248748779,
+        -123.5891342163086
+      ],
+      "distance_alpha": 0,
+      "name": "Jungle [BEST]"
+    },
+    {
+      "position": [
+        -836.5119018554688,
+        -1306.076904296875,
+        -167.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "jump": true,
+        "recovery_jump": true,
+        "recovery_yaw": -31,
+        "run": 24,
+        "delay": 3
+      },
+      "name": "Jungle [PUSH]",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        2.7271013259887695,
+        -123.58879089355469
+      ]
+    },
+    {
+      "position": [
+        -674.1854858398438,
+        -1295.90185546875,
+        -167.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "jump": true,
+        "run": 20,
+        "recovery_yaw": -40
+      },
+      "description": "Maybe can hit your head",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        4.928092002868652,
+        -51.67467498779297
+      ],
+      "distance_alpha": 0,
+      "name": "Palace"
+    },
+    {
+      "position": [
+        16.572900772094727,
+        -2236.91162109375,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "run": 19,
+        "jump": true,
+        "recovery_jump": true,
+        "recovery_yaw": 90
+      },
+      "description": "UNSAFE",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        15.07326889038086,
+        -17.493236541748047
+      ],
+      "distance_alpha": 0,
+      "name": "3 pillar"
+    },
+    {
+      "position": [
+        16.598464965820312,
+        -2236.890380859375,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "recovery_yaw": 90,
+        "jump": true,
+        "run": 13,
+        "delay": 6
+      },
+      "description": "SEMI-SAFE",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        11.362260818481445,
+        -18.69847869873047
+      ],
+      "distance_alpha": 0,
+      "name": "2,3 pillar v2"
+    },
+    {
+      "position": [
+        21.52010726928711,
+        -2214.162109375,
+        -39.96875
+      ],
+      "vector": null,
+      "render_vector": null,
+      "grenade": {
+        "jump": true,
+        "run": 19,
+        "recovery_yaw": 90
+      },
+      "description": "SAFE",
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "viewangles": [
+        16.412302017211914,
+        -34.89218521118164
+      ],
+      "distance_alpha": 0,
+      "name": "1,2 pillar"
+    }
+  ],
+  "de_stmarc": [
+    {
+      "in_range": true,
+      "distance": 321.0177001953125,
+      "offscreen_offset": 0,
+      "original_distance": 321.0177001953125,
+      "on_fov": true,
+      "movement": {
+        "steps": [
+          {
+            "buttons": {
+              "in_duck": true
+            },
+            "viewangles": [
+              13.939407348632812,
+              -24.962663650512695
+            ],
+            "move_yaw": -24.962663650512695
+          },
+          {
+            "buttons": {
+              "in_duck": true
+            },
+            "viewangles": [
+              13.939407348632812,
+              -24.962663650512695
+            ],
+            "move_yaw": -24.962663650512695
+          },
+          {
+            "buttons": {
+              "in_duck": true
+            },
+            "viewangles": [
+              13.939407348632812,
+              -24.962663650512695
+            ],
+            "move_yaw": -24.962663650512695
+          },
+          {
+            "buttons": {
+              "in_duck": true
+            },
+            "viewangles": [
+              13.939407348632812,
+              -24.962663650512695
+            ],
+            "move_yaw": -24.962663650512695
+          },
+          {
+            "buttons": {
+              "in_duck": true
+            },
+            "viewangles": [
+              13.939407348632812,
+              -24.962663650512695
+            ],
+            "move_yaw": -24.962663650512695
+          },
+          {
+            "buttons": {
+              "in_duck": true
+            },
+            "viewangles": [
+              13.939407348632812,
+              -24.962663650512695
+            ],
+            "move_yaw": -24.962663650512695
+          },
+          {
+            "buttons": {
+              "in_duck": true
+            },
+            "viewangles": [
+              13.939407348632812,
+              -24.962663650512695
+            ],
+            "move_yaw": -24.962663650512695
+          },
+          {
+            "buttons": {
+              "in_duck": true
+            },
+            "viewangles": [
+              13.939407348632812,
+              -24.962663650512695
+            ],
+            "move_yaw": -24.962663650512695
+          }
+        ]
+      },
+      "viewangles": [
+        13.939407348632812,
+        -24.962663650512695
+      ],
+      "show_icon": true,
+      "bestname": "Unnamed",
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0,
+      "strafer": {
+        "quick_stop": true,
+        "wasd_strafer": true,
+        "air_strafe": true,
+        "strafer_smoothing": 22
+      },
+      "text_offset": 0,
+      "name": [
+        "Unnamed",
+        "Unnamed"
+      ],
+      "icon_offset": 0,
+      "weapon": "weapon_knife",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": true,
+      "distance_alpha": 0,
+      "is_visible": false,
+      "position": [
+        -7300.265625,
+        7102.5302734375,
+        101.71127319335938
+      ]
+    }
+  ],
+  "de_cbble": [
+    {
+      "in_range": true,
+      "distance": 1127.7069091796875,
+      "original_distance": 1120.2001953125,
+      "bestname": "Chicken Coop",
+      "icon_offset": 5,
+      "distance_alpha": 0,
+      "text_offset": 3,
+      "grenade": {
+        "strength": 0,
+        "jump": true
+      },
+      "name": [
+        "Plant",
+        "Short"
+      ],
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "viewangles": [
+        -20.01381492614746,
+        114.0285873413086
+      ],
+      "position": [
+        114.98860931396484,
+        -751.0009765625,
+        -91.96875
+      ],
+      "in_range_draw_mp": 0
+    }
+  ]
+}

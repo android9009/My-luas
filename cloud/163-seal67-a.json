@@ -1,0 +1,24 @@
+{
+  "de_overpass": [
+    {
+      "vector": null,
+      "description": "teamhelp",
+      "duck": true,
+      "viewangles": [
+        -0.5169928073883057,
+        -34.19230651855469
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "render_vector": null,
+      "weapon": "weapon_smokegrenade",
+      "distance_alpha": 0,
+      "name": "Pillar",
+      "position": [
+        -1261.8128662109375,
+        352.619140625,
+        29.717735290527344
+      ]
+    }
+  ]
+}

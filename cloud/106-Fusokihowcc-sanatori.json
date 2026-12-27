@@ -1,0 +1,697 @@
+{
+  "": [
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Tunnel"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": 180,
+        "run_yaw": -90,
+        "run": 7
+      },
+      "position": [
+        504.9012145996094,
+        -1462.9884033203125,
+        12.03125
+      ],
+      "viewangles": [
+        9.746617317199707,
+        -177.31077575683594
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Tunnel"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        10.582111358642578,
+        -179.4122772216797
+      ],
+      "position": [
+        511.59869384765625,
+        -1493.524169921875,
+        12.03125
+      ],
+      "grenade": {
+        "recovery_jump": true,
+        "recovery_yaw": 180,
+        "run_yaw": -90,
+        "run": 14
+      }
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Window left"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 14
+      },
+      "position": [
+        -153.3158416748047,
+        -1670.015869140625,
+        48.03125
+      ],
+      "viewangles": [
+        4.82696008682251,
+        96.2806396484375
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Window right"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "jump": true,
+        "run": 25
+      },
+      "position": [
+        -399.521484375,
+        -1624.9754638671875,
+        43.03125
+      ],
+      "viewangles": [
+        8.708298683166504,
+        85.73226165771484
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Window right"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -7.34995174407959,
+        36.4351692199707
+      ],
+      "position": [
+        -896.7479858398438,
+        -294.619384765625,
+        22.072391510009766
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Mid wall right"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        -870.9305419921875,
+        -354.35009765625,
+        22.478008270263672
+      ],
+      "viewangles": [
+        -7.999577045440674,
+        -46.97058868408203
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Mid wall left"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -5.493393898010254,
+        50.7634391784668
+      ],
+      "position": [
+        -853.1881713867188,
+        -300.7579040527344,
+        22.064998626708984
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Mid wall left"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -6.8857269287109375,
+        52.805362701416016
+      ],
+      "position": [
+        -874.0532836914062,
+        -339.2547912597656,
+        22.225299835205078
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Window right"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -5.400550365447998,
+        39.253231048583984
+      ],
+      "position": [
+        -896.4127197265625,
+        -315.2674865722656,
+        22.073768615722656
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Angle down"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -54.50356674194336,
+        -157.90887451171875
+      ],
+      "position": [
+        -963.7756958007812,
+        -320.96075439453125,
+        22.056800842285156
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Angle down"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -68.33405303955078,
+        -152.8963623046875
+      ],
+      "position": [
+        -1011.9482421875,
+        -319.208984375,
+        22.033775329589844
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Tunnel"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        15.20649242401123,
+        -58.436580657958984
+      ],
+      "position": [
+        -1246.4647216796875,
+        -567.0562744140625,
+        22.03125
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Walkway"
+      ],
+      "weapon": "weapon_molotov",
+      "duck": true,
+      "viewangles": [
+        -3.5272674560546875,
+        -162.73379516601562
+      ],
+      "position": [
+        -734.1546630859375,
+        -441.79486083984375,
+        22.041980743408203
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Walkway exit"
+      ],
+      "weapon": "weapon_molotov",
+      "duck": true,
+      "viewangles": [
+        -4.455420970916748,
+        161.84103393554688
+      ],
+      "position": [
+        -815.9007568359375,
+        -636.9667358398438,
+        22.03125
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Back platform house"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        -1572.55859375,
+        -162.1604461669922,
+        -89.96875
+      ],
+      "viewangles": [
+        -12.623785972595215,
+        51.373130798339844
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Back platform house"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 20
+      },
+      "position": [
+        -1541.9166259765625,
+        -223.0182647705078,
+        -89.96875
+      ],
+      "viewangles": [
+        -5.476369857788086,
+        123.48884582519531
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Arch"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -13.737442016601562,
+        129.84339904785156
+      ],
+      "position": [
+        -1150.371337890625,
+        -800.3018798828125,
+        -149.9691925048828
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Arch"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -15.22256088256836,
+        125.59893035888672
+      ],
+      "position": [
+        -1146.5303955078125,
+        -841.402099609375,
+        -149.96875
+      ],
+      "grenade": {
+        "run": 30
+      }
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Platform wall"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -29.424285888671875,
+        92.58708190917969
+      ],
+      "position": [
+        -1238.00341796875,
+        -891.9688720703125,
+        -149.96875
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Walkway"
+      ],
+      "weapon": "weapon_hegrenade",
+      "duck": true,
+      "viewangles": [
+        -0.9276056885719299,
+        -161.06468200683594
+      ],
+      "position": [
+        -717.7573852539062,
+        -420.922607421875,
+        22.034320831298828
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Walkway exit "
+      ],
+      "weapon": "weapon_hegrenade",
+      "duck": true,
+      "viewangles": [
+        -5.568734645843506,
+        163.01275634765625
+      ],
+      "position": [
+        -778.8582153320312,
+        -634.808349609375,
+        22.03125
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "House right"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -9.467177391052246,
+        16.56324577331543
+      ],
+      "position": [
+        -1385.4326171875,
+        256.1462097167969,
+        -20.96875
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "House right"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -8.910265922546387,
+        16.656112670898438
+      ],
+      "position": [
+        -1386.982177734375,
+        254.7042694091797,
+        -20.96875
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Anti-Cross to B"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -22.387351989746094,
+        -116.52005767822266
+      ],
+      "position": [
+        67.97065734863281,
+        517.9570922851562,
+        22.03125
+      ]
+    },
+    {
+      "description": "No damage",
+      "name": [
+        "Unnamed",
+        "Frightening nade"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 30
+      },
+      "position": [
+        369.0212097167969,
+        -264.8438415527344,
+        7.03125
+      ],
+      "viewangles": [
+        -6.497598171234131,
+        29.50247573852539
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Exiit to bar"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -31.837875366210938,
+        99.07048034667969
+      ],
+      "position": [
+        1041.966064453125,
+        127.56073760986328,
+        -158.21505737304688
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Exit to bar"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        1.6714160442352295,
+        96.05093383789062
+      ],
+      "position": [
+        1041.8299560546875,
+        138.54525756835938,
+        -156.8550567626953
+      ],
+      "grenade": {
+        "jump": true
+      }
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Towering pit"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        1082.2796630859375,
+        -218.95523071289062,
+        -193.96875
+      ],
+      "viewangles": [
+        -24.597225189208984,
+        111.26638793945312
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Towering pit"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -23.20492935180664,
+        111.14063262939453
+      ],
+      "position": [
+        1075.1484375,
+        -218.9797821044922,
+        -193.96875
+      ],
+      "grenade": {
+        "run": 10
+      }
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Pillars"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        1628.0577392578125,
+        -424.9713134765625,
+        -102.96875
+      ],
+      "viewangles": [
+        -14.479628562927246,
+        46.81480026245117
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Pillars"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -12.71603775024414,
+        46.62864685058594
+      ],
+      "position": [
+        1622.47412109375,
+        -424.97467041015625,
+        -102.96875
+      ],
+      "grenade": {
+        "run": 10
+      }
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Anti-Cross to A"
+      ],
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -23.965314865112305,
+        -88.02436828613281
+      ],
+      "position": [
+        -68.96952056884766,
+        517.910888671875,
+        22.03125
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Garden right"
+      ],
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -8.463813781738281,
+        -137.320556640625
+      ],
+      "position": [
+        -353.73382568359375,
+        -314.46417236328125,
+        10.545989990234375
+      ],
+      "grenade": {
+        "run": 10
+      }
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Garden left"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 20
+      },
+      "position": [
+        -395.5325927734375,
+        -317.42926025390625,
+        10.744621276855469
+      ],
+      "viewangles": [
+        -7.349969863891602,
+        136.9706268310547
+      ]
+    },
+    {
+      "description": "unsafe",
+      "name": [
+        "Unnamed",
+        "Garden right"
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 10
+      },
+      "position": [
+        -389.5189208984375,
+        -324.6195983886719,
+        11.211936950683594
+      ],
+      "viewangles": [
+        -6.793036460876465,
+        -133.73391723632812
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Tunnel"
+      ],
+      "weapon": "weapon_molotov",
+      "duck": true,
+      "viewangles": [
+        4.641345024108887,
+        134.63392639160156
+      ],
+      "position": [
+        352.37872314453125,
+        -1675.0367431640625,
+        4.03125
+      ]
+    },
+    {
+      "description": "safe",
+      "name": [
+        "Unnamed",
+        "Tunnel"
+      ],
+      "viewangles": [
+        8.35429859161377,
+        133.1489715576172
+      ],
+      "weapon": "weapon_hegrenade",
+      "position": [
+        317.1297912597656,
+        -1644.295166015625,
+        4.03125
+      ]
+    }
+  ]
+}

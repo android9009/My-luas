@@ -1,0 +1,178 @@
+{
+  "de_dust2": [
+    {
+      "name": "car smoke",
+      "original_distance": 22.647296905517578,
+      "on_fov": false,
+      "visible_alpha": 1,
+      "distance_width_mp": 1,
+      "in_range_text": true,
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0,
+      "icon_offset": 0,
+      "red_color": true,
+      "text_offset": 0,
+      "distance": 22.647296905517578,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -17.250877380371094,
+        53.58174133300781
+      ],
+      "show_icon": true,
+      "position": [
+        179.6569061279297,
+        -351.58966064453125,
+        0.18082809448242188
+      ],
+      "distance_alpha": 0.9999999403953552,
+      "description": "jump throw smoke car",
+      "in_range": true,
+      "is_visible": true,
+      "grenade": {
+        "jump": true
+      },
+      "bestname": "car smoke"
+    },
+    {
+      "name": "long smoke",
+      "original_distance": 0,
+      "on_fov": false,
+      "visible_alpha": 1,
+      "distance_width_mp": 1,
+      "in_range_text": true,
+      "offscreen_offset": 0,
+      "distance_alpha": 1,
+      "on_fov_color": 0.6387315988540649,
+      "position": [
+        656.0494384765625,
+        -188.30960083007812,
+        -1.1672040224075317
+      ],
+      "red_color": true,
+      "text_offset": 0,
+      "distance": 0,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -44.020484924316406,
+        67.29151153564453
+      ],
+      "show_icon": true,
+      "in_fov_select_mp": 1,
+      "in_range": true,
+      "description": "smokes long corner",
+      "is_visible": true,
+      "icon_offset": 0,
+      "bestname": "long smoke"
+    },
+    {
+      "name": "top mid smoke",
+      "original_distance": 19.86529541015625,
+      "on_fov": false,
+      "visible_alpha": 1,
+      "distance_width_mp": 1,
+      "in_range_text": true,
+      "offscreen_offset": 0,
+      "distance_alpha": 0.9999999403953552,
+      "on_fov_color": 0,
+      "position": [
+        -531.2277221679688,
+        -1008.199951171875,
+        129.01522827148438
+      ],
+      "red_color": true,
+      "text_offset": 0,
+      "distance": 19.86529541015625,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -23.129608154296875,
+        84.53945922851562
+      ],
+      "show_icon": true,
+      "in_fov_select_mp": 1,
+      "in_range": true,
+      "description": "smokes top mid",
+      "is_visible": true,
+      "icon_offset": 0,
+      "bestname": "top mid smoke"
+    },
+    {
+      "name": "b doors",
+      "original_distance": 0,
+      "on_fov": true,
+      "visible_alpha": 1,
+      "distance_width_mp": 1,
+      "in_range_text": true,
+      "offscreen_offset": 0,
+      "distance_alpha": 1,
+      "on_fov_color": 1,
+      "position": [
+        -1835.5081787109375,
+        1226.18115234375,
+        32.13402557373047
+      ],
+      "red_color": true,
+      "text_offset": 0,
+      "distance": 0,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -65.89765167236328,
+        63.32131576538086
+      ],
+      "show_icon": true,
+      "in_fov_select_mp": 1,
+      "in_range": true,
+      "is_visible": true,
+      "icon_offset": 0,
+      "bestname": "b doors"
+    },
+    {
+      "name": "ct smoke",
+      "original_distance": 0,
+      "on_fov": true,
+      "visible_alpha": 1,
+      "distance_width_mp": 1,
+      "in_range_text": true,
+      "offscreen_offset": 0,
+      "distance_alpha": 1,
+      "on_fov_color": 1,
+      "position": [
+        -275.0009765625,
+        1345.4031982421875,
+        -122.46342468261719
+      ],
+      "red_color": true,
+      "text_offset": 0,
+      "distance": 0,
+      "weapon": "weapon_smokegrenade",
+      "viewangles": [
+        -32.36964416503906,
+        132.4087677001953
+      ],
+      "show_icon": true,
+      "in_fov_select_mp": 1,
+      "in_range": true,
+      "description": "ct smoke from xbox",
+      "is_visible": true,
+      "icon_offset": 0,
+      "bestname": "ct smoke"
+    },
+    {
+      "viewangles": [
+        -6.172722816467285,
+        85.04122924804688
+      ],
+      "name": "xbox smoke",
+      "position": [
+        -502.65997314453125,
+        -661.3406372070312,
+        127.13909912109375
+      ],
+      "red_color": true,
+      "grenade": {
+        "jump": true
+      },
+      "weapon": "weapon_smokegrenade"
+    }
+  ]
+}

@@ -1,0 +1,1312 @@
+{
+  "de_mirage": [
+    {
+      "position": [
+        430.2945251464844,
+        -1676.8759765625,
+        -227.1189727783203
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -11.604951858520508,
+        41.634796142578125
+      ],
+      "weapon": "weapon_glock",
+      "grenade": {
+        "delay": 1
+      },
+      "name": "down stairs",
+      "description": "down stairs",
+      "duck": true
+    },
+    {
+      "position": [
+        431.6545104980469,
+        -1662.1751708984375,
+        -227.79318237304688
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -11.76978588104248,
+        39.709739685058594
+      ],
+      "weapon": "weapon_glock",
+      "grenade": [],
+      "name": "ds",
+      "description": "ds",
+      "duck": true
+    },
+    {
+      "position": [
+        432.08978271484375,
+        -1666.6966552734375,
+        -228.0189208984375
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -11.934757232666016,
+        39.709808349609375
+      ],
+      "weapon": "weapon_glock",
+      "grenade": [],
+      "name": "ds",
+      "description": "ds",
+      "duck": true
+    },
+    {
+      "position": [
+        431.28887939453125,
+        -1679.8016357421875,
+        -227.61593627929688
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -12.0447416305542,
+        41.029563903808594
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": [],
+      "name": "ds",
+      "description": "ds",
+      "duck": true
+    },
+    {
+      "position": [
+        -225.35833740234375,
+        -1901.490478515625,
+        -167.96875
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "description": "ups",
+      "viewangles": [
+        -17.215015411376953,
+        -48.15550231933594
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "run": 5
+      },
+      "distance_alpha": 0,
+      "name": "ups"
+    },
+    {
+      "distance_alpha": 0,
+      "viewangles": [
+        -11.879913330078125,
+        35.97983169555664
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "position": [
+        429.7380065917969,
+        -1651.0799560546875,
+        -226.83834838867188
+      ],
+      "duck": true,
+      "weapon": "weapon_molotov",
+      "name": "ds 2"
+    },
+    {
+      "distance_alpha": 0,
+      "viewangles": [
+        21.890384674072266,
+        -20.65755271911621
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "grenade": {
+        "jump": true,
+        "delay": 3,
+        "run": 19
+      },
+      "position": [
+        1106.90478515625,
+        -1876.9228515625,
+        672.0879516601562
+      ],
+      "weapon": "weapon_molotov",
+      "name": "Unnamed"
+    },
+    {
+      "position": [
+        1357.5125732421875,
+        -901.2784423828125,
+        -167.96875
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "description": "SAFE",
+      "viewangles": [
+        1.8152804374694824,
+        -157.8291778564453
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "recovery_yaw": -166,
+        "run": 21
+      },
+      "distance_alpha": 0,
+      "name": "UnderStairs"
+    },
+    {
+      "position": [
+        1364.3853759765625,
+        -897.7705688476562,
+        -167.96875
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "description": "SAFE",
+      "viewangles": [
+        1.7053356170654297,
+        -157.93838500976562
+      ],
+      "weapon": "weapon_molotov",
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "recovery_yaw": -166,
+        "run": 21
+      },
+      "distance_alpha": 0,
+      "name": "stairs"
+    },
+    {
+      "position": [
+        430.2945251464844,
+        -1676.8759765625,
+        -227.1189727783203
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -11.604951858520508,
+        41.634796142578125
+      ],
+      "weapon": "weapon_glock",
+      "grenade": {
+        "delay": 1
+      },
+      "name": "down stairs",
+      "description": "down stairs",
+      "duck": true
+    },
+    {
+      "position": [
+        431.6545104980469,
+        -1662.1751708984375,
+        -227.79318237304688
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -11.76978588104248,
+        39.709739685058594
+      ],
+      "weapon": "weapon_glock",
+      "grenade": [],
+      "name": "ds",
+      "description": "ds",
+      "duck": true
+    },
+    {
+      "position": [
+        432.08978271484375,
+        -1666.6966552734375,
+        -228.0189208984375
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        -11.934757232666016,
+        39.709808349609375
+      ],
+      "weapon": "weapon_glock",
+      "grenade": [],
+      "name": "ds",
+      "description": "ds",
+      "duck": true
+    },
+    {
+      "distance_alpha": 0,
+      "viewangles": [
+        -7.809849262237549,
+        -159.81443786621094
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "grenade": {
+        "jump": true,
+        "run": 11
+      },
+      "position": [
+        1239.95263671875,
+        -1018.4683227539062,
+        -259.3659973144531
+      ],
+      "weapon": "weapon_molotov",
+      "name": "stairs"
+    },
+    {
+      "distance_alpha": 0,
+      "viewangles": [
+        5.22902774810791,
+        30.275039672851562
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "grenade": {
+        "run_yaw": 90,
+        "jump": true,
+        "delay": 8,
+        "run": 13
+      },
+      "position": [
+        -705.34228515625,
+        -913.3349609375,
+        -227.30160522460938
+      ],
+      "weapon": "weapon_molotov",
+      "name": [
+        "top mid",
+        "con"
+      ]
+    }
+  ],
+  "de_overpass": [
+    {
+      "in_range": true,
+      "visible_alpha": 1,
+      "is_visible": true,
+      "in_range_text": true,
+      "distance": 330.31719970703125,
+      "bestname": "hide water",
+      "icon_offset": 1,
+      "text_offset": 0,
+      "position": [
+        -845.600830078125,
+        370.44976806640625,
+        147.03125
+      ],
+      "distance_width_mp": 1,
+      "distance_alpha": 0,
+      "viewangles": [
+        4.399669647216797,
+        -83.34719848632812
+      ],
+      "in_fov_select_mp": 0,
+      "name": "stairs fd",
+      "original_distance": 334.0370788574219,
+      "on_fov": true,
+      "weapon": "weapon_molotov",
+      "offscreen_offset": 1,
+      "grenade": {
+        "jump": true,
+        "delay": 1,
+        "run": 3
+      },
+      "on_fov_color": 1,
+      "show_icon": true,
+      "duck": true
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 1,
+      "distance_width_mp": 1,
+      "in_range_text": true,
+      "distance": 330.31719970703125,
+      "bestname": "hide water",
+      "icon_offset": 1,
+      "text_offset": 1,
+      "position": [
+        -858.3942260742188,
+        374.6246337890625,
+        141.03125
+      ],
+      "name": "hide water",
+      "is_visible": true,
+      "distance_alpha": 0,
+      "original_distance": 326.7211608886719,
+      "on_fov": true,
+      "weapon": "weapon_molotov",
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 1,
+      "viewangles": [
+        -14.750017166137695,
+        -131.44573974609375
+      ],
+      "duck": true
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "water + plant",
+      "icon_offset": 6,
+      "text_offset": 0,
+      "position": [
+        -1567.9649658203125,
+        -1087.9605712890625,
+        0.03125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "pilarka",
+      "original_distance": 1330.2762451171875,
+      "on_fov": true,
+      "grenade": {
+        "run": 0,
+        "run_speed": true
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 1,
+      "viewangles": [
+        -26.454700469970703,
+        65.39221954345703
+      ],
+      "distance": 1330.1932373046875
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "distance": 1330.1932373046875,
+      "bestname": "water + plant",
+      "icon_offset": 6,
+      "text_offset": 1,
+      "position": [
+        -1567.961181640625,
+        -1087.9530029296875,
+        0.03125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "name": "water + plant",
+      "original_distance": 1330.267822265625,
+      "on_fov": true,
+      "grenade": {
+        "run": 7
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 0,
+      "on_fov_color": 1,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -27.984838485717773,
+        64.01691436767578
+      ]
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "distance": 1330.1932373046875,
+      "bestname": "water + plant",
+      "icon_offset": 6,
+      "text_offset": 2,
+      "position": [
+        -1567.986328125,
+        -1087.9974365234375,
+        0.03125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "name": "barrels",
+      "original_distance": 1330.318115234375,
+      "on_fov": true,
+      "grenade": {
+        "run": 3
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 0,
+      "on_fov_color": 1,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -27.709808349609375,
+        64.65218353271484
+      ]
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "description": "(musor)",
+      "distance": 1330.1932373046875,
+      "bestname": "water + plant",
+      "icon_offset": 6,
+      "text_offset": 3,
+      "position": [
+        -1567.96875,
+        -1087.96875,
+        0.03125
+      ],
+      "is_visible": false,
+      "grenade": {
+        "delay": 2,
+        "jump": true
+      },
+      "weapon": "weapon_molotov",
+      "name": "1w ",
+      "original_distance": 1330.28515625,
+      "on_fov": true,
+      "distance_alpha": 0,
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 0,
+      "on_fov_color": 1,
+      "viewangles": [
+        -31.50478744506836,
+        63.19038772583008
+      ],
+      "duck": true
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "distance": 1330.1932373046875,
+      "bestname": "water + plant",
+      "icon_offset": 6,
+      "text_offset": 4,
+      "position": [
+        -1567.9710693359375,
+        -1087.9990234375,
+        0.0312504768371582
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "name": "musor",
+      "original_distance": 1330.314208984375,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "delay": 10,
+        "run": 12
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 0,
+      "on_fov_color": 1,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -9.174671173095703,
+        61.1544075012207
+      ]
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "distance": 1330.1932373046875,
+      "bestname": "water + plant",
+      "icon_offset": 6,
+      "text_offset": 5,
+      "position": [
+        -1566.1092529296875,
+        -1087.951904296875,
+        0.03125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "name": "water",
+      "original_distance": 1329.605712890625,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "delay": 7,
+        "run": 25
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 0,
+      "on_fov_color": 1,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -6.809725761413574,
+        77.79428100585938
+      ]
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "is_visible": false,
+      "in_range_text": false,
+      "distance": 1330.1932373046875,
+      "bestname": "water + plant",
+      "icon_offset": 6,
+      "text_offset": 6,
+      "position": [
+        -1567.96875,
+        -1087.96875,
+        0.03125
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "weapon": "weapon_molotov",
+      "name": "short + wood",
+      "original_distance": 1330.28515625,
+      "on_fov": true,
+      "in_fov_select_mp": 0,
+      "offscreen_offset": 0,
+      "grenade": [],
+      "on_fov_color": 1,
+      "viewangles": [
+        -29.892318725585938,
+        51.526973724365234
+      ],
+      "duck": true
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "wall spot",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1528.916259765625,
+        -1066.4420166015625,
+        3.2977333068847656
+      ],
+      "distance": 1296.3572998046875,
+      "name": "wall spot",
+      "distance_alpha": 0,
+      "original_distance": 1296.3572998046875,
+      "on_fov": false,
+      "weapon": "weapon_molotov",
+      "offscreen_offset": 1,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0,
+      "viewangles": [
+        -31.18369483947754,
+        112.35057830810547
+      ],
+      "is_visible": false
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "heaven 2",
+      "icon_offset": 1,
+      "text_offset": 0,
+      "position": [
+        -1192.43798828125,
+        -989.6701049804688,
+        2.1553382873535156
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "heaven",
+      "original_distance": 1148.569580078125,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "run": 5
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0.5663616061210632,
+      "viewangles": [
+        -3.2986888885498047,
+        107.72429656982422
+      ],
+      "distance": 1155.566650390625
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "distance": 1155.566650390625,
+      "bestname": "heaven 2",
+      "icon_offset": 1,
+      "text_offset": 1,
+      "position": [
+        -1205.653564453125,
+        -1002.3954467773438,
+        0.03125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "name": "heaven 2",
+      "original_distance": 1162.5950927734375,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "delay": 3,
+        "run": 10
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 0,
+      "on_fov_color": 1,
+      "weapon": "weapon_molotov",
+      "viewangles": [
+        -9.615403175354004,
+        108.40116119384766
+      ]
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "box + plant",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1243.7503662109375,
+        -916.2822265625,
+        9.760063171386719
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "box + plant",
+      "original_distance": 1081.0892333984375,
+      "on_fov": true,
+      "grenade": {
+        "run": 10
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0.12995360791683197,
+      "viewangles": [
+        -29.25042152404785,
+        107.7161865234375
+      ],
+      "distance": 1081.0892333984375
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "barrel + pillar",
+      "icon_offset": 1,
+      "text_offset": 0,
+      "position": [
+        -1585.36962890625,
+        -822.1710815429688,
+        136.03125
+      ],
+      "distance": 1089.9697265625,
+      "name": "barrel + pillar",
+      "distance_alpha": 0,
+      "original_distance": 1091.0596923828125,
+      "on_fov": true,
+      "weapon": "weapon_molotov",
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 1,
+      "viewangles": [
+        -16.160429000854492,
+        58.606101989746094
+      ],
+      "is_visible": false
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "under barrel",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1751.9691162109375,
+        -671.9813842773438,
+        128.28125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "under barrel",
+      "original_distance": 1054.681640625,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "run": 5
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0.6163064241409302,
+      "viewangles": [
+        12.82470989227295,
+        36.60573196411133
+      ],
+      "distance": 1054.681640625
+    },
+    {
+      "in_range": true,
+      "position": [
+        -1759.9818115234375,
+        -768.0426635742188,
+        96.03125
+      ],
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "is_visible": false,
+      "name": "wood",
+      "distance_alpha": 0,
+      "original_distance": 1135.5050048828125,
+      "viewangles": [
+        -16.985258102416992,
+        41.42049789428711
+      ],
+      "bestname": "wood",
+      "weapon": "weapon_molotov",
+      "show_icon": true,
+      "text_offset": 0,
+      "icon_offset": 0,
+      "distance": 1135.5050048828125
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "wood",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1743.951904296875,
+        -386.2385559082031,
+        134.88156127929688
+      ],
+      "distance": 844.9435424804688,
+      "name": "wood",
+      "distance_alpha": 0,
+      "original_distance": 844.9435424804688,
+      "on_fov": true,
+      "weapon": "weapon_molotov",
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 1,
+      "viewangles": [
+        -19.18528938293457,
+        13.037850379943848
+      ],
+      "is_visible": false
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "wood",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1743.953857421875,
+        -541.990478515625,
+        96.03125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "wood",
+      "original_distance": 950.8339233398438,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "delay": 5,
+        "run": 5
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0,
+      "viewangles": [
+        -7.250372886657715,
+        29.89315414428711
+      ],
+      "distance": 950.8339233398438
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "monster",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1579.8160400390625,
+        -456.2903747558594,
+        136.03125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "monster",
+      "original_distance": 779.1863403320312,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "run": 2
+      },
+      "offscreen_offset": 0.5340318083763123,
+      "in_fov_select_mp": 0.3560211956501007,
+      "on_fov_color": 0,
+      "viewangles": [
+        8.424458503723145,
+        33.21797561645508
+      ],
+      "distance": 779.1863403320312
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "is_visible": false,
+      "in_range_text": false,
+      "distance": 1089.9697265625,
+      "bestname": "barrel + pillar",
+      "icon_offset": 1,
+      "text_offset": 1,
+      "position": [
+        -1586.7562255859375,
+        -819.020751953125,
+        136.03125
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "weapon": "weapon_molotov",
+      "name": "t spawn",
+      "original_distance": 1088.88134765625,
+      "on_fov": true,
+      "in_fov_select_mp": 0,
+      "offscreen_offset": 1,
+      "grenade": {
+        "delay": 3,
+        "jump": true
+      },
+      "on_fov_color": 1,
+      "viewangles": [
+        -1.8057339191436768,
+        -46.41262435913086
+      ],
+      "duck": true
+    },
+    {
+      "in_range": false,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "short + musor",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1815.173583984375,
+        -1193.68359375,
+        96.03125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "short + musor",
+      "original_distance": 1526.15771484375,
+      "on_fov": true,
+      "grenade": {
+        "run": 1
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0.6766988039016724,
+      "viewangles": [
+        -21.880626678466797,
+        41.56245422363281
+      ],
+      "distance": 1526.15771484375
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "plant",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1427.674072265625,
+        286.3789978027344,
+        348.5830078125
+      ],
+      "name": "plant",
+      "original_distance": 705.6947631835938,
+      "viewangles": [
+        39.93013000488281,
+        -45.3958854675293
+      ],
+      "distance": 705.6947631835938,
+      "grenade": {
+        "jump": true,
+        "run": 3
+      },
+      "weapon": "weapon_knife",
+      "distance_alpha": 0,
+      "is_visible": true
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "musor",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1314.65966796875,
+        -1038.1007080078125,
+        0.03125
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "musor",
+      "original_distance": 1213.1854248046875,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "run": 27
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0,
+      "viewangles": [
+        -3.244903087615967,
+        71.48382568359375
+      ],
+      "distance": 1213.1854248046875
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": true,
+      "show_icon": true,
+      "bestname": "short + wood",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1176.082275390625,
+        -634.2913818359375,
+        144.81565856933594
+      ],
+      "name": "short + wood",
+      "original_distance": 477.9171142578125,
+      "viewangles": [
+        -22.659893035888672,
+        45.168701171875
+      ],
+      "distance": 477.9171142578125,
+      "grenade": {
+        "jump": true,
+        "delay": 1,
+        "run": 0
+      },
+      "weapon": "weapon_knife",
+      "distance_alpha": 0,
+      "is_visible": false
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 1,
+      "is_visible": true,
+      "in_range_text": true,
+      "distance": 413.6729431152344,
+      "bestname": "fd stairs",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1465.734375,
+        -25.179550170898438,
+        128.03125
+      ],
+      "distance_width_mp": 1,
+      "distance_alpha": 0,
+      "viewangles": [
+        7.160407066345215,
+        -54.617897033691406
+      ],
+      "in_fov_select_mp": 1,
+      "name": "fd stairs",
+      "original_distance": 413.6729431152344,
+      "on_fov": true,
+      "weapon": "weapon_molotov",
+      "offscreen_offset": 0,
+      "grenade": {
+        "jump": true,
+        "run": 15
+      },
+      "on_fov_color": 0.43912678956985474,
+      "show_icon": true,
+      "duck": true
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 1,
+      "is_visible": true,
+      "in_range_text": false,
+      "distance": 914.9405517578125,
+      "bestname": "water",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1878.1729736328125,
+        -317.22088623046875,
+        128.03125
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "viewangles": [
+        3.035491943359375,
+        -70.5640640258789
+      ],
+      "in_fov_select_mp": 1,
+      "name": "water",
+      "original_distance": 914.9405517578125,
+      "on_fov": true,
+      "weapon": "weapon_molotov",
+      "offscreen_offset": 0,
+      "grenade": {
+        "jump": true,
+        "delay": 2,
+        "run": 10
+      },
+      "on_fov_color": 0.5581504106521606,
+      "show_icon": true,
+      "duck": true
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "short",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -343.9795227050781,
+        -160.8192138671875,
+        32.92127990722656
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "short",
+      "original_distance": 813.1599731445312,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "delay": 3,
+        "run": 5
+      },
+      "offscreen_offset": 1,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0.4628871977329254,
+      "viewangles": [
+        -32.05451202392578,
+        -167.94317626953125
+      ],
+      "distance": 813.1599731445312
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "box",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -299.23553466796875,
+        -990.6995239257812,
+        9.794960021972656
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "box",
+      "original_distance": 1392.5048828125,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "run": 10
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0.5620263814926147,
+      "viewangles": [
+        -18.084447860717773,
+        115.2591781616211
+      ],
+      "distance": 1392.5048828125
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 1,
+      "distance_width_mp": 1,
+      "in_range_text": true,
+      "show_icon": true,
+      "bestname": "stairs fd",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -1262.573974609375,
+        3.5498921871185303,
+        141.03125
+      ],
+      "distance": 228.7484893798828,
+      "name": "stairs fd",
+      "distance_alpha": 0,
+      "original_distance": 228.7484893798828,
+      "on_fov": true,
+      "weapon": "weapon_molotov",
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 1,
+      "viewangles": [
+        -18.36003303527832,
+        -58.89557647705078
+      ],
+      "is_visible": true
+    },
+    {
+      "in_range": false,
+      "visible_alpha": 0,
+      "is_visible": false,
+      "in_range_text": false,
+      "description": "DT",
+      "distance": 1952.16796875,
+      "bestname": "musor",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -100.49292755126953,
+        -1530.45654296875,
+        55.08368682861328
+      ],
+      "distance_width_mp": 0,
+      "distance_alpha": 0,
+      "weapon": "weapon_molotov",
+      "name": "musor",
+      "original_distance": 1952.16796875,
+      "on_fov": true,
+      "in_fov_select_mp": 1,
+      "offscreen_offset": 0,
+      "grenade": {
+        "recovery_jump": true,
+        "jump": true,
+        "recovery_yaw": 0,
+        "run": 3
+      },
+      "on_fov_color": 0.5508056282997131,
+      "viewangles": [
+        0.06493498384952545,
+        128.3895263671875
+      ],
+      "show_icon": true
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "box",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -578.9630126953125,
+        -1057.4659423828125,
+        31.956283569335938
+      ],
+      "distance": 1314.154296875,
+      "name": "box",
+      "distance_alpha": 0,
+      "original_distance": 1314.154296875,
+      "on_fov": true,
+      "weapon": "weapon_molotov",
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 1,
+      "viewangles": [
+        -27.30534553527832,
+        105.30226135253906
+      ],
+      "is_visible": false
+    },
+    {
+      "in_range": true,
+      "visible_alpha": 0,
+      "distance_width_mp": 0,
+      "in_range_text": false,
+      "show_icon": true,
+      "bestname": "pillar + barrels",
+      "icon_offset": 0,
+      "text_offset": 0,
+      "position": [
+        -551.4402465820312,
+        -1045.620361328125,
+        26.380538940429688
+      ],
+      "distance_alpha": 0,
+      "is_visible": false,
+      "weapon": "weapon_molotov",
+      "name": "pillar + barrels",
+      "original_distance": 1314.6556396484375,
+      "on_fov": true,
+      "grenade": {
+        "jump": true,
+        "delay": 2,
+        "recovery_yaw": 0
+      },
+      "offscreen_offset": 0,
+      "in_fov_select_mp": 1,
+      "on_fov_color": 0,
+      "viewangles": [
+        -3.160222291946411,
+        101.67221069335938
+      ],
+      "distance": 1314.6556396484375
+    }
+  ]
+}

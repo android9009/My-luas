@@ -1,0 +1,1687 @@
+{
+  "de_train": [
+    {
+      "position": [
+        -440.03125,
+        509.5780944824219,
+        -151.12025451660156
+      ],
+      "strafer": {
+        "wasd_strafer": true,
+        "air_strafe": true,
+        "quick_stop": true,
+        "strafer_smoothing": 49
+      },
+      "movement": {
+        "steps": [
+          {
+            "move_yaw": -4.895869731903076,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.895869731903076
+            ]
+          },
+          {
+            "move_yaw": -4.895869731903076,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.895869731903076
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "buttons": {
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "buttons": {
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "buttons": {
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -4.950869560241699,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -4.950869560241699
+            ]
+          },
+          {
+            "move_yaw": -5.005869388580322,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -5.005869388580322
+            ]
+          },
+          {
+            "move_yaw": -5.115869045257568,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.7500624656677246,
+              -5.115869045257568
+            ]
+          },
+          {
+            "move_yaw": -5.335868835449219,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.6950623989105225,
+              -5.335868835449219
+            ]
+          },
+          {
+            "move_yaw": -5.500868797302246,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.6400623321533203,
+              -5.500868797302246
+            ]
+          },
+          {
+            "move_yaw": -5.665868282318115,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.6400623321533203,
+              -5.665868282318115
+            ]
+          },
+          {
+            "move_yaw": -5.775867938995361,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.585062265396118,
+              -5.775867938995361
+            ]
+          },
+          {
+            "move_yaw": -5.995867729187012,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.530062198638916,
+              -5.995867729187012
+            ]
+          },
+          {
+            "move_yaw": -6.270867824554443,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.475062131881714,
+              -6.270867824554443
+            ]
+          },
+          {
+            "move_yaw": -6.765867710113525,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.4200620651245117,
+              -6.765867710113525
+            ]
+          },
+          {
+            "move_yaw": -7.645867347717285,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3650619983673096,
+              -7.645867347717285
+            ]
+          },
+          {
+            "move_yaw": -8.36086654663086,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -8.36086654663086
+            ]
+          },
+          {
+            "move_yaw": -8.965867042541504,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -8.965867042541504
+            ]
+          },
+          {
+            "move_yaw": -9.625866889953613,
+            "buttons": {
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -9.625866889953613
+            ]
+          },
+          {
+            "move_yaw": -10.01086711883545,
+            "buttons": {
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.01086711883545
+            ]
+          },
+          {
+            "move_yaw": -10.230866432189941,
+            "buttons": {
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.230866432189941
+            ]
+          },
+          {
+            "move_yaw": -10.505866050720215,
+            "buttons": {
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.505866050720215
+            ]
+          },
+          {
+            "move_yaw": -10.780866622924805,
+            "buttons": {
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.780866622924805
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "buttons": {
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "buttons": {
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "buttons": {
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "buttons": {
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "sidemove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "forwardmove": 225,
+            "sidemove": 450,
+            "buttons": {
+              "in_forward": true,
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_forward": true,
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_forward": true,
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_forward": true,
+              "in_duck": true,
+              "in_jump": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_jump": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.890867233276367,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -2.3100619316101074,
+              -10.890867233276367
+            ]
+          },
+          {
+            "move_yaw": -10.945867538452148,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -2.3650619983673096,
+              -10.945867538452148
+            ]
+          },
+          {
+            "move_yaw": -11.055868148803711,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.055868148803711
+            ]
+          },
+          {
+            "move_yaw": -11.055868148803711,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.055868148803711
+            ]
+          },
+          {
+            "move_yaw": -11.055868148803711,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.055868148803711
+            ]
+          },
+          {
+            "move_yaw": -11.055868148803711,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.055868148803711
+            ]
+          },
+          {
+            "move_yaw": -11.110868453979492,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.110868453979492
+            ]
+          },
+          {
+            "move_yaw": -11.220869064331055,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.220869064331055
+            ]
+          },
+          {
+            "move_yaw": -11.330869674682617,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.330869674682617
+            ]
+          },
+          {
+            "move_yaw": -11.44087028503418,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.44087028503418
+            ]
+          },
+          {
+            "move_yaw": -11.550870895385742,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.550870895385742
+            ]
+          },
+          {
+            "move_yaw": -11.770870208740234,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.4200620651245117,
+              -11.770870208740234
+            ]
+          },
+          {
+            "move_yaw": -12.155869483947754,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.3650619983673096,
+              -12.155869483947754
+            ]
+          },
+          {
+            "move_yaw": -12.54086971282959,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.2550618648529053,
+              -12.54086971282959
+            ]
+          },
+          {
+            "move_yaw": -12.760869026184082,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.2550618648529053,
+              -12.760869026184082
+            ]
+          },
+          {
+            "move_yaw": -13.035868644714355,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.145061731338501,
+              -13.035868644714355
+            ]
+          },
+          {
+            "move_yaw": -13.255868911743164,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.090061664581299,
+              -13.255868911743164
+            ]
+          },
+          {
+            "move_yaw": -13.475869178771973,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -2.0350615978240967,
+              -13.475869178771973
+            ]
+          },
+          {
+            "move_yaw": -13.695869445800781,
+            "forwardmove": 450,
+            "sidemove": -450,
+            "buttons": {
+              "in_attack": true,
+              "in_forward": true,
+              "in_jump": true,
+              "in_moveleft": true
+            },
+            "viewangles": [
+              -1.9250617027282715,
+              -13.695869445800781
+            ]
+          },
+          {
+            "move_yaw": -13.860869407653809,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -1.8700617551803589,
+              -13.860869407653809
+            ]
+          },
+          {
+            "move_yaw": -14.080869674682617,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -1.8150618076324463,
+              -14.080869674682617
+            ]
+          },
+          {
+            "move_yaw": -14.245869636535645,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -1.7600618600845337,
+              -14.245869636535645
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_forward": true,
+              "in_jump": true,
+              "in_attack": true
+            },
+            "forwardmove": 450,
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_jump": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_jump": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_jump": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_jump": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_jump": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_jump": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -1.705061912536621,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_jump": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -1.7600618600845337,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_jump": true,
+              "in_attack": true
+            },
+            "viewangles": [
+              -1.8700617551803589,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "buttons": {
+              "in_jump": true
+            },
+            "viewangles": [
+              -1.9250617027282715,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.355870246887207,
+            "buttons": {
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.200061559677124,
+              -14.355870246887207
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "buttons": {
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.5300612449645996,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "buttons": {
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.5850613117218018,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "buttons": {
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "buttons": {
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_forward": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_jump": true,
+              "in_moveright": true,
+              "in_forward": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.300869941711426,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.695061445236206,
+              -14.300869941711426
+            ]
+          },
+          {
+            "move_yaw": -14.355870246887207,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.695061445236206,
+              -14.355870246887207
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.46587085723877,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.640061378479004,
+              -14.46587085723877
+            ]
+          },
+          {
+            "move_yaw": -14.575870513916016,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.4750614166259766,
+              -14.575870513916016
+            ]
+          },
+          {
+            "move_yaw": -14.685871124267578,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.31006121635437,
+              -14.685871124267578
+            ]
+          },
+          {
+            "move_yaw": -14.74087142944336,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.255061149597168,
+              -14.74087142944336
+            ]
+          },
+          {
+            "move_yaw": -14.74087142944336,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.255061149597168,
+              -14.74087142944336
+            ]
+          },
+          {
+            "move_yaw": -14.74087142944336,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.200061082839966,
+              -14.74087142944336
+            ]
+          },
+          {
+            "move_yaw": -14.74087142944336,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.200061082839966,
+              -14.74087142944336
+            ]
+          },
+          {
+            "move_yaw": -14.74087142944336,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.200061082839966,
+              -14.74087142944336
+            ]
+          },
+          {
+            "move_yaw": -14.74087142944336,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.200061082839966,
+              -14.74087142944336
+            ]
+          },
+          {
+            "move_yaw": -14.74087142944336,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.200061082839966,
+              -14.74087142944336
+            ]
+          },
+          {
+            "move_yaw": -14.74087142944336,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_duck": true,
+              "in_forward": true,
+              "in_moveright": true,
+              "in_jump": true
+            },
+            "viewangles": [
+              -2.200061082839966,
+              -14.74087142944336
+            ]
+          },
+          {
+            "move_yaw": -14.74087142944336,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_forward": true,
+              "in_duck": true,
+              "in_moveright": true
+            },
+            "viewangles": [
+              -2.200061082839966,
+              -14.74087142944336
+            ]
+          },
+          {
+            "move_yaw": -14.685871124267578,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_moveright": true,
+              "in_forward": true
+            },
+            "viewangles": [
+              -2.200061082839966,
+              -14.685871124267578
+            ]
+          },
+          {
+            "move_yaw": -14.685871124267578,
+            "forwardmove": 450,
+            "sidemove": 450,
+            "buttons": {
+              "in_moveright": true,
+              "in_forward": true
+            },
+            "viewangles": [
+              -2.200061082839966,
+              -14.685871124267578
+            ]
+          }
+        ]
+      },
+      "weapon": "weapon_hegrenade",
+      "viewangles": [
+        -2.7500624656677246,
+        -4.840869903564453
+      ],
+      "name": "malva nade"
+    }
+  ]
+}
